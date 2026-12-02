@@ -963,11 +963,11 @@ text-align: left;
 
 .reveal .progress-im table { width: 100%; table-layout: fixed; font-size: 0.62em; }
 .reveal .progress-im col:nth-child(1) { width: 5% !important; }
-.reveal .progress-im col:nth-child(2) { width: 14% !important; }
-.reveal .progress-im col:nth-child(3) { width: 81% !important; }
+.reveal .progress-im col:nth-child(2) { width: 17% !important; }
+.reveal .progress-im col:nth-child(3) { width: 78% !important; }
 .reveal .progress-im th:nth-child(1), .reveal .progress-im td:nth-child(1) { width: 5%; text-align: center; }
-.reveal .progress-im th:nth-child(2), .reveal .progress-im td:nth-child(2) { width: 14%; text-align: center; }
-.reveal .progress-im th:nth-child(3), .reveal .progress-im td:nth-child(3) { width: 81%; }
+.reveal .progress-im th:nth-child(2), .reveal .progress-im td:nth-child(2) { width: 17%; text-align: center; }
+.reveal .progress-im th:nth-child(3), .reveal .progress-im td:nth-child(3) { width: 78%; }
 
 .reveal .slides section.pf::before {
 content: "";
@@ -991,6 +991,19 @@ z-index: 30;
 .reveal .outbox pre { font-size: 0.55em; line-height: 1.2; margin: 0.15em 0; background: #f6f8fa; }
 
 .reveal .figbox img { max-height: 330px !important; width: auto !important; display: block; margin: 0 auto; }
+
+.reveal section.lp3 .cell-code::before {
+content: "代码";
+display: block; width: fit-content; margin: 2px 0 4px;
+font: 700 0.6em/1.5 "Noto Sans CJK SC", sans-serif; color: #fff;
+background: #444; padding: 0 7px; border-radius: 3px;
+}
+.reveal section.lp3 .cell-output::before {
+content: "结果";
+display: block; width: fit-content; margin: 4px 0 2px;
+font: 700 0.6em/1.5 "Noto Sans CJK SC", sans-serif; color: #fff;
+background: #2ca02c; padding: 0 7px; border-radius: 3px;
+}
 </style>
   <style type="text/css">
 
@@ -1688,12 +1701,12 @@ display:block!important;
 </tr>
 <tr class="even">
 <td style="text-align: center;">6</td>
-<td style="text-align: center;">4.1～4.3</td>
+<td style="text-align: center;">4.1/4.3/4.4</td>
 <td>企业信息系统（一）：ERP、MES、PLM 与系统集成全景</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">7</td>
-<td style="text-align: center;">4、6</td>
+<td style="text-align: center;">4.2/4.5/4.6、6</td>
 <td>企业信息系统（二）与 8D：CRM／WMS／APS，8D 八步与软件开发流程</td>
 </tr>
 <tr class="even">
@@ -4955,7 +4968,7 @@ display:block!important;
 <p>上一页说“边缘＝灰度突变”；这一页用 6×6 的小矩阵把 Sobel 真跑一遍。</p>
 </blockquote>
 <div class="codebox">
-<div id="38181021" class="cell" data-execution_count="1">
+<div id="a14def72" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb1-2"><a href></a><span class="im">from</span> scipy.signal <span class="im">import</span> convolve2d</span>
 <span id="cb1-3"><a href></a></span>
@@ -4993,7 +5006,7 @@ display:block!important;
 <section id="图sobel-的输出长什么样" class="slide level2 dense2 tight">
 <h2>图：Sobel 的输出长什么样</h2>
 <div class="codebox">
-<div id="0f2685f8" class="cell" data-fig-height="2.6" data-fig-width="7" data-execution_count="2">
+<div id="e3b1c06e" class="cell" data-fig-height="2.6" data-fig-width="7" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div>
 <figure>

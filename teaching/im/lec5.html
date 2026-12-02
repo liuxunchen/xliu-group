@@ -963,11 +963,11 @@ text-align: left;
 
 .reveal .progress-im table { width: 100%; table-layout: fixed; font-size: 0.62em; }
 .reveal .progress-im col:nth-child(1) { width: 5% !important; }
-.reveal .progress-im col:nth-child(2) { width: 14% !important; }
-.reveal .progress-im col:nth-child(3) { width: 81% !important; }
+.reveal .progress-im col:nth-child(2) { width: 17% !important; }
+.reveal .progress-im col:nth-child(3) { width: 78% !important; }
 .reveal .progress-im th:nth-child(1), .reveal .progress-im td:nth-child(1) { width: 5%; text-align: center; }
-.reveal .progress-im th:nth-child(2), .reveal .progress-im td:nth-child(2) { width: 14%; text-align: center; }
-.reveal .progress-im th:nth-child(3), .reveal .progress-im td:nth-child(3) { width: 81%; }
+.reveal .progress-im th:nth-child(2), .reveal .progress-im td:nth-child(2) { width: 17%; text-align: center; }
+.reveal .progress-im th:nth-child(3), .reveal .progress-im td:nth-child(3) { width: 78%; }
 
 .reveal .slides section.pf::before {
 content: "";
@@ -991,6 +991,19 @@ z-index: 30;
 .reveal .outbox pre { font-size: 0.55em; line-height: 1.2; margin: 0.15em 0; background: #f6f8fa; }
 
 .reveal .figbox img { max-height: 330px !important; width: auto !important; display: block; margin: 0 auto; }
+
+.reveal section.lp3 .cell-code::before {
+content: "代码";
+display: block; width: fit-content; margin: 2px 0 4px;
+font: 700 0.6em/1.5 "Noto Sans CJK SC", sans-serif; color: #fff;
+background: #444; padding: 0 7px; border-radius: 3px;
+}
+.reveal section.lp3 .cell-output::before {
+content: "结果";
+display: block; width: fit-content; margin: 4px 0 2px;
+font: 700 0.6em/1.5 "Noto Sans CJK SC", sans-serif; color: #fff;
+background: #2ca02c; padding: 0 7px; border-radius: 3px;
+}
 </style>
   <style type="text/css">
 
@@ -1698,12 +1711,12 @@ display:block!important;
 </tr>
 <tr class="even">
 <td style="text-align: center;">6</td>
-<td style="text-align: center;">4.1～4.3</td>
+<td style="text-align: center;">4.1/4.3/4.4</td>
 <td>企业信息系统（一）：ERP、MES、PLM 与系统集成全景</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">7</td>
-<td style="text-align: center;">4、6</td>
+<td style="text-align: center;">4.2/4.5/4.6、6</td>
 <td>企业信息系统（二）与 8D：CRM／WMS／APS，8D 八步与软件开发流程</td>
 </tr>
 <tr class="even">
@@ -2861,7 +2874,7 @@ display:block!important;
 <p>前面两张手算过成本流转与分配率；这一页把同一笔账交给代码，看能不能一分不差地对上。</p>
 </blockquote>
 <div class="codebox">
-<div id="89602e67" class="cell" data-execution_count="1">
+<div id="2e56abac" class="cell" data-execution_count="1">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href></a><span class="co"># 成本流转：期初在产品 + 本期生产 - 期末在产品 = 完工产品成本</span></span>
 <span id="cb1-2"><a href></a>wip0, produced, wip1 <span class="op">=</span> <span class="dv">40</span>, <span class="dv">500</span>, <span class="dv">60</span></span>
 <span id="cb1-3"><a href></a>finished <span class="op">=</span> wip0 <span class="op">+</span> produced <span class="op">-</span> wip1</span>
@@ -3933,7 +3946,7 @@ display:block!important;
 <p>上一页是成本归集；这一页用代码算同一批存货在两种口径下的利润差。</p>
 </blockquote>
 <div class="codebox">
-<div id="05ccc57a" class="cell" data-execution_count="2">
+<div id="cdcd9fa0" class="cell" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb3-1"><a href></a>q_prod, q_sold, price, varc <span class="op">=</span> <span class="dv">8000</span>, <span class="dv">6000</span>, <span class="dv">200</span>, <span class="dv">60</span></span>
 <span id="cb3-2"><a href></a>fix_mfg, fix_sell <span class="op">=</span> <span class="dv">800_000</span>, <span class="dv">200_000</span></span>
 <span id="cb3-3"><a href></a></span>
@@ -4382,7 +4395,7 @@ display:block!important;
 <p>前面几张都是单个公式；这一页用一个脚本把保本、利润、杠杆、敏感性一次算全。</p>
 </blockquote>
 <div class="codebox">
-<div id="a09ef378" class="cell" data-execution_count="3">
+<div id="3076709b" class="cell" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb5"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb5-1"><a href></a>F, p, v <span class="op">=</span> <span class="dv">200</span>, <span class="dv">100</span>, <span class="dv">60</span>            <span class="co"># 固定成本（万元）、单价、单位变动成本（元）</span></span>
 <span id="cb5-2"><a href></a>Q0 <span class="op">=</span> F <span class="op">/</span> (p <span class="op">-</span> v)</span>
 <span id="cb5-3"><a href></a><span class="bu">print</span>(<span class="st">&quot;保本量&quot;</span>, Q0, <span class="st">&quot;万件；保本额&quot;</span>, Q0<span class="op">*</span>p, <span class="st">&quot;万元&quot;</span>)</span>
@@ -4622,7 +4635,7 @@ display:block!important;
 <p>一边是“按作业分”，一边是“按标准拆”；这一页用一个脚本把两种归因都算出来。</p>
 </blockquote>
 <div class="codebox">
-<div id="4a3a9d0f" class="cell" data-execution_count="4">
+<div id="e02381de" class="cell" data-execution_count="4">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb7-1"><a href></a>tot, adj, qc, oth <span class="op">=</span> <span class="dv">100</span>, <span class="dv">40</span>, <span class="dv">20</span>, <span class="dv">40</span>      <span class="co"># 制造费用 100 万元 = 调整 40 + 质检 20 + 其他 40</span></span>
 <span id="cb7-2"><a href></a>a_adj, a_qc, a_h <span class="op">=</span> <span class="dv">4</span>, <span class="dv">20</span>, <span class="dv">6000</span>        <span class="co"># A 产品：调整 4 次、质检 20 次、机时 6000 h</span></span>
 <span id="cb7-3"><a href></a>b_adj, b_qc, b_h <span class="op">=</span> <span class="dv">16</span>, <span class="dv">80</span>, <span class="dv">2000</span></span>
@@ -5315,7 +5328,7 @@ display:block!important;
 <p>三张“要不要做”的决策页；这一页用代码把边际贡献与相关成本算成同一张判决书。</p>
 </blockquote>
 <div class="codebox">
-<div id="65216219" class="cell" data-execution_count="5">
+<div id="8dfe7c2b" class="cell" data-execution_count="5">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb9-1"><a href></a><span class="co"># 亏损产品：收入、变动成本</span></span>
 <span id="cb9-2"><a href></a>rev <span class="op">=</span> {<span class="st">&quot;A&quot;</span>: <span class="dv">500</span>, <span class="st">&quot;B&quot;</span>: <span class="dv">400</span>, <span class="st">&quot;C&quot;</span>: <span class="dv">300</span>}</span>
 <span id="cb9-3"><a href></a>var <span class="op">=</span> {<span class="st">&quot;A&quot;</span>: <span class="dv">350</span>, <span class="st">&quot;B&quot;</span>: <span class="dv">280</span>, <span class="st">&quot;C&quot;</span>: <span class="dv">250</span>}</span>
@@ -6736,7 +6749,7 @@ display:block!important;
 <p>上一页比两个方案；这一页让代码把“用几年最合算”逐年算出来。</p>
 </blockquote>
 <div class="codebox">
-<div id="7c394785" class="cell" data-execution_count="6">
+<div id="459bb6ea" class="cell" data-execution_count="6">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb11"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb11-1"><a href></a>P, i <span class="op">=</span> <span class="dv">30000</span>, <span class="fl">0.10</span></span>
 <span id="cb11-2"><a href></a>L   <span class="op">=</span> [<span class="dv">21000</span>, <span class="dv">15000</span>, <span class="dv">10000</span>, <span class="dv">6000</span>, <span class="dv">3000</span>]      <span class="co"># 第 1—5 年末残值（元）</span></span>
 <span id="cb11-3"><a href></a>run <span class="op">=</span> [<span class="dv">3000</span>, <span class="dv">4191</span>, <span class="dv">5492</span>, <span class="dv">6895</span>, <span class="dv">8386</span>]         <span class="co"># 年均运行成本（元）</span></span>
@@ -7275,7 +7288,7 @@ display:block!important;
 <p>成本不只在采购那一刻；这一页用代码把全生命周期与质量成本算成现值和占比。</p>
 </blockquote>
 <div class="codebox">
-<div id="ec351d84" class="cell" data-execution_count="7">
+<div id="9e498da8" class="cell" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb13"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb13-1"><a href></a>i, n <span class="op">=</span> <span class="fl">0.08</span>, <span class="dv">6</span></span>
 <span id="cb13-2"><a href></a>pa <span class="op">=</span> (<span class="dv">1</span><span class="op">-</span>(<span class="dv">1</span><span class="op">+</span>i)<span class="op">**-</span>n)<span class="op">/</span>i          <span class="co"># 年金现值系数</span></span>
 <span id="cb13-3"><a href></a>pf <span class="op">=</span> (<span class="dv">1</span><span class="op">+</span>i)<span class="op">**-</span>n                <span class="co"># 复利现值系数</span></span>
@@ -9223,7 +9236,7 @@ display:block!important;
 <p>真题那道 10 分题，前面手算过；这一页用代码把回收期、NPV、IRR 一起验出来。</p>
 </blockquote>
 <div class="codebox">
-<div id="4d53b4b0" class="cell" data-execution_count="8">
+<div id="ea3f4ed2" class="cell" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode numberSource python number-lines code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href></a><span class="im">import</span> numpy <span class="im">as</span> np</span>
 <span id="cb15-2"><a href></a><span class="im">from</span> scipy.optimize <span class="im">import</span> brentq</span>
 <span id="cb15-3"><a href></a></span>

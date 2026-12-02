@@ -897,11 +897,11 @@ text-align: left;
 
 .reveal .progress-im table { width: 100%; table-layout: fixed; font-size: 0.62em; }
 .reveal .progress-im col:nth-child(1) { width: 5% !important; }
-.reveal .progress-im col:nth-child(2) { width: 14% !important; }
-.reveal .progress-im col:nth-child(3) { width: 81% !important; }
+.reveal .progress-im col:nth-child(2) { width: 17% !important; }
+.reveal .progress-im col:nth-child(3) { width: 78% !important; }
 .reveal .progress-im th:nth-child(1), .reveal .progress-im td:nth-child(1) { width: 5%; text-align: center; }
-.reveal .progress-im th:nth-child(2), .reveal .progress-im td:nth-child(2) { width: 14%; text-align: center; }
-.reveal .progress-im th:nth-child(3), .reveal .progress-im td:nth-child(3) { width: 81%; }
+.reveal .progress-im th:nth-child(2), .reveal .progress-im td:nth-child(2) { width: 17%; text-align: center; }
+.reveal .progress-im th:nth-child(3), .reveal .progress-im td:nth-child(3) { width: 78%; }
 
 .reveal .slides section.pf::before {
 content: "";
@@ -923,6 +923,21 @@ z-index: 30;
 .reveal .codebox pre { font-size: 0.52em; line-height: 1.14; margin: 0.15em 0; }
 .reveal .codebox code { font-size: 1em; }
 .reveal .outbox pre { font-size: 0.55em; line-height: 1.2; margin: 0.15em 0; background: #f6f8fa; }
+
+.reveal .figbox img { max-height: 330px !important; width: auto !important; display: block; margin: 0 auto; }
+
+.reveal section.lp3 .cell-code::before {
+content: "代码";
+display: block; width: fit-content; margin: 2px 0 4px;
+font: 700 0.6em/1.5 "Noto Sans CJK SC", sans-serif; color: #fff;
+background: #444; padding: 0 7px; border-radius: 3px;
+}
+.reveal section.lp3 .cell-output::before {
+content: "结果";
+display: block; width: fit-content; margin: 4px 0 2px;
+font: 700 0.6em/1.5 "Noto Sans CJK SC", sans-serif; color: #fff;
+background: #2ca02c; padding: 0 7px; border-radius: 3px;
+}
 </style>
   <style type="text/css">
 
@@ -1629,12 +1644,12 @@ display:block!important;
 </tr>
 <tr class="even">
 <td style="text-align: center;">6</td>
-<td style="text-align: center;">4.1～4.3</td>
+<td style="text-align: center;">4.1/4.3/4.4</td>
 <td>企业信息系统（一）：ERP、MES、PLM 与系统集成全景</td>
 </tr>
 <tr class="odd">
 <td style="text-align: center;">7</td>
-<td style="text-align: center;">4</td>
+<td style="text-align: center;">4.2/4.5/4.6、6</td>
 <td>企业信息系统（二）与 8D：CRM／WMS／APS，8D 八步与软件开发流程</td>
 </tr>
 <tr class="even">
