@@ -2266,7 +2266,45 @@ display:block!important;
 </section>
 <section id="微观状态等概率与最概然" class="slide level2">
 <h2>微观状态、等概率与最概然</h2>
-<p>2 个分子、左右两个半箱（隔板打开前各在一侧）： ::: {.txcompact} | 微观状态 | 分子 A | 分子 B | 归入的宏观状态 | |:–:|—|—|—| | 1 | 左 | 左 | 都在左（1 种） | | 2 | 左 | 右 | 左右各一 | | 3 | 右 | 左 | 左右各一（共 2 种） | | 4 | 右 | 右 | 都在右（1 种） | :::</p>
+<p>2 个分子、左右两个半箱（隔板打开前各在一侧）：</p>
+<div class="txcompact">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: center;">微观状态</th>
+<th>分子 A</th>
+<th>分子 B</th>
+<th>归入的宏观状态</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">1</td>
+<td>左</td>
+<td>左</td>
+<td>都在左（1 种）</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">2</td>
+<td>左</td>
+<td>右</td>
+<td>左右各一</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">3</td>
+<td>右</td>
+<td>左</td>
+<td>左右各一（共 2 种）</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">4</td>
+<td>右</td>
+<td>右</td>
+<td>都在右（1 种）</td>
+</tr>
+</tbody>
+</table>
+</div>
 <ul>
 <li>宏观状态只说“左右各几个”；微观状态要算清“谁在哪”（A 左 B 右与 A 右 B 左是两种）</li>
 <li>隔板打开后 4 种微观状态各占 <span class="math inline">\(1/4\)</span>；“左右各一”这一宏观状态占 2 种（概率 <span class="math inline">\(1/2\)</span>）——宏观概率＝所含微观状态数／总数</li>
@@ -2322,7 +2360,7 @@ display:block!important;
 <h2>最概然分布：<span class="math inline">\(W\)</span> 最大的那一种</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="5ec24a67" class="cell figw100" data-execution_count="1">
+<div id="f5e87b6b" class="cell figw100" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2525,7 +2563,7 @@ display:block!important;
 <h2>玻尔兹曼分布：温度决定占据的陡峭程度</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="ee4e6483" class="cell figw100" data-execution_count="2">
+<div id="e3534c78" class="cell figw100" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2582,6 +2620,67 @@ display:block!important;
 </blockquote>
 <aside class="notes">
 【超纲·选读】了解即可、不作考试要求 【承接】分布有了归一化因子 1/Q，本页定义 Q，并给出它与 F、S 的关系。 【要点】Q=Σe^{−βε} 定义、物理意义、温度依赖；F=−kT lnQ 与 S=(U−F)/T 是母函数的两条出口。 【提问】“T→0 时 Q 等于多少？”（等于最低能级的简并度，通常为 1）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="w-与-q一个数状态一个按能量加权" class="slide level2">
+<h2><span class="math inline">\(W\)</span> 与 <span class="math inline">\(Q\)</span>：一个数状态、一个按能量加权 *</h2>
+<div class="txcompact">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th></th>
+<th>微观状态数 <span class="math inline">\(W\)</span></th>
+<th>配分函数 <span class="math inline">\(Q\)</span></th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>定义</td>
+<td>给定 <span class="math inline">\(U,V,N\)</span> 的排法总数</td>
+<td>给定 <span class="math inline">\(T,V,N\)</span> 的加权和</td>
+</tr>
+<tr class="even">
+<td>式子</td>
+<td><span class="math inline">\(W=\dfrac{N!}{\prod_i n_i!}\)</span></td>
+<td><span class="math inline">\(Q=\sum_i g_ie^{-\beta\varepsilon_i}\)</span></td>
+</tr>
+<tr class="odd">
+<td>概率</td>
+<td>等概率 <span class="math inline">\(p_i=1/W\)</span></td>
+<td>玻尔兹曼 <span class="math inline">\(p_i=e^{-\beta\varepsilon_i}/Q\)</span></td>
+</tr>
+<tr class="even">
+<td>熵</td>
+<td><span class="math inline">\(S=k_B\ln W\)</span></td>
+<td><span class="math inline">\(S=k_B\ln Q+\dfrac{U}{T}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>微正则（<span class="math inline">\(U\)</span> 固定、可及态同能量 <span class="math inline">\(U\)</span>）：<span class="math inline">\(Q=We^{-\beta U}\)</span> ⇒ <span class="math inline">\(k_B\ln Q=k_B\ln W-\dfrac{U}{T}=S-\dfrac{U}{T}\)</span>——两种写法一致</li>
+<li>一句话：<span class="math inline">\(W\)</span> 只数“有多少种排法”，<span class="math inline">\(Q\)</span> 按能量给排法打折；<span class="math inline">\(T\to0\)</span> 时 <span class="math inline">\(Q\to W\)</span>（只剩基态）</li>
+</ul>
+<blockquote>
+<p><span class="math inline">\(W\)</span> 数排法、<span class="math inline">\(Q\)</span> 加权和：微正则下 <span class="math inline">\(Q=We^{-\beta U}\)</span>，两种熵只差 <span class="math inline">\(U/T\)</span>。</p>
+</blockquote>
+<aside class="notes">
+【承接】配分函数定义之后，立即回答“W 和 Q 到底什么关系”——学生最容易混的就是这两个。 【要点】W 数排法、Q 加权和；微正则 Q=W e^{−βU}；所以 k_B lnQ = k_B lnW − U/T。 【提问】“T→0 时 Q 等于什么？”（W——只剩基态，权重都等于 1）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2685,7 +2784,7 @@ display:block!important;
 <h2>从 <span class="math inline">\(Q\)</span> 算内能：加权平均 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="ef8e6302" class="cell figw100" data-execution_count="3">
+<div id="3fa603e9" class="cell figw100" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2721,14 +2820,14 @@ overflow: hidden!important;
 display:block!important;
 }</style></aside>
 </section>
-<section id="熵的统计定义sk_bln-w" class="slide level2">
-<h2>熵的统计定义：<span class="math inline">\(S=k_B\ln W\)</span></h2>
+<section id="熵的统计定义与一般形式sk_bln-w" class="slide level2">
+<h2>熵的统计定义与一般形式：<span class="math inline">\(S=k_B\ln W\)</span></h2>
 <div class="txbox">
 <p><span class="math inline">\(S=k_B\ln W\)</span>；等价写法 <span class="math inline">\(S=-k_B\sum_i p_i\ln p_i\)</span></p>
 </div>
 <ul>
 <li>微正则系综：孤立系统 <span class="math inline">\(N\)</span>、<span class="math inline">\(V\)</span>、<span class="math inline">\(U\)</span> 固定，每个可及微观状态概率相同 <span class="math inline">\(p=1/W\)</span></li>
-<li>定义 <span class="math inline">\(S=k_B\ln W\)</span>（熵是微观状态数的对数）；<span class="math inline">\(p_i=1/W\)</span> 代入即得等价写法</li>
+<li>定义 <span class="math inline">\(S=k_B\ln W\)</span>（熵是微观状态数的对数）；<span class="math inline">\(p_i=1/W\)</span> 代入即得一般形式 <span class="math inline">\(S=-k_B\sum p_i\ln p_i\)</span>——只依赖 <span class="math inline">\(p_i\)</span>、不依赖系综</li>
 <li><span class="math inline">\(k_B\)</span> 只是单位换算（无量纲对数 → J·K⁻¹）；<span class="math inline">\(W=1\)</span> 时 <span class="math inline">\(S=0\)</span>（第三定律）</li>
 <li>广延性：<span class="math inline">\(W=W_1W_2\)</span> ⇒ <span class="math inline">\(S=S_1+S_2\)</span>（对数相加）</li>
 </ul>
@@ -2737,34 +2836,6 @@ display:block!important;
 </blockquote>
 <aside class="notes">
 【承接】玻尔兹曼分布给出“怎么占”，这一页给出“熵是什么”，并把两种写法合并成一个定义。 【要点】ln W 与 −Σp lnp 两个式子都板书；k_B 只是单位换算；W=1→S=0。 【提问】“为什么取对数不直接正比于 W？”（取对数才广延：W 相乘、S 相加）
-<style type="text/css">
-span.MJX_Assistive_MathML {
-position:absolute!important;
-clip: rect(1px, 1px, 1px, 1px);
-padding: 1px 0 0 0!important;
-border: 0!important;
-height: 1px!important;
-width: 1px!important;
-overflow: hidden!important;
-display:block!important;
-}</style></aside>
-</section>
-<section id="熵的统计表达式一般形式" class="slide level2">
-<h2>熵的统计表达式：一般形式 *</h2>
-<div class="txbox">
-<p><span class="math inline">\(S=-k_B\sum_i p_i\ln p_i\)</span>（对任意概率分布 <span class="math inline">\(p_i\)</span> 成立）</p>
-</div>
-<ul>
-<li>这是熵的<strong>一般形式</strong>：只依赖概率分布，不依赖哪个系综——先立住它，后面都是代入不同的 <span class="math inline">\(p_i\)</span></li>
-<li>微正则（等概率）：<span class="math inline">\(p_i=1/W\)</span> 代入 ⇒ <span class="math inline">\(S=k_B\ln W\)</span>（上一页的统计定义）</li>
-<li>正则（玻尔兹曼分布）：<span class="math inline">\(p_i=e^{-\beta\varepsilon_i}/Q\)</span> 代入 ⇒ <span class="math inline">\(S=k_B\ln Q+\dfrac{U}{T}\)</span>（后面推导）</li>
-<li>三个式子不是三个定义，是同一个熵在三种约束下的写法</li>
-</ul>
-<blockquote>
-<p>一般形式先立住：<span class="math inline">\(S=-k_B\sum p_i\ln p_i\)</span>；换约束只是换 <span class="math inline">\(p_i\)</span>。</p>
-</blockquote>
-<aside class="notes">
-【承接】统计定义给 ln W 之后，先立一般形式——后面正则/巨正则都是代入 p_i。 【要点】S=−kB Σ p_i ln p_i 是最一般写法；微正则→kB ln W；正则→kB lnQ+U/T。 【提问】“等概率时一般形式变成什么？”（ln W——上一页）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2816,7 +2887,7 @@ display:block!important;
 <h2>温度是内能的表现：<span class="math inline">\(U=\frac{3}{2}Nk_BT\)</span></h2>
 <div class="figcols">
 <div class="figcol">
-<div id="3ba4f6ca" class="cell figw100" data-execution_count="4">
+<div id="6744d008" class="cell figw100" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2856,7 +2927,7 @@ display:block!important;
 <h2>能量均分与热容：<span class="math inline">\(C_V\)</span> 的台阶</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="2c47106d" class="cell figw100" data-execution_count="5">
+<div id="43cc2890" class="cell figw100" data-execution_count="5">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2896,7 +2967,7 @@ display:block!important;
 <h2>热波长：决定量子还是经典的尺子 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="4a6ac5a2" class="cell figw100" data-execution_count="6">
+<div id="0e4e8821" class="cell figw100" data-execution_count="6">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3029,7 +3100,7 @@ display:block!important;
 <h2>气体过程的熵变（二）：p–V 图、自由膨胀与路径无关 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="be846b0c" class="cell figw100" data-execution_count="7">
+<div id="f41eb86b" class="cell figw100" data-execution_count="7">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3132,7 +3203,7 @@ display:block!important;
 <h2>例题：1 mol Ar 的两条路算 <span class="math inline">\(\Delta S\)</span></h2>
 <div class="figcols">
 <div class="figcol">
-<div id="3f4b98f5" class="cell figw100" data-execution_count="8">
+<div id="17f1bfe9" class="cell figw100" data-execution_count="8">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3371,7 +3442,7 @@ display:block!important;
 <h2>例题：二能级系统算内能与熵</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="1060436b" class="cell figw100" data-execution_count="9">
+<div id="307c2d72" class="cell figw100" data-execution_count="9">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3411,7 +3482,7 @@ display:block!important;
 <h2>例题：<span class="math inline">\(S=k_B\ln W\)</span> 估算混合熵</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="086dd551" class="cell figw100" data-execution_count="10">
+<div id="cec0b238" class="cell figw100" data-execution_count="10">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3497,7 +3568,7 @@ display:block!important;
 <h2>公理一：平衡态由 <span class="math inline">\(U\)</span>、<span class="math inline">\(V\)</span>、<span class="math inline">\(N\)</span> 决定</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="653a0853" class="cell figw100" data-execution_count="11">
+<div id="af0d8938" class="cell figw100" data-execution_count="11">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3539,7 +3610,7 @@ display:block!important;
 <h2>公理二：熵极大原理</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="6f5fa933" class="cell figw100" data-execution_count="12">
+<div id="ad5e32b1" class="cell figw100" data-execution_count="12">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3582,7 +3653,7 @@ display:block!important;
 <h2>公理三：熵是可加、可微、单调增的广延量</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="4c1b76b2" class="cell figw100" data-execution_count="13">
+<div id="b660bc56" class="cell figw100" data-execution_count="13">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3625,7 +3696,7 @@ display:block!important;
 <h2>公理四：能斯特定理与熵的零点</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="ae17cbab" class="cell figw100" data-execution_count="14">
+<div id="438db150" class="cell figw100" data-execution_count="14">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3724,7 +3795,7 @@ display:block!important;
 <h2>熵极大与混合熵：平衡的两个图像 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="ab4df9c4" class="cell figw100" data-execution_count="15">
+<div id="699fba17" class="cell figw100" data-execution_count="15">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3932,7 +4003,7 @@ display:block!important;
 <h2>例题：一个完整的账（一）：两条路径与 p–V 图</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="8ee989f8" class="cell figw100" data-execution_count="16">
+<div id="aa13ac52" class="cell figw100" data-execution_count="16">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -4082,7 +4153,7 @@ display:block!important;
 <h2>放热不是通行证：吸热也自发</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="44fc4f5d" class="cell figw100" data-execution_count="17">
+<div id="77a41754" class="cell figw100" data-execution_count="17">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -4106,6 +4177,77 @@ display:block!important;
 </div>
 <aside class="notes">
 【承接】四个自发例之后立刻给反例：放热论一页破产。 【要点】硝酸铵溶解是主角：冰袋化学式写黑板；线索句“混乱度增大”圈出。 【提问】“水蒸发吸热，为什么湿衣服还能干？”（混乱度增大）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="熵的一张家谱六种写法收口" class="slide level2">
+<h2>熵的一张家谱：六种写法收口 *</h2>
+<div class="txcompact">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>层次</th>
+<th>熵的写法</th>
+<th>用在哪</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>微观状态数</td>
+<td><span class="math inline">\(S=k_B\ln W\)</span></td>
+<td>微正则、第三定律 <span class="math inline">\(W=1\)</span></td>
+</tr>
+<tr class="even">
+<td>一般概率</td>
+<td><span class="math inline">\(S=-k_B\sum_i p_i\ln p_i\)</span></td>
+<td>任意分布（本讲起点）</td>
+</tr>
+<tr class="odd">
+<td>配分函数</td>
+<td><span class="math inline">\(S=k_B\ln Q+\dfrac{U}{T}\)</span></td>
+<td>正则、JANAF 第 3 列</td>
+</tr>
+<tr class="even">
+<td>巨正则</td>
+<td><span class="math inline">\(S=k_B\ln\Xi+\dfrac{U-\mu N}{T}\)</span></td>
+<td>开放系统（选读）</td>
+</tr>
+<tr class="odd">
+<td>热力学</td>
+<td><span class="math inline">\(\mathrm{d}S=\dfrac{1}{T}\mathrm{d}U+\dfrac{p}{T}\mathrm{d}V-\dfrac{\mu}{T}\mathrm{d}N\)</span></td>
+<td>公理、<span class="math inline">\(T\)</span>/<span class="math inline">\(p\)</span>/<span class="math inline">\(\mu\)</span> 偏导</td>
+</tr>
+<tr class="even">
+<td>过程与数据</td>
+<td><span class="math inline">\(\Delta S=\int\dfrac{C_p}{T}\mathrm{d}T\)</span>、<span class="math inline">\(\Delta_rS^\circ=\sum\nu S^\circ\)</span></td>
+<td>计算与查表</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>六行是同一个熵：从“数排法”到“查表算 <span class="math inline">\(\Delta S\)</span>”，只是换约束、换变量</li>
+<li>第二定律把它们统一成判据：<span class="math inline">\(\Delta S_{\rm tot}\ge0\)</span></li>
+</ul>
+<blockquote>
+<p>一个熵，六种写法：数排法、写成概率、配分函数、巨正则、热力学微分、过程积分——约束一变，式子跟着变。</p>
+</blockquote>
+<aside class="notes">
+【承接】第一部分收口：把全讲出现的六种熵写法列成一张表，学生照着这张表回忆。 【要点】六行同一件事；考试常用第 1、3、6 行（lnW、配分函数、∫Cp/T）。 【提问】“JANAF 第 3 列对应哪一行？”（配分函数/∫Cp/T 那一类）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -4200,7 +4342,7 @@ display:block!important;
 <h2>系统与环境：先圈出算账对象</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="b693bfb8" class="cell figw100" data-execution_count="18">
+<div id="b50bd263" class="cell figw100" data-execution_count="18">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -4244,7 +4386,7 @@ display:block!important;
 <h2>状态函数只看起点终点</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="f9825624" class="cell figw100" data-execution_count="19">
+<div id="39d888be" class="cell figw100" data-execution_count="19">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -4490,7 +4632,7 @@ display:block!important;
 <h2>体积功 w=−pΔV：膨胀吐功压缩受功</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="8741e868" class="cell" data-execution_count="20">
+<div id="b182ddb5" class="cell" data-execution_count="20">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -4932,7 +5074,7 @@ display:block!important;
 <h2>标准状态：热数据的公共坐标系</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="ba8d0c5f" class="cell" data-execution_count="21">
+<div id="ae087e85" class="cell" data-execution_count="21">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -5282,7 +5424,7 @@ display:block!important;
 <h2>热容随温度长大：Cp–T 四条曲线 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="88cfc898" class="cell figw100" data-execution_count="22">
+<div id="ea0e5ca9" class="cell figw100" data-execution_count="22">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -5322,7 +5464,7 @@ display:block!important;
 <h2>基尔霍夫定律：反应焓随温度漂移 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="ea7df2f9" class="cell figw100" data-execution_count="23">
+<div id="98a04fbb" class="cell figw100" data-execution_count="23">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -5709,7 +5851,7 @@ display:block!important;
 <h2>高温计算为什么不能套 298 K 数据</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="b326ed96" class="cell figw100" data-execution_count="24">
+<div id="df6b5950" class="cell figw100" data-execution_count="24">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -5995,7 +6137,7 @@ display:block!important;
 <h2>八列的推导链：从 <span class="math inline">\(H\)</span> 出发（数据图） *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="3ca0702d" class="cell figw100" data-execution_count="25">
+<div id="4f81d00d" class="cell figw100" data-execution_count="25">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6109,7 +6251,7 @@ display:block!important;
 <h2>用 JANAF 算反应焓与 ΔG、logK *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="e592415b" class="cell figw100" data-execution_count="26">
+<div id="194b6694" class="cell figw100" data-execution_count="26">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6235,7 +6377,7 @@ display:block!important;
 <h2>读表练习一：水蒸气三行 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="e1888f09" class="cell" data-execution_count="27">
+<div id="2cd9c2d1" class="cell" data-execution_count="27">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6275,7 +6417,7 @@ display:block!important;
 <h2>读表练习二：H₂ 与 O₂ 的零点行 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="8dfa467e" class="cell figw100" data-execution_count="28">
+<div id="384585d0" class="cell figw100" data-execution_count="28">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6315,7 +6457,7 @@ display:block!important;
 <h2>两套零点：用 H₂O 从 H₂、O₂ 算一遍 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="a9433419" class="cell figw100" data-execution_count="29">
+<div id="05d28abe" class="cell figw100" data-execution_count="29">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6459,7 +6601,7 @@ display:block!important;
 <h2>标准摩尔生成焓：物质的能量出生证</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="a0cb0cb6" class="cell figw100" data-execution_count="30">
+<div id="2def3cf5" class="cell figw100" data-execution_count="30">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6499,7 +6641,7 @@ display:block!important;
 <h2>最稳定单质：约定为零</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="6c2885bf" class="cell figw100" data-execution_count="31">
+<div id="4ec02e55" class="cell figw100" data-execution_count="31">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6616,7 +6758,7 @@ display:block!important;
 <h2>常见生成焓：负得越多越稳定</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="87b81a36" class="cell figw100" data-execution_count="32">
+<div id="56cc60ef" class="cell figw100" data-execution_count="32">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6688,7 +6830,7 @@ display:block!important;
 <h2>Hess 的能级阶梯：C→CO→CO₂</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="6073cc11" class="cell figw95" data-execution_count="33">
+<div id="b2cdd09a" class="cell figw95" data-execution_count="33">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6799,7 +6941,7 @@ display:block!important;
 <h2>拆键与装键：能量剖面示意 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="3c8482ec" class="cell figw100" data-execution_count="34">
+<div id="11b1cd6b" class="cell figw100" data-execution_count="34">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6842,7 +6984,7 @@ display:block!important;
 <h2>例题：Hess 求 C→CO 的反应焓</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="744fed31" class="cell figw100" data-execution_count="35">
+<div id="465ff2f2" class="cell figw100" data-execution_count="35">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6882,7 +7024,7 @@ display:block!important;
 <h2>例题：CO 与水蒸气的反应热</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="aca52e39" class="cell" data-execution_count="36">
+<div id="4713a96b" class="cell" data-execution_count="36">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -6959,7 +7101,7 @@ display:block!important;
 <h2>例题：甲烷燃烧焓的两行水</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="7e97534f" class="cell figw100" data-execution_count="37">
+<div id="d40971ff" class="cell figw100" data-execution_count="37">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7114,7 +7256,7 @@ display:block!important;
 <h2>熵：理论计算与 JANAF 对比（Ar 三路互检）</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="af514e11" class="cell figw100" data-execution_count="38">
+<div id="a3c86fc3" class="cell figw100" data-execution_count="38">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7153,7 +7295,7 @@ display:block!important;
 <h2>熵的量级：气 200、液 70、石墨 5.7</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="c28092f6" class="cell figw100" data-execution_count="39">
+<div id="78416988" class="cell figw100" data-execution_count="39">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7193,7 +7335,7 @@ display:block!important;
 <h2>加热曲线：相变平台就是熵的台阶 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="8000a290" class="cell figw100" data-execution_count="40">
+<div id="8eb1cbb4" class="cell figw100" data-execution_count="40">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7236,7 +7378,7 @@ display:block!important;
 <h2>反应熵变的算法：ΣνS° 与数气体分子</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="a9b2efd2" class="cell" data-execution_count="41">
+<div id="21ec7f82" class="cell" data-execution_count="41">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7276,7 +7418,7 @@ display:block!important;
 <h2>例题：2NO+O₂ 的熵变</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="eb370845" class="cell" data-execution_count="42">
+<div id="e7880752" class="cell" data-execution_count="42">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7317,7 +7459,7 @@ display:block!important;
 <h2>例题：合成氨的熵变</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="e53b37a6" class="cell figw100" data-execution_count="43">
+<div id="28f5897c" class="cell figw100" data-execution_count="43">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7427,7 +7569,7 @@ display:block!important;
 <h2>ΔG 判据：负自发、零平衡、正逆行</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="19e7e7dc" class="cell figw100" data-execution_count="44">
+<div id="509094b2" class="cell figw100" data-execution_count="44">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7470,7 +7612,7 @@ display:block!important;
 <h2>转变温度：自发的开关</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="f014c83c" class="cell" data-execution_count="45">
+<div id="a8cfaf47" class="cell" data-execution_count="45">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7513,7 +7655,7 @@ display:block!important;
 <h2>标准摩尔生成 Gibbs 函数</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="86c5455b" class="cell" data-execution_count="46">
+<div id="98caade6" class="cell" data-execution_count="46">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7623,7 +7765,7 @@ display:block!important;
 <h2>四象限：焓熵符号定温度区间</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="fbded15d" class="cell figw100" data-execution_count="47">
+<div id="f3797920" class="cell figw100" data-execution_count="47">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7663,7 +7805,7 @@ display:block!important;
 <h2>ΔG–T 直线：斜率 −ΔS、交点 T转</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="3ae981d0" class="cell figw100" data-execution_count="48">
+<div id="cb66cd72" class="cell figw100" data-execution_count="48">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7703,7 +7845,7 @@ display:block!important;
 <h2>G–ξ 曲线：平衡是最低点 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="fcc276be" class="cell figw100" data-execution_count="49">
+<div id="4749a0db" class="cell figw100" data-execution_count="49">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7746,7 +7888,7 @@ display:block!important;
 <h2>例题：CaCO₃ 分解的方向与最低温度</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="3943925b" class="cell figw100" data-execution_count="50">
+<div id="e0a25071" class="cell figw100" data-execution_count="50">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7786,7 +7928,7 @@ display:block!important;
 <h2>热力学函数随温度：H<span class="math inline">\(_2\)</span>O 的四张图</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="a5ee2627" class="cell figw100" data-execution_count="51">
+<div id="9d719447" class="cell figw100" data-execution_count="51">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7826,7 +7968,7 @@ display:block!important;
 <h2>多讲几个分子（一）：<span class="math inline">\(C_p^\circ\)</span> 随温度（7 个分子）</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="c30fe36f" class="cell figw100" data-execution_count="52">
+<div id="449ac422" class="cell figw100" data-execution_count="52">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -7866,7 +8008,7 @@ display:block!important;
 <h2>多讲几个分子（二）：<span class="math inline">\(S^\circ\)</span> 与 <span class="math inline">\(\Delta_fG^\circ\)</span> 随温度（7 个分子）</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="cf14206b" class="cell figw100" data-execution_count="53">
+<div id="e31eafac" class="cell figw100" data-execution_count="53">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8029,7 +8171,7 @@ display:block!important;
 <h2>van’t Hoff 方程：K 的温度方程</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="acf6dbf3" class="cell" data-execution_count="54">
+<div id="b5b9f5c1" class="cell" data-execution_count="54">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8072,7 +8214,7 @@ display:block!important;
 <h2>van’t Hoff 图：lnK 对 1/T 是直线</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="a61b905a" class="cell figw100" data-execution_count="55">
+<div id="db512275" class="cell figw100" data-execution_count="55">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8112,7 +8254,7 @@ display:block!important;
 <h2>例题：van’t Hoff 数值验证</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="89f239c0" class="cell figw100" data-execution_count="56">
+<div id="1e23d8eb" class="cell figw100" data-execution_count="56">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8152,7 +8294,7 @@ display:block!important;
 <h2>绝热火焰温度：能量守恒解方程 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="66ff1094" class="cell" data-execution_count="57">
+<div id="6723241d" class="cell" data-execution_count="57">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8241,7 +8383,7 @@ display:block!important;
 <h2>燃料与食物：同一本能量账 *</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="2a699255" class="cell figw100" data-execution_count="58">
+<div id="0c9eec8f" class="cell figw100" data-execution_count="58">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8403,7 +8545,7 @@ display:block!important;
 <h2>例题：汽化熵与微观状态数</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="cfc0e74c" class="cell figw100" data-execution_count="59">
+<div id="32a8db3d" class="cell figw100" data-execution_count="59">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8443,7 +8585,7 @@ display:block!important;
 <h2>例题：混合热的熵变</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="9ad27bab" class="cell figw100" data-execution_count="60">
+<div id="f3bb7212" class="cell figw100" data-execution_count="60">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -8601,7 +8743,7 @@ display:block!important;
 <h2>历年真题答案与解析（2025-2026）</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="2cc2999f" class="cell figw100" data-execution_count="61">
+<div id="d020c8db" class="cell figw100" data-execution_count="61">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
