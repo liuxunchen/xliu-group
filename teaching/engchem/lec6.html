@@ -2568,10 +2568,10 @@ U 形管三连拍：初始净流向溶液 → 平衡时液柱高差对应渗透�
 </div>
 <div class="txtcol">
 <ul>
-<li>公式：<span class="math inline">\(\Pi=cRT\)</span>；稀溶液 <span class="math inline">\(\Pi\approx b_BRT\)</span>，电解质乘 <span class="math inline">\(i\)</span>：<span class="math inline">\(\Pi=icRT\)</span></li>
-<li>U 形管三连拍：初始净流向溶液 → 平衡液柱高差 = <span class="math inline">\(\Pi\)</span> → 外加压强可压平</li>
-<li>量级：<span class="math inline">\(b=0.56\)</span> mol/kg 时 <span class="math inline">\(\Pi\approx1.4\)</span> MPa≈14 atm，四个效应里信号最大</li>
-<li>适用：稀溶液、半透膜只透溶剂；与气体方程同形 <span class="math inline">\(\Pi V=nRT\)</span></li>
+<li><strong>例</strong>：25 °C、0.10 mol/L 葡萄糖，<span class="math inline">\(\Pi=cRT\approx248\)</span> kPa（约 25 m 水柱）</li>
+<li><strong>解释</strong>：半透膜只让水过，水从稀侧净流向溶液侧；平衡时液柱高差对应的额外压强就是 <span class="math inline">\(\Pi\)</span></li>
+<li>定量：<span class="math inline">\(\Pi=cRT\)</span>；稀溶液 <span class="math inline">\(\Pi\approx b_BRT\)</span>，电解质乘 <span class="math inline">\(i\)</span>；与气体方程同形 <span class="math inline">\(\Pi V=nRT\)</span></li>
+<li><strong>量级</strong>：<span class="math inline">\(b=0.56\)</span> mol/kg 时 <span class="math inline">\(\Pi\approx1.4\)</span> MPa，四个效应里信号最大；适用：稀溶液、半透膜只透溶剂</li>
 </ul>
 <blockquote>
 <p>渗透压不是“溶质推的”，而是“水被拉过去”产生的液柱压强。</p>
@@ -2579,7 +2579,7 @@ U 形管三连拍：初始净流向溶液 → 平衡时液柱高差对应渗透�
 </div>
 </div>
 <aside class="notes">
-【承接】凝固点法测分子量之后，换一个信号更强的性质：渗透压。 【要点】<span class="math inline">\(\Pi=cRT\)</span>；电解质乘 <span class="math inline">\(i\)</span>；U 形管三连拍给出定义。 【提问】“0.1 mol/L 葡萄糖的 Π 相当于多高水柱？”（25 m）
+【承接】凝固点法测分子量之后，换一个信号更强的性质：渗透压。 【本页 4 分钟】先给数字例子，再回到 U 形管解释“水被拉过去”。 【要点】0.10 mol/L 葡萄糖、25 °C → 248 kPa（约 25 m 水柱）；<span class="math inline">\(\Pi=cRT\)</span>；电解质乘 <span class="math inline">\(i\)</span>。 【提问】“哪边的水会往哪边跑？”（稀侧→溶液侧；外加压力 <span class="math inline">\(\Pi\)</span> 才能压平）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2703,16 +2703,17 @@ display:block!important;
 </section>
 <section id="公式推导一raoult沸点与凝固点" class="slide level2">
 <h2>公式推导（一）：Raoult、沸点与凝固点</h2>
-<p>理想稀溶液：<span class="math inline">\(\mu_A=\mu_A^*+RT\ln x_A\)</span>，<span class="math inline">\(x_B\ll1\)</span> 时 <span class="math inline">\(\ln x_A\approx-x_B\)</span>。</p>
-<p><strong>Raoult 定律</strong>：同温下纯溶剂与溶液中的溶剂分别与蒸气平衡，两式相减得 <span class="math display">\[p_A=p_A^*x_A,\qquad \Delta p=p_A^*x_B\]</span> （<span class="math inline">\(\mu_A(l)=\mu_A(g)\)</span>、<span class="math inline">\(\mu_A^*(l)=\mu_A^*(g)\)</span> 相减，<span class="math inline">\(RT\ln(p_A/p_A^*)=RT\ln x_A\)</span>。）</p>
-<p><strong>沸点与凝固点</strong>：溶液中的溶剂与纯气相（沸点）或纯固相（凝固点）平衡；在 <span class="math inline">\(T_b^*\)</span>、<span class="math inline">\(T_f^*\)</span> 附近展开，并用 <span class="math inline">\(x_B\approx b_BM_A\)</span>： <span class="math display">\[\Delta T_b=K_bb_B,\quad K_b=\frac{RT_b^{*2}M_A}{\Delta H_{\rm vap}};\qquad
+<p>理想稀溶液 <span class="math inline">\(\mu_A=\mu_A^*+RT\ln x_A\)</span>；同温气液平衡相减得 <span class="math inline">\(p_A=p_A^*x_A\)</span>、<span class="math inline">\(\Delta p=p_A^*x_B\)</span>。</p>
+<p><strong>沸点/凝固点（展开前）</strong>：由 <span class="math inline">\(\mu_A^*(g/s)=\mu_A^*(l)+RT\ln x_A\)</span> 积分得 <span class="math display">\[\ln x_A=\frac{\Delta H_{\rm vap}}{R}\left(\frac1{T_b}-\frac1{T_b^*}\right);\qquad
+\ln x_A=-\frac{\Delta H_{\rm fus}}{R}\left(\frac1{T_f}-\frac1{T_f^*}\right).\]</span></p>
+<p><strong>展开后</strong>（在 <span class="math inline">\(T_b^*\)</span>、<span class="math inline">\(T_f^*\)</span> 附近用 <span class="math inline">\(\ln x_A\approx-x_B\)</span>、<span class="math inline">\(x_B\approx b_BM_A\)</span>）： <span class="math display">\[\Delta T_b=K_bb_B,\quad K_b=\frac{RT_b^{*2}M_A}{\Delta H_{\rm vap}};\qquad
 \Delta T_f=K_fb_B,\quad K_f=\frac{RT_f^{*2}M_A}{\Delta H_{\rm fus}}\]</span></p>
 <ul>
-<li>近似：稀溶液、理想溶液、难挥发溶质、无额外相变；电解质在 <span class="math inline">\(b_B\)</span> 前乘 <span class="math inline">\(i\)</span></li>
-<li><span class="math inline">\(K_b\)</span>、<span class="math inline">\(K_f\)</span> 只由溶剂决定（<span class="math inline">\(M_A\)</span> 为溶剂摩尔质量）</li>
+<li>van’t Hoff 形式 <span class="math inline">\(\Delta T\approx iKb_B\)</span> 只在稀溶液极限成立；严格式用溶剂活度 <span class="math inline">\(a_A\)</span> 代替 <span class="math inline">\(x_A\)</span>；<span class="math inline">\(i\)</span> 是表观粒子数（强电解质 <span class="math inline">\(\to\nu\)</span>，弱电解质 <span class="math inline">\(1+\alpha(\nu-1)\)</span>），随浓度变</li>
+<li>近似：稀溶液、理想溶液、难挥发溶质、无额外相变；<span class="math inline">\(K_b\)</span>、<span class="math inline">\(K_f\)</span> 只由溶剂决定</li>
 </ul>
 <aside class="notes">
-【本页 4 分钟】先写 μ_A=μ_A*+RT ln x_A；再对气液平衡、纯相平衡分别列式。 【要点】Raoult 是气液两相 μ 相等；Kb/Kf 是溶液与纯气/纯固 μ 相等，在纯溶剂相变点附近展开。 【近似】ln x_A≈−x_B；x_B≈b M_A；稀溶液、难挥发溶质、无额外相变。 【提问】“Kf 为什么比 Kb 大？”（ΔHfus≪ΔHvap，分母小）
+【本页 5 分钟】先写 μ 平衡；不展开，直接积分到 ln x_A 的两个式子；再在相变点附近展开。 【要点】展开前是 ln x_A，展开后才出现 ΔT=Kb b；i 是表观粒子数，只有稀溶液极限才写成 ΔT≈iKb（M_A 为溶剂摩尔质量）。 【严格】用溶剂活度 a_A；a_A=x_A 只在理想稀溶液成立。 【提问】“Kf 为什么比 Kb 大？”（ΔHfus≪ΔHvap，分母小）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2729,7 +2730,7 @@ display:block!important;
 <h2>公式推导（二）：渗透压与常数核对</h2>
 <p>外压 <span class="math inline">\(\Pi\)</span> 使溶剂化学势升高 <span class="math inline">\(V_A\Pi\)</span>，与稀释项 <span class="math inline">\(RT\ln x_A\)</span> 抵消： <span class="math display">\[\Pi=-\frac{RT}{V_A}\ln x_A\approx\frac{RT}{V_A}x_B\approx c_BRT\]</span></p>
 <ul>
-<li>半透膜只透溶剂；<span class="math inline">\(V_A\)</span> 为纯溶剂摩尔体积，<span class="math inline">\(c_B\)</span> 为溶质物质的量浓度；电解质乘 <span class="math inline">\(i\)</span></li>
+<li>半透膜只透溶剂；<span class="math inline">\(V_A\)</span> 为纯溶剂摩尔体积，<span class="math inline">\(c_B\)</span> 为溶质物质的量浓度；严格式用 <span class="math inline">\(a_A\)</span>，稀溶液极限下电解质按表观粒子数乘 <span class="math inline">\(i\)</span></li>
 <li>水的常数核对：<span class="math inline">\(K_f=1.86\)</span>、<span class="math inline">\(K_b=0.512\)</span> K·kg/mol；<span class="math inline">\(K_f/K_b\approx3.6\)</span></li>
 <li>原因：<span class="math inline">\(\Delta H_{\rm fus}\ll\Delta H_{\rm vap}\)</span>，凝固点法更灵敏，适合测小分子摩尔质量</li>
 </ul>
@@ -2737,7 +2738,7 @@ display:block!important;
 <p>四式同源：Raoult 用气液平衡，<span class="math inline">\(K_b\)</span>、<span class="math inline">\(K_f\)</span> 用纯相平衡，<span class="math inline">\(\Pi\)</span> 用外压平衡。</p>
 </blockquote>
 <aside class="notes">
-【本页 3 分钟】先把外压项 V_AΠ 写成 μ 增量，与 RT ln x_A 抵消。 【要点】Π≈(RT/V_A)x_B≈cRT；半透膜只透溶剂。 【核对】水 Kf=1.86、Kb=0.512；Kf/Kb≈3.6 来自熔化焓远小于汽化焓。 【提问】“电解质为什么乘 i？”（粒子数按 i 倍计）
+【本页 3 分钟】先把外压项 V_AΠ 写成 μ 增量，与 RT ln x_A 抵消。 【要点】Π≈(RT/V_A)x_B≈cRT；半透膜只透溶剂。 【核对】水 Kf=1.86、Kb=0.512；Kf/Kb≈3.6 来自熔化焓远小于汽化焓。 【提问】“电解质为什么乘 i？”（i 是表观粒子数；只有稀溶液极限成立，严格式用 a_A）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
