@@ -1856,31 +1856,56 @@ display:block!important;
 <section id="本讲一句话问题与路线图" class="slide level2">
 <h2>本讲一句话问题与路线图</h2>
 <div class="txq">
-<p>一通电，电势为什么偏？偏多少、怎么测？</p>
+<p>一通电，电势为什么偏？真实电极怎么算？偏多少、怎么测、怎么用？</p>
 </div>
-<div class="txflow">
-<div class="txstep">
-<p><strong>① 电极过程与极化</strong> 界面、电荷转移<br>
-传质、欧姆与超电势</p>
-</div>
-<div class="txarr">
-<p>→</p>
-</div>
-<div class="txstep dest">
-<p><strong>② 电化学测量</strong> 三电极、LSV/CV<br>
-EIS、工作站</p>
-</div>
+<div class="txcompact">
+<table class="caption-top">
+<colgroup>
+<col style="width: 40%">
+<col style="width: 30%">
+<col style="width: 30%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: center;">部分</th>
+<th>主线</th>
+<th>回答什么</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: center;">① 电极过程与极化</td>
+<td>界面/电荷转移/浓差</td>
+<td>一取电流，电势为什么偏</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">② 多孔电极、传质与电催化</td>
+<td>孔内传质、RDE、电催化</td>
+<td>真实电极不是平面，电流怎么算</td>
+</tr>
+<tr class="odd">
+<td style="text-align: center;">③ 电化学测量与工作站</td>
+<td>三电极、CV/EIS、电路</td>
+<td>偏离怎么测出来</td>
+</tr>
+<tr class="even">
+<td style="text-align: center;">④ 测量进阶与工程应用</td>
+<td>EIS 进阶、腐蚀、电池、传感器</td>
+<td>怎么测深、测准、用于工程</td>
+</tr>
+</tbody>
+</table>
 </div>
 <ul>
-<li>两站 = 两个部分：先把电流加上去看偏离（极化），再把偏离测出来（测量与工作站）</li>
+<li>两条主线、四个部分：①② 回答“为什么偏”，③④ 回答“怎么测、怎么用”</li>
 <li>起点：第 7 讲给的是不取电流的平衡电势 <span class="math inline">\(E_{\rm eq}\)</span>；本讲加一个电流 <span class="math inline">\(i\)</span>，电势变成 <span class="math inline">\(E=E_{\rm eq}-\eta\)</span></li>
-<li>终点：三电极 + 恒电位仪/工作站，把 <span class="math inline">\(\eta\)</span>、<span class="math inline">\(i_0\)</span>、<span class="math inline">\(R_{ct}\)</span>、<span class="math inline">\(C_{dl}\)</span> 测出来（第 9、10 讲接着用）</li>
+<li>终点：三电极 + 恒电位仪/工作站，把 <span class="math inline">\(\eta\)</span>、<span class="math inline">\(i_0\)</span>、<span class="math inline">\(R_{ct}\)</span>、<span class="math inline">\(C_{dl}\)</span> 测出来；第 9、10 讲接着用</li>
 </ul>
 <blockquote>
 <p>平衡电势回答“应该多少”，极化与测量回答“实际多少、怎么知道”。</p>
 </blockquote>
 <aside class="notes">
-【承接】第 7 讲从化学势推能斯特、给出 <span class="math inline">\(E^\circ\)</span> 与电池；本讲接“一取电流为什么偏、偏离怎么测”。 【本页 2 分钟】指两站各一句；强调第 7 讲是不取电流的平衡值，本讲开始有电流。 【提问】“实际电池放久了电压下降，是 E° 变了吗？”（不是，是浓度与极化）
+【承接】第 7 讲从化学势推能斯特、给出 <span class="math inline">\(E^\circ\)</span> 与电池；本讲接“一取电流为什么偏、偏离怎么测”。 【本页 2 分钟】指四个部分：前两部分“为什么偏”，后两部分“怎么测”。 【提问】“实际电池放久了电压下降，是 E° 变了吗？”（不是，是浓度与极化）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1904,8 +1929,8 @@ display:block!important;
 <p>→</p>
 </div>
 <div class="txstep warm">
-<p><strong>本讲</strong> 电极过程与极化<br>
-三电极、CV、EIS</p>
+<p><strong>本讲</strong> 电极过程与极化；多孔/电催化<br>
+三电极、CV/EIS；测量进阶</p>
 </div>
 <div class="txarr">
 <p>→</p>
@@ -1916,15 +1941,15 @@ display:block!important;
 </div>
 </div>
 <ul>
-<li>第 7 讲回答“电势怎么来、电池怎么搭、怎么用”；本讲回答“一取电流为什么偏、偏离怎么测”</li>
+<li>第 7 讲回答“电势怎么来、电池怎么搭、怎么用”；本讲回答“一通电为什么偏、怎么算、怎么测”</li>
 <li>上游接口：第 5 讲活化能（电荷转移）、第 6 讲配位与沉淀（第 7 讲应用已用）；第 7 讲的 <span class="math inline">\(E^\circ\)</span>、能斯特、原电池符号</li>
-<li>本讲关键词：界面（双电层）→ 电荷转移（B–V、Tafel）→ 传质（极限电流）→ 测量（三电极、CV、EIS）</li>
+<li>本讲四部分：①电极过程与极化 ②多孔电极、传质与电催化 → “为什么偏、怎么算”；③电化学测量与工作站 ④测量进阶与工程应用 → “怎么测、怎么用”</li>
 </ul>
 <blockquote>
 <p>本讲把第 7 讲“不取电流”的电势接上电流，变成能测的电极过程。</p>
 </blockquote>
 <aside class="notes">
-【承接】第 4 讲的化学势与 ΔG、第 7 讲的能斯特与 E° 是本讲的上游。 【要点】三条接口写黑板：上游平衡电势、本讲极化与测量、下游电解与电源。 【提问】“同一块电池，为什么冬天电压略高？”（温度进能斯特方程，极化与动力学也变）
+【承接】第 4 讲的化学势与 ΔG、第 7 讲的能斯特与 E° 是本讲的上游。 【要点】三条接口写黑板：上游平衡电势、本讲过程/电催化/测量、下游电解与电源。 【提问】“真实电极为什么不能把平面结果直接乘面积？”（孔内传质与利用率，第二部分回答）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -1965,14 +1990,26 @@ display:block!important;
 <tr class="even">
 <td style="text-align: left;">课时 1</td>
 <td style="text-align: left;">第一部分 电极过程与极化</td>
-<td style="text-align: center;">40</td>
+<td style="text-align: center;">20</td>
 <td style="text-align: left;">界面、电荷转移、浓差与欧姆极化</td>
 </tr>
 <tr class="odd">
+<td style="text-align: left;">课时 1</td>
+<td style="text-align: left;">第二部分 多孔电极、传质与电催化</td>
+<td style="text-align: center;">22</td>
+<td style="text-align: left;">多孔电极、RDE、电催化主干</td>
+</tr>
+<tr class="even">
 <td style="text-align: left;">课时 2</td>
-<td style="text-align: left;">第二部分 电化学测量与电化学工作站</td>
-<td style="text-align: center;">42</td>
-<td style="text-align: left;">三电极、CV、EIS、恒流/恒压电路、工作站</td>
+<td style="text-align: left;">第三部分 测量与工作站</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: left;">三电极、CV/EIS、电路与工作站</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">课时 2</td>
+<td style="text-align: left;">第四部分 测量进阶与工程应用</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: left;">EIS 进阶、腐蚀/电池/传感器</td>
 </tr>
 <tr class="even">
 <td style="text-align: left;">收口</td>
@@ -1987,13 +2024,12 @@ display:block!important;
 <li>例题当堂先做 2 分钟再讲；约每 10 分钟一次提问</li>
 <li>节奏口诀：先平衡、再电流、后测量；<span class="math inline">\(\eta\)</span>、<span class="math inline">\(i\)</span>、<span class="math inline">\(R\)</span> 的量级要会估</li>
 <li>标题带 * 者为超纲选读：了解结论即可，不作考试要求</li>
-<li>每个内容部分末 1 分钟收结论；两个部分各带总结、例题、练习与 AI 讨论</li>
 </ul>
 <blockquote>
 <p>节奏守则：结论先给、例题先做、推导课后问 AI。</p>
 </blockquote>
 <aside class="notes">
-【本页 1 分钟】3/40/42/5 写黑板；例题先做 2 分钟是纪律。 【要点】第一部分是“为什么偏”，第二部分是“怎么测”；两边都回到平衡电势这一把尺子。 【提问】“90 分钟里哪一块最容易超时？”（第一部分 B–V/Tafel 与第二部分 EIS 读图页）
+【本页 1 分钟】3/20/22/20/20/5 写黑板；例题先做 2 分钟是纪律。 【要点】四个部分两条主线：过程/电催化“为什么偏、怎么算”，测量“怎么测、怎么用”。 【提问】“90 分钟里哪一块最容易超时？”（第一/第三部分的 B–V、Tafel 与 EIS 读图页）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2209,7 +2245,7 @@ display:block!important;
 <p>平衡不等于静止：<span class="math inline">\(i_0\)</span> 是平衡时的“往返流量”，它决定电极有多好过电流。</p>
 </blockquote>
 <aside class="notes">
-【承接】电荷转移讲完，把“平衡时正逆都在跑”量化成 <span class="math inline">\(i_0\)</span>。 【要点】1 mol/L H₂SO₄、25 °C 的典型量级；Pt 与 Hg 差 9 个数量级。 【接口】第 9 讲选电极材料；第二部分 <span class="math inline">\(R_{ct}=RT/(nFi_0)\)</span> 与 EIS 半圆。 【提问】“<span class="math inline">\(i_0\)</span> 是平衡时的电流吗？”（是交换电流密度，净电流为零）
+【承接】电荷转移讲完，把“平衡时正逆都在跑”量化成 <span class="math inline">\(i_0\)</span>。 【要点】1 mol/L H₂SO₄、25 °C 的典型量级；Pt 与 Hg 差 9 个数量级。 【接口】第 9 讲选电极材料；第三部分 <span class="math inline">\(R_{ct}=RT/(nFi_0)\)</span> 与 EIS 半圆。 【提问】“<span class="math inline">\(i_0\)</span> 是平衡时的电流吗？”（是交换电流密度，净电流为零）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2226,7 +2262,7 @@ display:block!important;
 <h2>Butler–Volmer：<span class="math inline">\(\eta\)</span> 与 <span class="math inline">\(i\)</span> 的关系</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="e349931b" class="cell figw100" data-fig-dpi="160" data-execution_count="1">
+<div id="2660e5d7" class="cell figw100" data-fig-dpi="160" data-execution_count="1">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2267,7 +2303,7 @@ display:block!important;
 <h2>Tafel 关系：<span class="math inline">\(b\approx118\)</span> mV/dec 的来历</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="32179a1e" class="cell figw100" data-fig-dpi="160" data-execution_count="2">
+<div id="ae2e3051" class="cell figw100" data-fig-dpi="160" data-execution_count="2">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2343,7 +2379,7 @@ display:block!important;
 <h2>浓差极化：电极附近的“供不上”</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="00a2210a" class="cell figw100" data-fig-dpi="160" data-execution_count="3">
+<div id="780c4cca" class="cell figw100" data-fig-dpi="160" data-execution_count="3">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2384,7 +2420,7 @@ display:block!important;
 <h2>极限电流：一条平台能说明什么</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="4a893b75" class="cell figw100" data-fig-dpi="160" data-execution_count="4">
+<div id="f296fe1e" class="cell figw100" data-fig-dpi="160" data-execution_count="4">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -2430,14 +2466,14 @@ display:block!important;
 <li>欧姆降：<span class="math inline">\(U_\Omega=iR_u\)</span>，与电流成正比；与浓度、搅拌基本无关</li>
 <li>溶液电阻 <span class="math inline">\(R_u=L/(\kappa A)\)</span>：极距 <span class="math inline">\(L\)</span> 越大、电导率 <span class="math inline">\(\kappa\)</span> 越小、面积 <span class="math inline">\(A\)</span> 越小，<span class="math inline">\(R_u\)</span> 越大</li>
 <li>与活化/浓差极化的分水岭：搅拌不变的是欧姆；搅拌变的是浓差；换材料变的是活化</li>
-<li>测量与减小：EIS 高频截距、电流中断法；Luggin 毛细管把参比尖端靠近工作电极（第二部分）</li>
+<li>测量与减小：EIS 高频截距、电流中断法；Luggin 毛细管把参比尖端靠近工作电极（第三部分）</li>
 <li>例：<span class="math inline">\(R_u=10\)</span> Ω、<span class="math inline">\(i=20\)</span> mA → <span class="math inline">\(U_\Omega=0.20\)</span> V；Luggin 后 <span class="math inline">\(R_u=1\)</span> Ω → 0.020 V</li>
 </ul>
 <blockquote>
 <p>欧姆降是“纯粹的电工学”：不改变界面反应，只把电压白白吃掉。</p>
 </blockquote>
 <aside class="notes">
-【承接】活化与浓差都在界面；欧姆在溶液与接点，是第三类。 【要点】欧姆降与 i 成正比、与搅拌无关；EIS 高频截距与 Luggin 是两种测法。 【接口】第二部分 EIS 的 Rs；第 9 讲槽压的 IR 项。 【提问】“缩短极距，哪一项变小？”（欧姆降；活化与浓差不一定）
+【承接】活化与浓差都在界面；欧姆在溶液与接点，是第三类。 【要点】欧姆降与 i 成正比、与搅拌无关；EIS 高频截距与 Luggin 是两种测法。 【接口】第三部分 EIS 的 Rs；第 9 讲槽压的 IR 项。 【提问】“缩短极距，哪一项变小？”（欧姆降；活化与浓差不一定）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2703,7 +2739,7 @@ display:block!important;
 <ul>
 <li>端电压 = 平衡电动势 − 阳极极化 − 阴极极化 − 欧姆降；电流越大损失越大</li>
 <li>小电流：接近 OCV；中等电流：活化 + 欧姆；大电流：浓差（<span class="math inline">\(i\to i_L\)</span>）导致“跳水”</li>
-<li>电池内阻不是常数：欧姆 + 电荷转移 + 扩散三部分，EIS 可以把它们分开（第二部分）</li>
+<li>电池内阻不是常数：欧姆 + 电荷转移 + 扩散三部分，EIS 可以把它们分开（第三部分）</li>
 <li>低温：<span class="math inline">\(i_0\)</span>、<span class="math inline">\(D\)</span>、<span class="math inline">\(\kappa\)</span> 都降 → 内阻升 → 平台下移；快充：大电流 → 浓差/析锂</li>
 <li>第 10 讲：这条曲线用于动力电池的功率、快充边界与热管理</li>
 </ul>
@@ -2711,7 +2747,7 @@ display:block!important;
 <p>电池的“力气”由极化曲线决定；标称电压只是小电流下的近似。</p>
 </blockquote>
 <aside class="notes">
-【承接】这一部分的基础讲完，先看最熟悉的工程对象：电池。 【要点】三段：活化（小电流）、欧姆（中电流）、浓差（大电流）；内阻不是常数。 【接口】第 10 讲动力电池功率与快充；第二部分 EIS 拆内阻。 【提问】“为什么冬天电动车续航‘打折’？”（低温极化增大，可用能量下降）
+【承接】这一部分的基础讲完，先看最熟悉的工程对象：电池。 【要点】三段：活化（小电流）、欧姆（中电流）、浓差（大电流）；内阻不是常数。 【接口】第 10 讲动力电池功率与快充；第三部分 EIS 拆内阻。 【提问】“为什么冬天电动车续航‘打折’？”（低温极化增大，可用能量下降）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
@@ -2737,7 +2773,7 @@ display:block!important;
 </div>
 <div class="txcard red">
 <p><strong>腐蚀</strong> 阳极、阴极各自极化，交于混合电位<br>
-极化电阻 <span class="math inline">\(R_p\)</span> 与 <span class="math inline">\(i_{\rm corr}\)</span> 挂钩（第二部分）</p>
+极化电阻 <span class="math inline">\(R_p\)</span> 与 <span class="math inline">\(i_{\rm corr}\)</span> 挂钩（第三部分）</p>
 </div>
 </div>
 <ul>
@@ -2955,8 +2991,904 @@ display:block!important;
 }</style></aside>
 </section></section>
 <section>
-<section id="第二部分-电化学测量与电化学工作站" class="title-slide slide level1 center">
-<h1>第二部分 · 电化学测量与电化学工作站</h1>
+<section id="第二部分-多孔电极传质与电催化" class="title-slide slide level1 center">
+<h1>第二部分 · 多孔电极、传质与电催化</h1>
+<ol type="1">
+<li><strong>多孔电极</strong>——真实面积、孔内传质与利用率</li>
+<li><strong>传质三方式与 Nernst–Planck</strong>——支持电解质“关掉”迁移项</li>
+<li><strong>有效扩散与电导</strong>——孔隙率 <span class="math inline">\(\varepsilon\)</span>、迂曲度 <span class="math inline">\(\tau\)</span> 打几折</li>
+<li><strong>Thiele 模数与利用率</strong>——<span class="math inline">\(\phi\)</span> 与沿孔深的电流分布</li>
+<li><strong>旋转圆盘电极与 Levich 方程</strong>——把传质变成可算的常数</li>
+<li><strong>Koutecký–Levich</strong>——总电流拆成动力学 + 传质</li>
+<li><strong>微电极</strong>——半球扩散与稳态</li>
+<li><strong>电催化</strong>——吸附能、描述符、析氢/析氧/氧还原与 ECSA（电化学活性面积）</li>
+</ol>
+</section>
+<section id="多孔电极和平面电极差在哪" class="slide level2">
+<h2>多孔电极和平面电极差在哪</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">对比项</th>
+<th style="text-align: left;">平面电极</th>
+<th style="text-align: left;">多孔电极</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">反应面积</td>
+<td style="text-align: left;">几何面积 <span class="math inline">\(A_{\rm geo}\)</span></td>
+<td style="text-align: left;">真实面积 <span class="math inline">\(A_{\rm real}\)</span>，可大 10–1000 倍</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">传质路径</td>
+<td style="text-align: left;">边界层 <span class="math inline">\(\delta\)</span>（一维）</td>
+<td style="text-align: left;">孔内扩散 + 孔外边界层</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">电流/电势分布</td>
+<td style="text-align: left;">沿表面近似均匀</td>
+<td style="text-align: left;">沿孔深衰减，外层先“吃饱”</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">关键参数</td>
+<td style="text-align: left;"><span class="math inline">\(\delta\)</span>、<span class="math inline">\(k\)</span>、<span class="math inline">\(i_0\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(\varepsilon\)</span>、<span class="math inline">\(\tau\)</span>、<span class="math inline">\(D_{\rm eff}\)</span>、<span class="math inline">\(\phi\)</span>、利用率</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">主要代价</td>
+<td style="text-align: left;">面积小、体积电流密度低</td>
+<td style="text-align: left;">孔内 <span class="math inline">\(iR\)</span>、浓差、气泡/淹没</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>多孔电极把“界面”摊进体积：固、液、气三相都要连通</li>
+<li>面积大不等于电流大：孔内反应物要先扩散进来，产物要扩散出去；孔深处可能“饿着”</li>
+<li>多孔电极同时引入两个新账本：有效扩散 <span class="math inline">\(D_{\rm eff}\)</span>（传质）与有效电导 <span class="math inline">\(\kappa_{\rm eff}\)</span>（欧姆）</li>
+</ul>
+<blockquote>
+<p>平面电极问“界面有多快”，多孔电极还要问“孔里供得上吗”。</p>
+</blockquote>
+<aside class="notes">
+【承接】第一部分讲平面电极上的 <span class="math inline">\(\eta\)</span>；这一页说清多孔电极多了什么。 【要点】面积、传质、电导三件事；孔内 <span class="math inline">\(iR\)</span> 与浓差是新账本。 【讲法】用表格逐行对比；强调“比表面积大”只是第一层好处，能不能用上要看孔。 【提问】“为什么燃料电池要用多孔电极而不是光滑 Pt 片？”（真实面积大；但孔内传质与电导要设计）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="真实面积ecsa-与粗糙度" class="slide level2">
+<h2>真实面积、ECSA 与粗糙度</h2>
+<div class="txq">
+<p>同一个“1 cm²”的 Pt 电极，几何面积、氮气吸附面积与电化学探针量出的面积可差几十倍——报电流密度前先说清按哪个面积。</p>
+</div>
+<ul>
+<li>三种口径：几何面积 <span class="math inline">\(A_{\rm geo}\)</span>；BET 比表面积（Brunauer–Emmett–Teller 法，N₂ 可达的全部孔）；ECSA（电化学活性面积，electrochemically active surface area）</li>
+<li>粗糙度因子 <span class="math inline">\(r_f=A_{\rm ECSA}/A_{\rm geo}\)</span>；平整单晶面 <span class="math inline">\(r_f\approx1\)</span>，粗糙/多孔电极可达 10–1000</li>
+<li>ECSA 是“电化学探针能到达的面积”，不等于全部内孔面积；死孔、未浸润或被淹的孔不算</li>
+<li>常用探针：氢欠电位沉积（Hupd，hydrogen underpotential deposition，Pt）、<span class="math inline">\(C_{dl}\)</span>、CO 剥离（CO stripping）、Cu 欠电位沉积、N₂O 分解</li>
+</ul>
+<aside class="notes">
+【承接】多孔电极面积大，但“面积”到底算什么要先定口径。 【要点】<span class="math inline">\(A_{\rm geo}\)</span>、BET、ECSA 是三件事；<span class="math inline">\(r_f=A_{\rm ECSA}/A_{\rm geo}\)</span>。 【讲法】先问“1 cm² 的 Pt 片真实面积是多少”，再引出 Hupd、<span class="math inline">\(C_{dl}\)</span> 等探针。 【提问】“BET 面积和 ECSA 哪个大？”（通常 BET 更大，但要看孔是否电化学可达）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="传质三方式与通量扩散迁移对流" class="slide level2">
+<h2>传质三方式与通量（扩散/迁移/对流）</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>扩散</strong> <span class="math inline">\(J_{\rm diff}=-D\nabla c\)</span><br>
+浓度梯度驱动；水溶液离子 <span class="math inline">\(D\sim10^{-5}\)</span> cm²/s</p>
+</div>
+<div class="txcard blue">
+<p><strong>迁移</strong> <span class="math inline">\(J_{\rm mig}=-\dfrac{zFD}{RT}c\nabla\phi\)</span><br>
+电场驱动；带电反应物会被“推/拉”</p>
+</div>
+<div class="txcard red">
+<p><strong>对流</strong> <span class="math inline">\(J_{\rm conv}=cv\)</span><br>
+搅拌、旋转、流动驱动；主要改边界层</p>
+</div>
+</div>
+<ul>
+<li>三种通量相加就是 Nernst–Planck 方程；电流密度 <span class="math inline">\(i=nFJ\)</span>（<span class="math inline">\(J\)</span> 为摩尔通量）</li>
+<li>特征时间：扩散层 <span class="math inline">\(\delta\sim\sqrt{Dt}\)</span>；没有对流时扩散层一直长，电流随时间衰减</li>
+<li>传质系数 <span class="math inline">\(k_m=D/\delta\)</span>；稳态极限电流 <span class="math inline">\(i_L=nFk_mc_b\)</span></li>
+<li>带电反应物在低电导溶液里会同时被迁移影响；加支持电解质后只剩扩散 + 对流</li>
+</ul>
+<blockquote>
+<p>传质三条路对应三个旋钮；先找出“哪条路在限制”，再调参数。</p>
+</blockquote>
+<aside class="notes">
+【承接】平面电极的 <span class="math inline">\(i_L=nFDc/\delta\)</span> 背后是三种传质方式，这一页把它们分开。 【要点】扩散靠 <span class="math inline">\(\nabla c\)</span>、迁移靠 <span class="math inline">\(\nabla\phi\)</span>、对流靠 <span class="math inline">\(v\)</span>；电流密度 <span class="math inline">\(i=nFJ\)</span>。 【讲法】画一条从本体到电极的路径：哪一段由谁主导；强调 <span class="math inline">\(\delta\sim\sqrt{Dt}\)</span>。 【提问】“搅拌能改变迁移吗？”（主要改边界层与对流；迁移由电场与离子浓度定）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="nernstplanck-方程与支持电解质" class="slide level2">
+<h2>Nernst–Planck 方程与支持电解质</h2>
+<div class="txbox">
+<p><span class="math display">\[J_i=-D_i\nabla c_i-\frac{z_iFD_i}{RT}c_i\nabla\phi+c_iv\]</span></p>
+</div>
+<ul>
+<li>三项分别是扩散、迁移、对流；<span class="math inline">\(i=nFJ\)</span> 把摩尔通量变成电流密度</li>
+<li>支持电解质：高浓度惰性盐承担电场，反应物迁移数 <span class="math inline">\(t_i\to0\)</span></li>
+<li>常见选择：0.1–1 M KCl、KClO₄、H₂SO₄/KOH（视反应与电位窗口）；选盐四问：窗口宽？不吸附/不毒化？纯度高？后处理容易？</li>
+<li>代价：离子强度与活度改变、杂质引入（Cl⁻、金属离子）、黏度与 <span class="math inline">\(D\)</span> 变；对电极产物也可能迁移过来</li>
+<li>边界：双电层内仍有强电场；被“关掉”的是扩散层里的迁移项，不是界面电场</li>
+</ul>
+<aside class="notes">
+【承接】上一页三种通量，这一页写成一个方程并说明怎么“消项”。 【要点】<span class="math inline">\(J=-D\nabla c-\dfrac{zFD}{RT}c\nabla\phi+cv\)</span>；加支持电解质使反应物 <span class="math inline">\(t_i\to0\)</span>。 【讲法】用 KCl 举例：K⁺ 与 Cl⁻ 承担电流，反应物只靠扩散走到电极。 【提问】“支持电解质浓度越高越好吗？”（黏度、活度、杂质与成本；够用即可）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="孔隙率迂曲度与有效扩散系数" class="slide level2">
+<h2>孔隙率、迂曲度与有效扩散系数</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">参数</th>
+<th style="text-align: left;">定义</th>
+<th style="text-align: left;">典型值/关系</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">孔隙率 <span class="math inline">\(\varepsilon\)</span></td>
+<td style="text-align: left;">孔体积 / 电极总体积</td>
+<td style="text-align: left;">0.3–0.7（催化层、极片）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">迂曲度 <span class="math inline">\(\tau\)</span></td>
+<td style="text-align: left;">实际扩散路程 / 直线厚度</td>
+<td style="text-align: left;"><span class="math inline">\(\tau&gt;1\)</span>，常用 2–5</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">有效扩散 <span class="math inline">\(D_{\rm eff}\)</span></td>
+<td style="text-align: left;">孔内扩散系数</td>
+<td style="text-align: left;"><span class="math inline">\(D\varepsilon/\tau\)</span> 或 <span class="math inline">\(D\varepsilon^{3/2}\)</span>（Bruggeman）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">有效电导 <span class="math inline">\(\kappa_{\rm eff}\)</span></td>
+<td style="text-align: left;">孔内离子电导</td>
+<td style="text-align: left;"><span class="math inline">\(\kappa\varepsilon/\tau\)</span> 或 <span class="math inline">\(\kappa\varepsilon^{3/2}\)</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>数值：<span class="math inline">\(\varepsilon=0.4\)</span>、<span class="math inline">\(\tau=3\)</span> → <span class="math inline">\(D_{\rm eff}=0.133D=1.33\times10^{-6}\)</span> cm²/s（<span class="math inline">\(D=10^{-5}\)</span>）</li>
+<li>气体在窄孔里还有 Knudsen 扩散：<span class="math inline">\(D_K=\dfrac{d}{3}\sqrt{\dfrac{8RT}{\pi M}}\)</span>（<span class="math inline">\(d\)</span> 为孔径、<span class="math inline">\(M\)</span> 为摩尔质量）</li>
+<li>有效电导下降带来孔内 <span class="math inline">\(iR\)</span>：<span class="math inline">\(R_{\rm pore}\sim L/(\kappa_{\rm eff}A)\)</span>；大电流时不可忽略</li>
+<li>权衡：<span class="math inline">\(\varepsilon\)</span> 大→传质/导电好，但强度、电子通路与体积能量密度下降；<span class="math inline">\(\tau\)</span> 小→定向孔、梯度孔</li>
+</ul>
+<aside class="notes">
+【承接】上一页说“孔内扩散慢”，这一页给出打折系数。 【要点】<span class="math inline">\(D_{\rm eff}=D\varepsilon/\tau\)</span> 或 <span class="math inline">\(D\varepsilon^{3/2}\)</span>；<span class="math inline">\(\kappa\)</span> 也同样打折。 【讲法】用 <span class="math inline">\(\varepsilon=0.4\)</span>、<span class="math inline">\(\tau=3\)</span> 算出 0.133 倍；再问“为什么还要加高孔隙率？”（导电与传质） 【提问】“孔隙率越高越好吗？”（强度、电子通路、体积能量密度会掉）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="多孔电极内的浓度分布与-thiele-模数" class="slide level2">
+<h2>多孔电极内的浓度分布与 Thiele 模数</h2>
+<div class="txbox">
+<p><span class="math display">\[D_{\rm eff}\frac{d^2c}{dx^2}=kc,\qquad \phi=L\sqrt{\frac{k}{D_{\rm eff}}},\qquad \frac{c(x)}{c_s}=\frac{\cosh(\phi x/L)}{\cosh\phi}\]</span></p>
+</div>
+<ul>
+<li>模型：平板、一级、稳态；<span class="math inline">\(x=0\)</span> 孔底、<span class="math inline">\(x=L\)</span> 孔口（<span class="math inline">\(c=c_s\)</span>）</li>
+<li><span class="math inline">\(\phi\)</span>（Thiele 模数）= 反应/扩散速率之比的平方根；<span class="math inline">\(\phi\ll1\)</span> 动力学控制，<span class="math inline">\(\phi\gg1\)</span> 扩散控制</li>
+<li>数值：<span class="math inline">\(\phi=1/3/10\)</span> → <span class="math inline">\(c(0)/c_s=0.648/0.099/9.1\times10^{-5}\)</span></li>
+<li>穿透深度 <span class="math inline">\(L_{\rm pen}=L/\phi=\sqrt{D_{\rm eff}/k}\)</span></li>
+</ul>
+<blockquote>
+<p><span class="math inline">\(\phi\)</span> 是孔内“反应–扩散”的裁判：它小，全孔都在干活；它大，只有孔口在干活。</p>
+</blockquote>
+<aside class="notes">
+【承接】有了 <span class="math inline">\(D_{\rm eff}\)</span>，就能解孔内的反应–扩散方程。 【要点】<span class="math inline">\(D_{\rm eff}c&#39;&#39;=kc\)</span>；<span class="math inline">\(\phi=L\sqrt{k/D_{\rm eff}}\)</span>；孔底浓度 <span class="math inline">\(1/\cosh\phi\)</span>。 【讲法】不推通解，只讲两个极限：<span class="math inline">\(\phi\ll1\)</span> 浓度平、<span class="math inline">\(\phi\gg1\)</span> 表层薄；强调 <span class="math inline">\(x\)</span> 从孔底算起。 【提问】“<span class="math inline">\(\phi=3\)</span> 时孔底还剩多少反应物？”（约 10%，因此孔底基本不工作）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="利用率与电流分布为什么内表面用不上" class="slide level2">
+<h2>利用率与电流分布：为什么内表面“用不上”</h2>
+<div class="tn6">
+<table class="caption-top">
+<colgroup>
+<col style="width: 13%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+<col style="width: 17%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;"><span class="math inline">\(\phi\)</span></th>
+<th style="text-align: center;">0.5</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">10</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;"><span class="math inline">\(\eta_{\rm u}=\tanh\phi/\phi\)</span></td>
+<td style="text-align: center;">0.924</td>
+<td style="text-align: center;">0.762</td>
+<td style="text-align: center;">0.482</td>
+<td style="text-align: center;">0.200</td>
+<td style="text-align: center;">0.100</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>利用率（effectiveness factor）<span class="math inline">\(\eta_{\rm u}\)</span> = 实际反应速率 / 无扩散限制时的速率；下标 u 以区别于超电势 <span class="math inline">\(\eta\)</span></li>
+<li>平板一级反应：<span class="math inline">\(\eta_{\rm u}=\tanh\phi/\phi\)</span>；<span class="math inline">\(\phi\ll1\)</span> → <span class="math inline">\(\eta_{\rm u}\to1\)</span>；<span class="math inline">\(\phi\gg1\)</span> → <span class="math inline">\(\eta_{\rm u}\to1/\phi\)</span></li>
+<li>总电流（按几何面积）<span class="math inline">\(\propto L\eta_{\rm u}\)</span>：<span class="math inline">\(\phi\gg1\)</span> 时加厚 <span class="math inline">\(L\)</span> 不增电流（<span class="math inline">\(\eta_{\rm u}\propto1/L\)</span>）——催化层不能一味加厚</li>
+<li>电流分布：<span class="math inline">\(i(x)\propto c(x)\)</span> 从孔口向内指数衰减；孔口先到极限，孔底“闲置”</li>
+<li>设计：减薄催化层、造定向大孔/梯度孔、提高 <span class="math inline">\(D_{\rm eff}\)</span>；同时保证电子与离子通路连续</li>
+</ul>
+<blockquote>
+<p>多孔电极的瓶颈常在“孔内传质”，不是“表面积不够”；先算 <span class="math inline">\(\phi\)</span>，再谈加催化剂。</p>
+</blockquote>
+<aside class="notes">
+【承接】上一页给出浓度分布，这一页把它折成“利用率”和“电流分布”。 【要点】<span class="math inline">\(\eta_{\rm u}=\tanh\phi/\phi\)</span>；<span class="math inline">\(\phi\gg1\)</span> 时 <span class="math inline">\(\eta_{\rm u}\approx1/\phi\)</span>，加厚不再增流。 【讲法】让学生看表：<span class="math inline">\(\phi\)</span> 从 1 到 10，利用率从 0.76 掉到 0.10；再问“催化层为什么不能太厚”。 【提问】“如果再加 1 倍催化剂，电流会翻倍吗？”（<span class="math inline">\(\phi\gg1\)</span> 时不会，内表面用不上）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="极限电流平面与多孔的对照" class="slide level2">
+<h2>极限电流：平面与多孔的对照</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">项目</th>
+<th style="text-align: left;">平面电极</th>
+<th style="text-align: left;">多孔电极（孔内）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">传质距离</td>
+<td style="text-align: left;">扩散层 <span class="math inline">\(\delta\)</span>（约 10–100 µm）</td>
+<td style="text-align: left;">孔深 <span class="math inline">\(L\)</span>（约 10–100 µm）</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">扩散系数</td>
+<td style="text-align: left;"><span class="math inline">\(D\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(D_{\rm eff}\)</span>（打 2–5 折）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">极限电流</td>
+<td style="text-align: left;"><span class="math inline">\(i_L=nFDc_b/\delta\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(i_{L,\rm pore}\sim nFD_{\rm eff}c_b/L\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">控制手段</td>
+<td style="text-align: left;">搅拌、旋转圆盘电极（RDE）、温度</td>
+<td style="text-align: left;">孔径/孔径分布、薄层、气体通道</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>数值：<span class="math inline">\(n=1\)</span>、<span class="math inline">\(D=1.0\times10^{-5}\)</span> cm²/s、<span class="math inline">\(c_b=1.0\)</span> mmol/L、<span class="math inline">\(\delta=20\)</span> µm → 平面 <span class="math inline">\(i_L=0.482\)</span> mA/cm²</li>
+<li>多孔（<span class="math inline">\(D_{\rm eff}=0.133D\)</span>、<span class="math inline">\(L=20\)</span> µm）：<span class="math inline">\(i_{L,\rm pore}\approx0.064\)</span> mA/cm²（按几何面积），为平面 1/7.5</li>
+<li>多孔比电流要除 ECSA；浓差控制时先改孔结构、减薄催化层</li>
+</ul>
+<blockquote>
+<p>平面看 <span class="math inline">\(\delta\)</span>，多孔看 <span class="math inline">\(L\)</span> 与 <span class="math inline">\(D_{\rm eff}\)</span>：都是“距离 ÷ 扩散系数”的竞赛。</p>
+</blockquote>
+<aside class="notes">
+【承接】利用率的极限就是极限电流；这一页把平面与多孔放在同一张表里。 【要点】平面 <span class="math inline">\(i_L=nFDc/\delta\)</span>；多孔 <span class="math inline">\(i_L\sim nFD_{\rm eff}c/L\)</span>；两者差在 <span class="math inline">\(\delta\)</span>、<span class="math inline">\(L\)</span>、<span class="math inline">\(D_{\rm eff}\)</span>。 【讲法】代同一组数：平面 0.482、多孔 0.064 mA/cm²，差约 7.5 倍；问“气体扩散电极怎么补？” 【提问】“多孔电极加厚后 <span class="math inline">\(i_L\)</span> 怎么变？”（按几何面积 <span class="math inline">\(i_L\propto1/L\)</span> 下降，但真实面积增加，要分清口径）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="旋转圆盘电极-rde把传质变成常数" class="slide level2">
+<h2>旋转圆盘电极 RDE：把传质变成常数</h2>
+<ul>
+<li>RDE（旋转圆盘电极，rotating disk electrode）：圆盘电极绕轴旋转，强制对流把扩散层压成定值</li>
+<li>扩散层 <span class="math inline">\(\delta=1.61D^{1/3}\nu^{1/6}\omega^{-1/2}\)</span>，<span class="math inline">\(\omega=2\pi f\)</span>（rad/s）；<span class="math inline">\(\delta\)</span> 与 <span class="math inline">\(\sqrt{\omega}\)</span> 成反比</li>
+<li>盘面径向均匀、电流只由电位与转速决定；给定 <span class="math inline">\(\omega\)</span>，<span class="math inline">\(i_L\)</span> 可算——传质从“未知”变“已知”</li>
+<li>条件与操作：层流、盘面平整、电极居中；400–3600 rpm、除氧、恒温（<span class="math inline">\(\nu\)</span> 随温度变），记录 <span class="math inline">\(\omega\)</span>、面积与溶液组成</li>
+<li>与 RRDE（旋转环盘电极，rotating ring–disk electrode）区分：RRDE 用来收集中间产物（选读）</li>
+</ul>
+<blockquote>
+<p>RDE 的价值不是“搅得更快”，而是把搅拌变成一个写在公式里的 <span class="math inline">\(\omega\)</span>。</p>
+</blockquote>
+<aside class="notes">
+【承接】平面电极靠搅拌，但 <span class="math inline">\(\delta\)</span> 不知道；RDE 把 <span class="math inline">\(\delta\)</span> 变成可算的。 【要点】<span class="math inline">\(\delta=1.61D^{1/3}\nu^{1/6}\omega^{-1/2}\)</span>；<span class="math inline">\(\omega=2\pi f\)</span>；盘面均匀。 【讲法】画一个旋转圆盘：中心到边缘扩散层一样厚；强调这是层流下的严格结果。 【提问】“转速越高越好吗？”（受层流与气泡限制；且 <span class="math inline">\(\omega\)</span> 过高会湍流）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="levich-方程与-rde-的边界" class="slide level2">
+<h2>Levich 方程与 RDE 的边界</h2>
+<div class="txbox">
+<p><span class="math display">\[i_L=0.620\,nFD^{2/3}\omega^{1/2}\nu^{-1/6}c_b,\qquad i_L\propto\omega^{1/2}\]</span></p>
+</div>
+<ul>
+<li>数值：<span class="math inline">\(n=4\)</span>、<span class="math inline">\(D=1.9\times10^{-5}\)</span> cm²/s、<span class="math inline">\(c_b=1.0\)</span> mmol/L、<span class="math inline">\(\nu=0.010\)</span> cm²/s、1600 rpm（<span class="math inline">\(\omega=167.6\)</span> rad/s）→ <span class="math inline">\(i_L=4.75\)</span> mA/cm²，<span class="math inline">\(\delta\approx15\)</span> µm</li>
+<li>转速 1600→400 rpm：<span class="math inline">\(\omega\)</span> 变 1/4，<span class="math inline">\(i_L\)</span> 减半到 2.38 mA/cm²；<span class="math inline">\(i_L/\sqrt{\omega}=0.367\)</span> mA·cm⁻²·(rad/s)⁻¹/² 不变</li>
+<li>边界（流动/测量）：层流；高转速/气泡/粗糙破坏 <span class="math inline">\(\delta\)</span>；高电流下 <span class="math inline">\(iR\)</span>、迁移与 <span class="math inline">\(\nu\)</span> 变化不可忽略</li>
+<li>边界（动力学）：有截距 → 用 Koutecký–Levich（K–L）；<span class="math inline">\(i\)</span>–<span class="math inline">\(\omega^{1/2}\)</span> 过原点才是纯传质</li>
+</ul>
+<blockquote>
+<p>Levich 只在层流、已知 <span class="math inline">\(\nu\)</span>、纯传质时可用。</p>
+</blockquote>
+<aside class="notes">
+【承接】RDE 的扩散层公式给了，取极限就得到 Levich 方程。 【要点】<span class="math inline">\(i_L=0.620nFD^{2/3}\omega^{1/2}\nu^{-1/6}c_b\)</span>；<span class="math inline">\(i_L\propto\omega^{1/2}\)</span>。 【讲法】代氧还原的数值算 4.75 mA/cm²；再让转速变 1/4，看 <span class="math inline">\(i_L\)</span> 减半。 【提问】“<span class="math inline">\(i\)</span> 对 <span class="math inline">\(\omega^{1/2}\)</span> 不过原点说明什么？”（有动力学或 <span class="math inline">\(iR\)</span>/迁移贡献，不能只用 Levich）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="kouteckýlevich总电流拆成动力学传质" class="slide level2">
+<h2>Koutecký–Levich：总电流拆成动力学+传质</h2>
+<div class="txbox">
+<p><span class="math display">\[\frac{1}{i}=\frac{1}{i_k}+\frac{1}{i_L}=\frac{1}{i_k}+\frac{1}{B\omega^{1/2}}\]</span></p>
+</div>
+<ul>
+<li>动力学 <span class="math inline">\(i_k=nFkc_b\)</span>（一级），传质 <span class="math inline">\(i_L=B\omega^{1/2}\)</span>；总电流倒数相加</li>
+<li><span class="math inline">\(i^{-1}\)</span>–<span class="math inline">\(\omega^{-1/2}\)</span> 图：截距 <span class="math inline">\(1/i_k\)</span>、斜率 <span class="math inline">\(1/B\)</span>，同一电位多转速</li>
+<li>数值：<span class="math inline">\(i_L=4.75\)</span>、实测 <span class="math inline">\(i=2.00\)</span> mA/cm² → <span class="math inline">\(1/i_k=0.500-0.211=0.289\)</span> → <span class="math inline">\(i_k=3.45\)</span> mA/cm²；<span class="math inline">\(k=i_k/(nFc_b)=8.9\times10^{-3}\)</span> cm/s</li>
+<li>陷阱：单位统一；截距很小（动力学快）时外推误差大；先扣 <span class="math inline">\(iR\)</span>、逐电位作 K–L</li>
+</ul>
+<blockquote>
+<p>K–L 把一条极化曲线拆成两堵墙：<span class="math inline">\(i_k\)</span> 是动力学墙，<span class="math inline">\(i_L\)</span> 是传质墙。</p>
+</blockquote>
+<aside class="notes">
+【承接】Levich 给 <span class="math inline">\(i_L\)</span>；实际电流小于 <span class="math inline">\(i_L\)</span> 时，差值来自动力学。 【要点】<span class="math inline">\(1/i=1/i_k+1/(B\sqrt{\omega})\)</span>；截距 <span class="math inline">\(1/i_k\)</span>、斜率 <span class="math inline">\(1/B\)</span>。 【讲法】代 4.75 与 2.00 得 <span class="math inline">\(i_k=3.45\)</span> mA/cm²；强调“同一电位、多个转速”才线性。 【提问】“为什么截距不能是负的？”（<span class="math inline">\(i_k&gt;0\)</span>；负截距说明 <span class="math inline">\(i&gt;i_L\)</span>，数据或单位有错）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="微电极半球扩散与稳态" class="slide level2">
+<h2>微电极：半球扩散与稳态</h2>
+<ul>
+<li>微电极（ultramicroelectrode，UME）：半径 <span class="math inline">\(r\)</span> 约 0.1–25 µm 的圆盘/半球/线电极；电极越小，扩散越像“半球”</li>
+<li>稳态电流：<span class="math inline">\(i_{ss}=4nFDc_br\)</span>（圆盘）或 <span class="math inline">\(2\pi nFDc_br\)</span>（半球）；稳态时间 <span class="math inline">\(t_{ss}\sim r^2/D\)</span>，<span class="math inline">\(r=5\)</span> µm 时约 25 ms</li>
+<li>数值：<span class="math inline">\(r=5.0\)</span> µm、<span class="math inline">\(n=1\)</span>、<span class="math inline">\(c_b=1.0\)</span> mmol/L、<span class="math inline">\(D=1.0\times10^{-5}\)</span> cm²/s → <span class="math inline">\(i_{ss}=1.93\)</span> nA</li>
+<li>CV 形貌：慢扫为“S”形稳态波；扫速高、<span class="math inline">\(t\ll r^2/D\)</span> 时退回平面扩散的峰形</li>
+<li>代价：电流在 nA–µA 级，对仪器量程、屏蔽与封装要求高</li>
+</ul>
+<blockquote>
+<p>微电极把传质从“时间问题”变成“几何问题”：<span class="math inline">\(i_{ss}\propto r\)</span>。</p>
+</blockquote>
+<aside class="notes">
+【承接】RDE 靠强制对流，微电极靠几何——把电极做小，扩散就从平面变半球。 【要点】<span class="math inline">\(i_{ss}=4nFDcr\)</span>；<span class="math inline">\(t_{ss}\sim r^2/D\)</span>；<span class="math inline">\(r=5\)</span> µm 时 25 ms、1.93 nA。 【讲法】对比平面电极：平面靠 <span class="math inline">\(\delta\)</span>、电流随 <span class="math inline">\(t^{-1/2}\)</span> 衰减；微电极很快到稳态，且与扫速无关（慢扫）。 【提问】“微电极的稳态电流为什么与面积不成正比？”（半球扩散，<span class="math inline">\(i\propto r\)</span> 而 <span class="math inline">\(A\propto r^2\)</span>）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="微电极的用途高扫速低电导原位" class="slide level2">
+<h2>微电极的用途：高扫速、低电导、原位</h2>
+<ul>
+<li>高扫速：<span class="math inline">\(R_uC_{dl}\)</span> 随 <span class="math inline">\(r\)</span> 减小，可把扫描速度提得很高，捕捉快速电子转移与短寿命中间体</li>
+<li>低电导：电流 nA 级，<span class="math inline">\(iR\)</span> 可忽略；可用于非水溶剂、离子液体、低浓度/低电导体系与单细胞/微区</li>
+<li>原位：微电极可插入或贴近界面；SECM（扫描电化学显微镜，scanning electrochemical microscopy）用微电极扫描局域反应（选读）</li>
+<li>测量注意：双电极/三电极均可；避免对流传质；屏蔽、接地、低噪声放大；抛光与清洗决定重复性</li>
+<li>局限：信号小、信噪比与仪器量程要匹配；高扫速下参比/恒电位仪带宽与 <span class="math inline">\(iR\)</span> 补偿成为瓶颈</li>
+</ul>
+<blockquote>
+<p>微电极的三个卖点：时间快、<span class="math inline">\(iR\)</span> 小、能贴上去。</p>
+</blockquote>
+<aside class="notes">
+【承接】微电极的稳态与时间尺度讲完，这一页回答“拿它干什么”。 【要点】高扫速（<span class="math inline">\(R_uC_{dl}\)</span> 小）、低电导（nA 级 <span class="math inline">\(iR\)</span> 小）、原位/微区（SECM）。 【讲法】举非水电解液与单细胞两个场景；提醒高扫速要查仪器带宽。 【提问】“微电极能代替 RDE 吗？”（不能：微电极强在时间/空间分辨，RDE 强在已知对流与 <span class="math inline">\(i_L\)</span>）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="电催化基础吸附活性位与-sabatier" class="slide level2">
+<h2>电催化基础：吸附、活性位与 Sabatier</h2>
+<ul>
+<li>电催化：在电极表面加速电荷转移、降低超电势 <span class="math inline">\(\eta\)</span>；真正反应发生在活性位（active site）：台阶、缺陷、边缘、掺杂位</li>
+<li>常见吸附中间体：<span class="math inline">\(*H\)</span>、<span class="math inline">\(*O\)</span>、<span class="math inline">\(*OH\)</span>、<span class="math inline">\(*OOH\)</span>（<span class="math inline">\(*\)</span> 表示表面位）；吸附能 <span class="math inline">\(\Delta G_{\rm ads}\)</span> 决定覆盖度与反应路径</li>
+<li>Sabatier 原理：吸附太弱→反应物难活化；吸附太强→中间体难脱附、堵住活性位；最佳在中间</li>
+<li>三个主角：析氢反应（HER，hydrogen evolution reaction）、析氧反应（OER，oxygen evolution reaction）、氧还原反应（ORR，oxygen reduction reaction）</li>
+<li>例子与提醒：HER 的 <span class="math inline">\(\Delta G_{*H}\approx0\)</span> 最好（Pt 近 0）；ORR 的 <span class="math inline">\(*OH\)</span> 在 Pt 上偏强，合金化可调弱；真实催化剂会重构/氧化/溶解，“初态”≠“工作态”</li>
+</ul>
+<blockquote>
+<p>电催化不是找“最粘的”，而是找“刚好粘得住、又放得开”的中间吸附能。</p>
+</blockquote>
+<aside class="notes">
+【承接】多孔与传质讲完，第三块转向“电极表面怎么催化”。 【要点】活性位 + 中间体吸附能；Sabatier 原理；HER/OER/ORR 三个主角。 【讲法】用“粘得太紧拔不下来”解释吸附太强；Pt 的 <span class="math inline">\(*H\)</span> 近 0 是 HER 好的原因。 【提问】“为什么 Pt 也不是所有反应的完美催化剂？”（ORR 的 <span class="math inline">\(*OH\)</span> 偏强，需要合金化调吸附）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="火山图与活性描述符" class="slide level2">
+<h2>火山图与活性描述符 *</h2>
+<ul>
+<li>火山图：横轴吸附能（如 <span class="math inline">\(\Delta G_{*H}\)</span>、<span class="math inline">\(\Delta G_{*OH}\)</span>），纵轴 <span class="math inline">\(\lg i_0\)</span> 或 <span class="math inline">\(-\eta\)</span>；两翼分别由“吸附太弱”与“脱附/产物移除太慢”限制</li>
+<li>描述符（descriptor）：<span class="math inline">\(\Delta G_{*H}\)</span>、<span class="math inline">\(E_{*O}\)</span>、d 带中心（d-band center）、配位数、<span class="math inline">\(e_g\)</span> 轨道占据等；与活性可定量相关</li>
+<li>标度关系（scaling relation）：中间体吸附能彼此线性关联，既让“一个描述符”可用，也限制最优组合</li>
+<li>例子：Pt 的 <span class="math inline">\(\Delta G_{*OH}\)</span> 比 ORR 最佳略强，<span class="math inline">\(\mathrm{Pt_3Ni}\)</span> 等合金化调弱；OER 的 RuO₂/IrO₂ 在火山顶附近</li>
+<li>注意：描述符是相关不是因果；电位、pH、溶剂、覆盖度与表面重构会移动火山；稳定性与选择性要另算</li>
+</ul>
+<blockquote>
+<p>火山图给方向，不替代实验：顶点附近还要过稳定性、选择性与传质三关。</p>
+</blockquote>
+<aside class="notes">
+【承接】Sabatier 原理的图形化就是火山图。 【要点】横轴吸附能、纵轴活性；描述符与标度关系；Pt 偏强、合金化调弱。 【讲法】只讲结论与读图，不推 d 带模型；强调“描述符是相关关系”。 【提问】“火山顶的催化剂一定最好用吗？”（还要看稳定性、选择性与传质）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="heroerorr路径选择性与真实工况" class="slide level2">
+<h2>HER/OER/ORR：路径、选择性与真实工况</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">反应</th>
+<th style="text-align: left;">路径要点</th>
+<th style="text-align: left;">瓶颈与选择性</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">HER（析氢）</td>
+<td style="text-align: left;">酸性 <span class="math inline">\(2\mathrm{H^+}+2e^-\to\mathrm{H_2}\)</span>；碱性 <span class="math inline">\(2\mathrm{H_2O}+2e^-\to\mathrm{H_2}+2\mathrm{OH^-}\)</span></td>
+<td style="text-align: left;">Volmer–Heyrovsky/Tafel 路径；<span class="math inline">\(\Delta G_{*H}\)</span> 与 <span class="math inline">\(i_0\)</span>；气泡覆盖</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">OER（析氧）</td>
+<td style="text-align: left;">碱性 <span class="math inline">\(4\mathrm{OH^-}\to\mathrm{O_2}+2\mathrm{H_2O}+4e^-\)</span>；酸性 <span class="math inline">\(2\mathrm{H_2O}\to\mathrm{O_2}+4\mathrm{H^+}+4e^-\)</span></td>
+<td style="text-align: left;">四电子多步、<span class="math inline">\(\eta\)</span> 大；RuO₂/IrO₂ 活性高但贵/会溶；与析氯竞争</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">ORR（氧还原）</td>
+<td style="text-align: left;"><span class="math inline">\(4e^-\)</span> 到 <span class="math inline">\(\mathrm{H_2O}\)</span>，或 <span class="math inline">\(2e^-\)</span> 到 <span class="math inline">\(\mathrm{H_2O_2}\)</span></td>
+<td style="text-align: left;">O₂ 溶解度低→传质控制；Pt 基；2e/4e 选择性</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>共同语言：中间体 <span class="math inline">\(*O\)</span>、<span class="math inline">\(*OH\)</span>、<span class="math inline">\(*OOH\)</span>；Tafel 斜率提示决速步</li>
+<li>选择性：ORR 的 4e/2e、OER 与析氯、HER 与金属沉积/氢渗透；由电位窗口与传质定</li>
+<li>真实工况：器件 A/cm²、RDE mA/cm² 级，差 2–3 个数量级；RDE/K–L 只是“半器件”筛选</li>
+</ul>
+<blockquote>
+<p>ORR 怕传质，OER 怕过电势，HER 怕气泡。</p>
+</blockquote>
+<aside class="notes">
+【承接】从单条反应到三条主角：路径不同，但都用吸附能/中间体说话。 【要点】HER 两电子、OER 四电子、ORR 四电子或二电子；ORR 常被 O₂ 传质控制。 【讲法】把三条反应写在黑板并排比较；强调 RDE 的 mA/cm² 与器件的 A/cm² 不是一个量级。 【提问】“为什么燃料电池里 ORR 催化剂 Pt 用量这么大？”（O₂ 传质 + 慢动力学 + 需 ECSA）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="电催化中的-tafel-与交换电流" class="slide level2">
+<h2>电催化中的 Tafel 与交换电流</h2>
+<ul>
+<li>Tafel：<span class="math inline">\(\eta=a+b\lg i\)</span>（298 K，<span class="math inline">\(b=2.303RT/(\alpha nF)\)</span>）；<span class="math inline">\(i\)</span> 须按 ECSA 归一</li>
+<li>交换电流密度 <span class="math inline">\(i_0\)</span>：本征活性的量度；<span class="math inline">\(\eta=b\lg(i/i_0)\)</span>，<span class="math inline">\(i_0\)</span> 越大，同电流所需 <span class="math inline">\(\eta\)</span> 越小；截距 <span class="math inline">\(a=-b\lg i_0\)</span></li>
+<li>机理指纹（酸性 HER 常用经验）：30 mV/dec → Tafel 复合步骤决速；40 mV/dec → Heyrovsky 决速；120 mV/dec → Volmer 决速</li>
+<li>多电子 OER/ORR 的斜率随电位与覆盖度变，常报“表观斜率”；先扣 <span class="math inline">\(iR\)</span>、再取无传质的低电流区</li>
+<li>用 K–L 得 <span class="math inline">\(i_k\)</span> 再作 Tafel；报告写清电解液、载量、扫速与归一</li>
+</ul>
+<blockquote>
+<p>斜率管机理，<span class="math inline">\(i_0\)</span> 管活性；先扣 <span class="math inline">\(iR\)</span>、按 ECSA 归一。</p>
+</blockquote>
+<aside class="notes">
+【承接】第一部分讲过 B–V 与 Tafel；这一页把它用到电催化，强调“归一”。 【要点】<span class="math inline">\(b=2.303RT/(\alpha nF)\)</span>；30/40/120 mV/dec 对应 HER 三种决速步；<span class="math inline">\(i_0\)</span> 越大 <span class="math inline">\(\eta\)</span> 越小。 【讲法】用 <span class="math inline">\(\eta=0.118\lg(i/i_0)\)</span> 口算一个例子；强调不作 ECSA 归一的比较没有意义。 【提问】“为什么两个 Pt 催化剂的 Tafel 斜率会不同？”（机理/覆盖度/传质或未扣 <span class="math inline">\(iR\)</span>，先排查数据质量）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="ecsa-测定hupdcdl-与比活性" class="slide level2">
+<h2>ECSA 测定：Hupd、Cdl 与比活性</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>Hupd 法</strong> Pt 氢欠电位沉积/脱附电荷 <span class="math inline">\(Q_H\)</span><br>
+<span class="math inline">\(\mathrm{ECSA}=Q_H/(210\ \mu\mathrm{C\,cm^{-2}})\)</span></p>
+</div>
+<div class="txcard blue">
+<p><strong><span class="math inline">\(C_{dl}\)</span> 法</strong> 非法拉第区 <span class="math inline">\(i_c=C_{dl}v\)</span><br>
+<span class="math inline">\(\mathrm{ECSA}=C_{dl}/C_{\rm spec}\)</span>（20–40 µF/cm²）</p>
+</div>
+<div class="txcard red">
+<p><strong>CO 剥离</strong> CO 吸附氧化电荷约 420 µC/cm²<br>
+适用 Pt、Pd 等</p>
+</div>
+</div>
+<ul>
+<li>测量条件：<span class="math inline">\(iR\)</span> 补偿、扫速一致、空白电解液、先除氧；Hupd 在 0.05–0.4 V（vs RHE，可逆氢电极）附近取氢区</li>
+<li>比活性 <span class="math inline">\(i_{\rm spec}=i_k/\mathrm{ECSA}\)</span>；质量活性 <span class="math inline">\(=i_k/m_{\rm cat}\)</span>；两者分别回答“每个位点多快”和“每克多值钱”</li>
+<li>陷阱与互检：扫描区间碰析氢/氧化、毒化、多孔内传质与 <span class="math inline">\(iR\)</span> 叠加；三种探针不一致先查污染、可及性与口径</li>
+<li>报法：写清探针、电解液、扫速、温度与归一面积；否则比活性数字不可比</li>
+</ul>
+<blockquote>
+<p>ECSA 是“探针能到达的面积”；先归一，再谈催化活性。</p>
+</blockquote>
+<aside class="notes">
+【承接】比活性要除以 ECSA；这一页给三种常用测法与陷阱。 【要点】Hupd 用 210 µC/cm²、<span class="math inline">\(C_{dl}\)</span> 用 20–40 µF/cm²、CO 剥离用 420 µC/cm²。 【讲法】强调 <span class="math inline">\(iR\)</span> 补偿与空白电解液；三种方法不一致时先别做结论。 【提问】“多孔电极上用 <span class="math inline">\(C_{dl}\)</span> 测 ECSA 有什么风险？”（孔内传质与 <span class="math inline">\(iR\)</span> 让充电电流不完全来自双电层）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="电极制备载体与稳定性含多孔电极制备" class="slide level2">
+<h2>电极制备、载体与稳定性（含多孔电极制备）</h2>
+<ul>
+<li>制备：浆料（催化剂+离聚物+溶剂）喷涂/刷涂/丝印/压片；层序为集流体 → 气体扩散层 → 催化层</li>
+<li>关键参数：载量（mg/cm²）、厚度、孔隙率 <span class="math inline">\(\varepsilon\)</span>、孔径分布、离聚物含量；每一项都影响 <span class="math inline">\(\phi\)</span> 与 <span class="math inline">\(\eta_{\rm u}\)</span></li>
+<li>载体：炭黑（如 Vulcan XC-72）、碳纸/碳布、金属网；要导电、耐蚀</li>
+<li>全氟磺酸离聚物（如 Nafion）导质子并粘结；目标连通三相界面</li>
+<li>稳定性：Pt 溶解/熟化、碳腐蚀、离聚物降解、水淹/干涸；加速耐久性测试 + ECSA 跟踪；降载量（合金、核壳、单原子）</li>
+</ul>
+<blockquote>
+<p>多孔电极是面积、传质、导电、稳定、成本的折中。</p>
+</blockquote>
+<aside class="notes">
+【承接】活性与 ECSA 讲完，最后落到“电极怎么做、能不能用久”。 【要点】催化层/扩散层/离聚物三相；载量、孔结构、离聚物含量；稳定性用加速耐久性测试 + ECSA 跟踪。 【讲法】画三层结构：气体扩散层—催化层—膜；指出每层各管一件事。 【提问】“为什么离聚物不是越多越好？”（覆盖活性位、堵孔、增氧传质阻力）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="工程接口电解槽燃料电池传感器只点名不抢-lec910" class="slide level2">
+<h2>工程接口：电解槽/燃料电池/传感器（只点名，不抢 lec9/10）</h2>
+<div class="t3">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">器件/场景</th>
+<th style="text-align: left;">本部分用到的概念</th>
+<th style="text-align: left;">后续展开</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">电解槽</td>
+<td style="text-align: left;">OER/HER 过电势、多孔催化层、气泡</td>
+<td style="text-align: left;">第 9 讲电解工艺</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">燃料电池</td>
+<td style="text-align: left;">气体扩散电极、ORR 传质、ECSA 归一</td>
+<td style="text-align: left;">第 10 讲燃料电池</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">电化学传感器</td>
+<td style="text-align: left;">微电极、低 <span class="math inline">\(iR\)</span>、稳态扩散、选择性</td>
+<td style="text-align: left;">本讲第 4 部分</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>共同链条：RDE/K–L 筛催化剂 → 多孔电极放大 → 器件测试；每级控制步骤可能换</li>
+<li>实验室 vs 器件：电流密度差 2–3 个数量级；传质、气泡、热管理与耐久成主角</li>
+<li>本部分只答接口；电解工艺、腐蚀与电池体系见第 9、10 讲</li>
+<li>三样工具：<span class="math inline">\(\phi/\eta_{\rm u}\)</span>、Levich/K–L、ECSA</li>
+</ul>
+<blockquote>
+<p>本部分给接口：界面动力学 → 多孔电极与传质 → 器件。</p>
+</blockquote>
+<aside class="notes">
+【承接】这一部分讲完，最后只做“接口点名”，不替第 9、10 讲讲器件。 【要点】电解槽看 OER/HER 与气泡；燃料电池看 ORR 传质；传感器看微电极与低 <span class="math inline">\(iR\)</span>。 【讲法】在黑板上画三级放大：RDE → 多孔电极 → 器件；指出每一级换什么控制步骤。 【提问】“为什么 RDE 测得很好的催化剂，装进电解槽不一定好？”（传质、气泡、电导、稳定性与器件工况）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分总结多孔电极传质与电催化" class="slide level2">
+<h2>本部分总结：多孔电极、传质与电催化</h2>
+<ol type="1">
+<li>多孔电极与面积：真实面积 <span class="math inline">\(A_{\rm real}\)</span>、ECSA、粗糙度 <span class="math inline">\(r_f\)</span>；孔隙率 <span class="math inline">\(\varepsilon\)</span>、迂曲度 <span class="math inline">\(\tau\)</span>、<span class="math inline">\(D_{\rm eff}\)</span>、<span class="math inline">\(\kappa_{\rm eff}\)</span>——问题从“界面慢”变成“孔内传质慢”</li>
+<li>传质与支持电解质：<span class="math inline">\(J=-D\nabla c-\frac{zFD}{RT}c\nabla\phi+cv\)</span>；支持电解质关掉迁移项；<span class="math inline">\(i_L=nFk_mc_b\)</span>，<span class="math inline">\(k_m=D/\delta\)</span></li>
+<li>孔内反应–扩散：<span class="math inline">\(D_{\rm eff}c&#39;&#39;=kc\)</span>、<span class="math inline">\(\phi=L\sqrt{k/D_{\rm eff}}\)</span>、<span class="math inline">\(\eta_{\rm u}=\tanh\phi/\phi\)</span>；<span class="math inline">\(\phi\gg1\)</span> 时内表面“用不上”</li>
+<li>RDE/K–L 与微电极：<span class="math inline">\(i_L=0.620nFD^{2/3}\omega^{1/2}\nu^{-1/6}c_b\)</span>；<span class="math inline">\(1/i=1/i_k+1/(B\omega^{1/2})\)</span>；<span class="math inline">\(i_{ss}=4nFDcr\)</span>、<span class="math inline">\(t_{ss}\sim r^2/D\)</span></li>
+<li>电催化：Sabatier 火山与描述符；HER/OER/ORR 的路径与选择性；Tafel 斜率管机理；ECSA 归一后再比活性；制备/载体/稳定性是工程落点</li>
+</ol>
+<aside class="notes">
+【本页 1 分钟】按五条收口；重点是 3 的 <span class="math inline">\(\phi\)</span>、<span class="math inline">\(\eta_{\rm u}\)</span> 与 4 的 Levich/K–L、微电极。 【要点】三条必须会的定量式：<span class="math inline">\(\phi=L\sqrt{k/D_{\rm eff}}\)</span>、Levich、<span class="math inline">\(1/i=1/i_k+1/i_L\)</span>；再加 ECSA 归一。 【过渡】“进入本部分例题：Thiele/利用率、Levich、K–L、微电极四类题。”
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分例题多孔电极传质与电催化" class="slide level2">
+<h2>本部分例题：多孔电极、传质与电催化</h2>
+<p><strong>例 1（Thiele，平板一级）</strong>：<span class="math inline">\(D_{\rm eff}=1.0\times10^{-6}\)</span> cm²/s、<span class="math inline">\(k=1.0\)</span> s⁻¹、<span class="math inline">\(L=10\)</span> µm；求 <span class="math inline">\(\phi\)</span>、<span class="math inline">\(\eta_{\rm u}\)</span>、<span class="math inline">\(c(0)/c_s\)</span> 及减半后速率比。</p>
+<ul>
+<li><span class="math inline">\(\phi=L\sqrt{k/D_{\rm eff}}=1.0\)</span>；<span class="math inline">\(\eta_{\rm u}=0.762\)</span>；<span class="math inline">\(c(0)/c_s=0.648\)</span></li>
+<li>减半：<span class="math inline">\(\phi=0.5\)</span>、<span class="math inline">\(\eta_{\rm u}=0.924\)</span>；速率比 <span class="math inline">\(0.607\)</span>（降 39%）</li>
+<li>检验：<span class="math inline">\(\phi\ll1\)</span> 时 <span class="math inline">\(\eta_{\rm u}\to1\)</span>；半厚后 <span class="math inline">\(\eta_{\rm u}\)</span> 升至 0.924</li>
+</ul>
+<p><strong>例 2（Levich）</strong>：ORR/RDE：<span class="math inline">\(n=4\)</span>、<span class="math inline">\(D=1.9\times10^{-5}\)</span> cm²/s、<span class="math inline">\(c_b=1.0\)</span> mmol/L、<span class="math inline">\(\nu=0.010\)</span> cm²/s、1600 rpm；求 <span class="math inline">\(\omega\)</span>、<span class="math inline">\(i_L\)</span>、<span class="math inline">\(\delta\)</span>、400 rpm 的 <span class="math inline">\(i_L\)</span>。</p>
+<ul>
+<li><span class="math inline">\(\omega=167.6\)</span> rad/s；<span class="math inline">\(\delta\approx15\)</span> µm</li>
+<li><span class="math inline">\(i_L=0.620nFD^{2/3}\omega^{1/2}\nu^{-1/6}c_b=4.75\)</span> mA/cm²</li>
+<li>400 rpm：<span class="math inline">\(i_L=2.38\)</span> mA/cm²；<span class="math inline">\(i_L/\sqrt{\omega}=0.367\)</span> 不变（检验 <span class="math inline">\(2.38/6.47=0.368\)</span>）</li>
+</ul>
+<aside class="notes">
+【本页 4 分钟】两题各做 1–2 分钟；重点检查单位、<span class="math inline">\(\phi\)</span> 的定义与 <span class="math inline">\(L\)</span> 的单位。 【要点】例 1 的 <span class="math inline">\(L\)</span> 先化成 cm（<span class="math inline">\(\phi\)</span> 无量纲）；例 2 的 <span class="math inline">\(c_b\)</span> 化成 mol/cm³；<span class="math inline">\(\omega\)</span> 用 rad/s 不是 rpm。 【提醒】<span class="math inline">\(\phi=1\)</span> 时 <span class="math inline">\(\eta_{\rm u}=0.762\)</span>；<span class="math inline">\(1.0\)</span> mmol/L <span class="math inline">\(=1.0\times10^{-6}\)</span> mol/cm³。 【提问】“为什么半厚不降一半电流？”（<span class="math inline">\(\eta_{\rm u}\)</span> 随 <span class="math inline">\(\phi\)</span> 减小而升高）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分例题多孔电极传质与电催化续" class="slide level2">
+<h2>本部分例题：多孔电极、传质与电催化（续）</h2>
+<p><strong>例 3（K–L 拆分）</strong>：用例 2 的 ORR 体系（1600 rpm，<span class="math inline">\(i_L=4.75\)</span> mA/cm²），实测 <span class="math inline">\(i=2.00\)</span> mA/cm²；求 <span class="math inline">\(i_k\)</span>、<span class="math inline">\(k\)</span> 及 400 rpm 的 <span class="math inline">\(i\)</span>。</p>
+<ul>
+<li><span class="math inline">\(1/i_k=1/2.00-1/4.75=0.289\)</span> → <span class="math inline">\(i_k=3.45\)</span> mA/cm²</li>
+<li><span class="math inline">\(k=i_k/(nFc_b)=8.9\times10^{-3}\)</span> cm/s</li>
+<li>400 rpm：<span class="math inline">\(i_L=2.38\)</span> mA/cm²；<span class="math inline">\(1/i=1/3.45+1/2.38=0.710\)</span> → <span class="math inline">\(i=1.41\)</span> mA/cm²</li>
+<li>检验：<span class="math inline">\(1/2.00=0.500\)</span> 与 <span class="math inline">\(1/3.45+1/4.75=0.501\)</span> 一致</li>
+</ul>
+<p><strong>例 4（微电极稳态）</strong>：圆盘微电极 <span class="math inline">\(r=5.0\)</span> µm、<span class="math inline">\(n=1\)</span>、<span class="math inline">\(D=1.0\times10^{-5}\)</span> cm²/s、<span class="math inline">\(c_b=1.0\)</span> mmol/L；求 <span class="math inline">\(i_{ss}\)</span>、<span class="math inline">\(t_{ss}\)</span>；<span class="math inline">\(r\)</span> 加倍后 <span class="math inline">\(i_{ss}\)</span> 与面电流密度如何变？</p>
+<ul>
+<li><span class="math inline">\(i_{ss}=4nFDc_br=1.93\)</span> nA；<span class="math inline">\(t_{ss}=r^2/D=25\)</span> ms</li>
+<li><span class="math inline">\(r\)</span> 加倍：<span class="math inline">\(i_{ss}=3.86\)</span> nA；面积 ×4、面电流密度 ×0.5（<span class="math inline">\(i_{ss}\propto r\)</span>，<span class="math inline">\(A\propto r^2\)</span>）</li>
+</ul>
+<aside class="notes">
+【本页 4 分钟】两题各 1–2 分钟；例 3 先算 <span class="math inline">\(1/i_k\)</span>；例 4 注意圆盘用 <span class="math inline">\(4nFDcr\)</span>。 【要点】<span class="math inline">\(1/i_k=1/i-1/i_L\)</span> 必须为正；<span class="math inline">\(k\)</span> 的单位 cm/s；微电极电流在 nA 级。 【提醒】例 3 的 <span class="math inline">\(i_L\)</span> 与 <span class="math inline">\(i\)</span> 同单位；例 4 的 <span class="math inline">\(r\)</span> 化成 cm，<span class="math inline">\(t_{ss}\)</span> 才是秒。 【提问】“圆盘与半球电极的稳态电流公式差在哪？”（<span class="math inline">\(4nFDcr\)</span> 与 <span class="math inline">\(2\pi nFDcr\)</span>；同半径时半球约为圆盘的 1.57 倍）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分例题多孔电极传质与电催化练习不给答案" class="slide level2">
+<h2>本部分例题：多孔电极、传质与电催化（练习，不给答案）</h2>
+<ul>
+<li><strong>练习 1（Thiele 与利用率）</strong>：<span class="math inline">\(D_{\rm eff}=2.0\times10^{-6}\)</span> cm²/s、<span class="math inline">\(k=4.0\)</span> s⁻¹、<span class="math inline">\(L=5.0\)</span> µm；求 <span class="math inline">\(\phi\)</span>、<span class="math inline">\(\eta_{\rm u}\)</span> 与 <span class="math inline">\(c(0)/c_s\)</span>。</li>
+<li><strong>练习 2（Levich）</strong>：<span class="math inline">\(n=2\)</span>、<span class="math inline">\(D=1.0\times10^{-5}\)</span> cm²/s、<span class="math inline">\(c_b=2.0\)</span> mmol/L、<span class="math inline">\(\nu=0.010\)</span> cm²/s、900 rpm；求 <span class="math inline">\(\omega\)</span> 与 <span class="math inline">\(i_L\)</span>。</li>
+<li><strong>练习 3（K–L）</strong>：某 RDE 体系：<span class="math inline">\(n=2\)</span>、<span class="math inline">\(c_b=2.0\)</span> mmol/L，<span class="math inline">\(i_L=2.00\)</span> mA/cm²、实测 <span class="math inline">\(i=1.00\)</span> mA/cm²；求 <span class="math inline">\(i_k\)</span> 与表观速率常数 <span class="math inline">\(k\)</span>。</li>
+<li><strong>练习 4（ECSA）</strong>：Pt 圆盘直径 5.0 mm；Hupd 电荷 <span class="math inline">\(Q_H=1.05\)</span> mC；取 <span class="math inline">\(210\)</span> µC/cm²_Pt；求 ECSA 与粗糙度 <span class="math inline">\(r_f\)</span>。</li>
+</ul>
+<blockquote>
+<p>四题覆盖本部分四条主线：孔内传质、旋转圆盘传质、K–L 拆分、ECSA 归一；先写公式再代数。</p>
+</blockquote>
+<aside class="notes">
+【本部分练习】只给题、不给答案，课后自做自查。 【怎么用】先按例题方法独立做，再对照公式与单位核对。 【提示】练习 1 的 <span class="math inline">\(L=5.0\)</span> µm；练习 2 的 <span class="math inline">\(n=2\)</span>、<span class="math inline">\(c_b\)</span> 化成 mol/cm³；练习 3 先算 <span class="math inline">\(1/i_k\)</span>；练习 4 的 <span class="math inline">\(A_{\rm geo}=\pi d^2/4\)</span>。
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分-ai-讨论题多孔电极传质与电催化" class="slide level2">
+<h2>本部分 AI 讨论题：多孔电极、传质与电催化</h2>
+<ul>
+<li><strong>题 1（推导）</strong>：让 AI 从 Nernst–Planck 方程出发，推出“支持电解质使反应物迁移数趋于 0”的条件，并核对三项通量的单位与符号。</li>
+<li><strong>题 2（作图）</strong>：给一组 RDE 的 <span class="math inline">\(i\)</span>–<span class="math inline">\(\omega\)</span> 数据，让 AI 作 <span class="math inline">\(i^{-1}\)</span>–<span class="math inline">\(\omega^{-1/2}\)</span> 图、求 <span class="math inline">\(i_k\)</span> 与 <span class="math inline">\(B\)</span>，再用 <span class="math inline">\(k=i_k/(nFc_b)\)</span> 核对速率常数；要求它写出斜率与截距的单位。</li>
+<li><strong>题 3（诊断）</strong>：多孔电极“加厚催化层电流几乎不增、减薄后利用率升高”——让 AI 用 <span class="math inline">\(\phi\)</span>、<span class="math inline">\(\eta_{\rm u}\)</span> 与 <span class="math inline">\(L\eta_{\rm u}\)</span> 解释，并指出可能混淆的因素（孔内 <span class="math inline">\(iR\)</span>、气泡、孔堵塞）。</li>
+<li><strong>题 4（评判）</strong>：让 AI 比较 HER/OER/ORR 的 Tafel 斜率与机理对应，检查它是否区分表观斜率、<span class="math inline">\(iR\)</span> 校正、ECSA 归一与传质区，并要求给出一个反例。</li>
+<li><strong>交法</strong>：写“我核对了什么、AI 哪步跳了”，附一条自己算过的 <span class="math inline">\(\phi\)</span>、<span class="math inline">\(i_L\)</span> 或 <span class="math inline">\(i_k\)</span>。</li>
+</ul>
+<blockquote>
+<p>推导题要写边界条件，作图题要报单位，诊断题要说清“哪一项先到极限”。</p>
+</blockquote>
+<aside class="notes">
+【本部分 AI 题】四题练推导、作图、诊断与评判。 【要求】先三句判断，再问 AI；作图题要核对斜率与截距，不只看图“像不像”。 【提问】“AI 说‘<span class="math inline">\(i_0\)</span> 越大，Tafel 斜率越大’，怎么纠正？”（斜率由机理/<span class="math inline">\(\alpha\)</span> 定，<span class="math inline">\(i_0\)</span> 改截距）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section></section>
+<section>
+<section id="第三部分-电化学测量与电化学工作站" class="title-slide slide level1 center">
+<h1>第三部分 · 电化学测量与电化学工作站</h1>
 <ol type="1">
 <li><strong>电化学测量在测什么</strong>——控制电位/电流/时间，读响应；三电极是底座</li>
 <li><strong>三电极体系</strong>——WE 研究、RE 定电位、CE 通电流；RE 几乎不取电流</li>
@@ -3293,7 +4225,7 @@ display:block!important;
 <h2>循环伏安 CV：三角波与一对峰</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="c2a4a3f4" class="cell figw100" data-fig-dpi="160" data-execution_count="5">
+<div id="7b7268c7" class="cell figw100" data-fig-dpi="160" data-execution_count="5">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3424,7 +4356,7 @@ display:block!important;
 <h2>EIS 谱图：Nyquist 与 Bode</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="bca9781c" class="cell figw100" data-fig-dpi="160" data-execution_count="6">
+<div id="4a878326" class="cell figw100" data-fig-dpi="160" data-execution_count="6">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3504,7 +4436,7 @@ display:block!important;
 <h2>计时电流与计时电位：阶跃法</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="e98ab42a" class="cell figw100" data-fig-dpi="160" data-execution_count="7">
+<div id="efb8e0c0" class="cell figw100" data-fig-dpi="160" data-execution_count="7">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3632,7 +4564,7 @@ display:block!important;
 </section>
 <section id="电化学工作站组成与典型测试" class="slide level2">
 <h2>电化学工作站：组成与典型测试</h2>
-<div id="5e7a8152" class="cell figw60" data-fig-dpi="160" data-execution_count="8">
+<div id="12988ed9" class="cell figw60" data-fig-dpi="160" data-execution_count="8">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -3760,7 +4692,7 @@ display:block!important;
 <h2>工程应用（一）：腐蚀极化曲线与 Tafel 外推</h2>
 <div class="figcols">
 <div class="figcol">
-<div id="cb3cdeb1" class="cell figw100" data-fig-dpi="160" data-execution_count="9">
+<div id="be00aa1c" class="cell figw100" data-fig-dpi="160" data-execution_count="9">
 <div class="cell-output cell-output-display">
 <div>
 <figure>
@@ -4008,6 +4940,1023 @@ display:block!important;
 </blockquote>
 <aside class="notes">
 【本部分 AI 题】五题覆盖三电极、CV、EIS、测量条件与电池对比。 【要求】先三句判断，再问 AI；读图题要报出具体数值（直径、顶频、斜率）。 【提问】“AI 说‘EIS 振幅越大信号越准’，怎么纠正？”（振幅大→非线性，阻抗不成立）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section></section>
+<section>
+<section id="第四部分-电化学测量进阶与工程应用" class="title-slide slide level1 center">
+<h1>第四部分 · 电化学测量进阶与工程应用</h1>
+<ol type="1">
+<li><strong>阻抗谱进阶（EIS）</strong>——Warburg 尾巴、有限扩散、常相位角元件、多时间常数、Kramers–Kronig 检验与拟合陷阱</li>
+<li><strong>阶跃滴定</strong>——恒流/恒电位间歇滴定（GITT/PITT）：扩散系数与容量从脉冲里算出来</li>
+<li><strong>电化学噪声</strong>——EN/ECN 与局部腐蚀、噪声电阻 <span class="math inline">\(R_n\)</span></li>
+<li><strong>微电极与扫描电化学显微镜</strong>——高时间分辨、低电导与局域反应</li>
+<li><strong>腐蚀测量</strong>——线性极化电阻、Tafel 外推与涂层阻抗谱（只讲测量）</li>
+<li><strong>电池测量</strong>——阻抗谱/直流内阻拆分与析锂检测</li>
+<li><strong>传感器</strong>——酶、免疫、气体与检出限、选择性、响应时间</li>
+<li><strong>工作站与数据</strong>——量程、屏蔽、接地、滤波与实验设计</li>
+</ol>
+</section>
+<section id="eis-进阶从界面到扩散" class="slide level2">
+<h2>EIS 进阶：从界面到扩散</h2>
+<div class="t9">
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th style="text-align: left;">频段</th>
+<th style="text-align: left;">典型频率</th>
+<th style="text-align: left;">主要看什么</th>
+<th style="text-align: left;">对应参数</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">高频</td>
+<td style="text-align: left;">10 kHz–1 MHz</td>
+<td style="text-align: left;">溶液、隔膜、接点、线缆电感</td>
+<td style="text-align: left;"><span class="math inline">\(R_s\)</span>、<span class="math inline">\(L\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">中高频</td>
+<td style="text-align: left;">1 kHz–10 Hz</td>
+<td style="text-align: left;">界面膜/双电层/电荷转移</td>
+<td style="text-align: left;"><span class="math inline">\(R_{ct}\)</span>、<span class="math inline">\(C_{dl}\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">中低频</td>
+<td style="text-align: left;">10–0.1 Hz</td>
+<td style="text-align: left;">吸附、多孔、涂层界面</td>
+<td style="text-align: left;">第二、第三个时间常数</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">低频</td>
+<td style="text-align: left;">&lt; 0.1 Hz</td>
+<td style="text-align: left;">扩散</td>
+<td style="text-align: left;">Warburg、有限扩散</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>电化学阻抗谱（EIS，Electrochemical Impedance Spectroscopy）把界面拆成时间常数；<span class="math inline">\(\tau=RC\)</span>，<span class="math inline">\(f^*=1/(2\pi\tau)\)</span></li>
+<li>前提：线性、因果、稳定、有限；小幅扰动（5–10 mV）+ 开路电压（OCV）稳定再扫</li>
+<li>读图顺序：高频截距 → 半圆直径 → 低频斜线/平台 → 再反推电路</li>
+</ul>
+<blockquote>
+<p>先把频率轴分段，再回答“这一段是谁的时间常数”。</p>
+</blockquote>
+<aside class="notes">
+【承接】第三部分给出 EIS 原理与 Nyquist/Bode 读法，本页把频段与过程对上。 【要点】高频 Rs、中频界面、低频扩散；f*=1/(2πRC)；先看截距与半圆再谈拟合。 【提问】“为什么同一条曲线能对应多个电路？”（相似弧需频率与物理约束定）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="warburg-阻抗45-尾巴从哪来" class="slide level2">
+<h2>Warburg 阻抗：45° 尾巴从哪来</h2>
+<div class="txflow">
+<div class="txstep">
+<p><strong>① 小幅正弦电位</strong> 表面浓度跟着正弦变</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep">
+<p><strong>② 扩散波向内衰减</strong> 同时产生相位滞后</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep dest">
+<p><strong>③ 表面通量 <span class="math inline">\(\propto\sqrt{\omega}\)</span></strong> 阻抗 <span class="math inline">\(\propto 1/\sqrt{j\omega}\)</span></p>
+</div>
+</div>
+<ul>
+<li>半无限线性扩散的 Warburg 阻抗：<span class="math inline">\(Z_W=\dfrac{\sigma(1-j)}{\sqrt{\omega}}=\dfrac{\sigma\sqrt{2}}{\sqrt{j\omega}}\)</span></li>
+<li>实部与虚部绝对值相等 → Nyquist 上恰好 45°；<span class="math inline">\(|Z_W|=\sigma\sqrt{2/\omega}\)</span>，双对数斜率 <span class="math inline">\(-1/2\)</span></li>
+<li>例：<span class="math inline">\(\sigma=10\)</span> Ω·s<span class="math inline">\(^{-1/2}\)</span>；<span class="math inline">\(f=1\)</span> Hz → <span class="math inline">\(Z_W=3.99(1-j)\)</span> Ω，<span class="math inline">\(|Z|=5.64\)</span> Ω；<span class="math inline">\(f=0.1\)</span> Hz → <span class="math inline">\(12.6(1-j)\)</span> Ω，<span class="math inline">\(|Z|=17.8\)</span> Ω</li>
+<li>频率降 10 倍，<span class="math inline">\(|Z|\)</span> 升 <span class="math inline">\(\sqrt{10}\approx3.16\)</span> 倍；不是 10 倍，这是“扩散”与“电阻”的区别</li>
+<li>偏离 45°：变平 → 有限扩散；变陡 → 阻塞电容；多弧 → 另有界面</li>
+</ul>
+<aside class="notes">
+【承接】第三部分只读出“低频 45° 是 Warburg”，本页讲为什么。 【要点】Z_W=σ(1−j)/√ω；Z’=−Z’’；|Z|∝ω^−1/2；σ 单位 Ω·s^−1/2。 【讲法】浓度波 e^{−x√(ω/2D)} → 表面通量 ∝√ω → 45°。 【提问】“频率降 100 倍，|Z_W| 变多少？”（10 倍）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="有限扩散与低频平台" class="slide level2">
+<h2>有限扩散与低频平台</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>半无限</strong> 扩散层 ≪ 电极间距<br>
+<span class="math inline">\(Z_W\propto\omega^{-1/2}\)</span>，45°</p>
+</div>
+<div class="txcard blue">
+<p><strong>透射边界</strong> 远处浓度固定<br>
+低频 <span class="math inline">\(\tanh\)</span> 线性化 → 实轴平台 <span class="math inline">\(R_W\)</span></p>
+</div>
+<div class="txcard red">
+<p><strong>阻塞边界</strong> 远处不通量（如集流体）<br>
+低频 <span class="math inline">\(\coth\)</span> → 容性竖线</p>
+</div>
+</div>
+<ul>
+<li>有限扩散：<span class="math inline">\(Z_W=Z_W^\infty\tanh\sqrt{j\omega\tau}\)</span>（透射）或 <span class="math inline">\(Z_W^\infty\coth\sqrt{j\omega\tau}\)</span>（阻塞），<span class="math inline">\(\tau=L^2/D\)</span></li>
+<li>转折频率 <span class="math inline">\(f^*=1/(2\pi\tau)\)</span>；透射低频平台 <span class="math inline">\(R_W=\sigma\sqrt{2\tau}\)</span>，阻塞低频 <span class="math inline">\(C_{\rm int}=\sqrt{\tau/2}/\sigma\)</span></li>
+<li>例：<span class="math inline">\(L=20\)</span> µm、<span class="math inline">\(D=1.0\times10^{-6}\)</span> cm²/s → <span class="math inline">\(\tau=4.0\)</span> s、<span class="math inline">\(f^*=0.040\)</span> Hz；<span class="math inline">\(\sigma=10\)</span> → <span class="math inline">\(R_W=28.3\)</span> Ω</li>
+<li>电池/多孔电极常呈阻塞型：低频 45° 后转成近竖直线；薄层/透射型转成平台</li>
+<li>扫频不够低（没到 <span class="math inline">\(f^*\)</span>）时只看到 45°，别急着下“半无限扩散”的结论</li>
+</ul>
+<aside class="notes">
+【承接】Warburg 假设半无限；真实电极有厚度 L，低频要看见边界。 【要点】τ=L²/D；透射→平台 R_W=σ√(2τ)；阻塞→竖线 C_int=√(τ/2)/σ。 【算例】L=20 µm、D=1e−6 → τ=4 s、f*=0.040 Hz、R_W=28.3 Ω。 【提问】“为什么电池低频常是竖线？”（阻塞扩散→电容/累积）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="cpe-与多时间常数理想电容之外" class="slide level2">
+<h2>CPE 与多时间常数：理想电容之外</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">情形</th>
+<th style="text-align: left;">阻抗/相位</th>
+<th style="text-align: left;">读法</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">理想电容</td>
+<td style="text-align: left;"><span class="math inline">\(Z_C=1/(j\omega C)\)</span>，相位 <span class="math inline">\(-90^\circ\)</span></td>
+<td style="text-align: left;">光滑电极、无吸附</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">常相位角元件 CPE</td>
+<td style="text-align: left;"><span class="math inline">\(Z_{\rm CPE}=1/[Q(j\omega)^n]\)</span>，相位 <span class="math inline">\(-n\times90^\circ\)</span></td>
+<td style="text-align: left;">粗糙、多孔、吸附、电流不均</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">两个时间常数</td>
+<td style="text-align: left;">两个 RC 弧叠加</td>
+<td style="text-align: left;">界面膜 + 电荷转移等两过程</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>CPE（常相位角元件，Constant Phase Element）：<span class="math inline">\(n=1\)</span> 退化为电容；实测 <span class="math inline">\(n\)</span> 常为 0.8–0.95，半圆被“压扁”</li>
+<li><span class="math inline">\(n=0.9\)</span> 时相位 <span class="math inline">\(-81^\circ\)</span>；<span class="math inline">\(Q\)</span> 的单位是 S·s<span class="math inline">\(^n\)</span>，不能直接叫“电容”</li>
+<li>多时间常数：两弧要分开，特征频率至少差约两个数量级；太近就叠成一个压扁弧</li>
+<li>等效电容 <span class="math inline">\(C_{\rm eff}=(QR^{1-n})^{1/n}\)</span>；报告写 <span class="math inline">\(Q\)</span>、<span class="math inline">\(n\)</span> 与所取 <span class="math inline">\(R\)</span></li>
+<li>拟合前先看 Bode 相位有几个峰；一个峰不等于一个过程，峰太宽可能是分布</li>
+</ul>
+<aside class="notes">
+【承接】Warburg 讲扩散；本页讲“不理想电容”和多过程叠加。 【要点】Z_CPE=1/[Q(jω)^n]；n=1→−90°，n=0.9→−81°；Q 单位 S·s^n。 【讲法】压扁半圆还能按 RC 算 C 吗？（不能，先看 n） 【提问】“两弧只差 2 倍频率，能分开吗？”（基本分不开）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="kramerskronig-检验与-drt" class="slide level2">
+<h2>Kramers–Kronig 检验与 DRT</h2>
+<ul>
+<li>K–K 前提：线性、因果、稳定、有限；<span class="math inline">\(Z&#39;\)</span> 与 <span class="math inline">\(Z&#39;&#39;\)</span> 互为 Hilbert 变换，有限频段线性拟合</li>
+<li>判据：残差随机、约 1–2% 内；低频发散 → 漂移，高频残差 → 电感/线缆，随机散点 → 噪声</li>
+<li>DRT（弛豫时间分布，Distribution of Relaxation Times）：<span class="math inline">\(Z(\omega)=R_\infty+\int\gamma(\ln\tau)/(1+j\omega\tau)\,\mathrm{d}\ln\tau\)</span></li>
+<li>读 DRT：峰位 → <span class="math inline">\(\tau\)</span>；峰面积 → 该过程电阻；多峰 → 多时间常数；反演需正则化</li>
+<li>用途：比较不同温度/荷电状态/老化阶段的峰位移与面积变化（只作诊断）</li>
+</ul>
+<aside class="notes">
+【承接】EIS 要数时间常数，先确认数据合格；K–K 与 DRT 是两道关。 【要点】K–K 四前提：线性/因果/稳定/有限；DRT 峰位给 τ、面积给 R；需正则化。 【讲法】残差随机=可用，系统弯曲=模型/漂移有问题。 【提问】“低频点往上翘，先怀疑什么？”（先查漂移/温度/气泡）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="等效电路拟合的五个陷阱" class="slide level2">
+<h2>等效电路拟合的五个陷阱</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">陷阱</th>
+<th style="text-align: left;">具体表现</th>
+<th style="text-align: left;">对策</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">① 元件越多越好</td>
+<td style="text-align: left;">加 CPE/Warburg/多级 RC 直到残差好看</td>
+<td style="text-align: left;">先定物理过程，再定元件；能少不多</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">② CPE 当电容</td>
+<td style="text-align: left;">把 <span class="math inline">\(Q\)</span> 直接当 <span class="math inline">\(C_{dl}\)</span>，相位却不看</td>
+<td style="text-align: left;">报 <span class="math inline">\(Q\)</span>、<span class="math inline">\(n\)</span> 与 <span class="math inline">\(C_{\rm eff}\)</span> 及所用 <span class="math inline">\(R\)</span></td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">③ 高频伪影</td>
+<td style="text-align: left;">线缆电感、接触电阻、<span class="math inline">\(R_s\)</span> 漂移被当元件</td>
+<td style="text-align: left;">检查高频段、固定接法、屏蔽与校准</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">④ 频段不够</td>
+<td style="text-align: left;">没扫到低频平台就套 Warburg/有限扩散</td>
+<td style="text-align: left;">把 <span class="math inline">\(f^*=1/(2\pi\tau)\)</span> 与频率范围对齐</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">⑤ 只看拟合优度</td>
+<td style="text-align: left;">报 <span class="math inline">\(R^2\)</span> 不报残差、参数误差与单位</td>
+<td style="text-align: left;">看随机残差、置信区间、面积归一化</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>电路结构有多解：靠物理过程定，不靠拟合好坏</li>
+<li>先 K–K/残差，再拟合；先 <span class="math inline">\(R_s\)</span>、再弧、最后低频；每一步都落在一个可测过程上</li>
+<li>报告最小集：<span class="math inline">\(R_s\)</span>、<span class="math inline">\(R_{ct}\)</span>、<span class="math inline">\(C_{dl}\)</span> 或 <span class="math inline">\(Q/n\)</span>、拟合频段、残差、温度、面积、参比</li>
+</ul>
+<blockquote>
+<p>拟合看三件事：物理含义、随机残差、参数误差。</p>
+</blockquote>
+<aside class="notes">
+【承接】前面讲参数，本页讲“为什么拟合参数不可信”。 【要点】五陷阱：过拟合、CPE 当 C、高频伪影、频段不够、只看 R²。 【对策】物理先行 + 残差随机 + 参数误差 + 置信区间。 【提问】“残差随机但参数误差很大，算拟合成功吗？”（不算）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="gitt三步法与扩散系数" class="slide level2">
+<h2>GITT：三步法与扩散系数</h2>
+<div class="txflow">
+<div class="txstep">
+<p><strong>① 恒流脉冲</strong> <span class="math inline">\(I\)</span> 恒定、时长 <span class="math inline">\(\tau\)</span>（如 0.1C、300 s）</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep">
+<p><strong>② 断路松弛</strong> 等 <span class="math inline">\(E\)</span> 稳定（<span class="math inline">\(\mathrm{d}E/\mathrm{d}t\)</span> 足够小）</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep dest">
+<p><strong>③ 读两个量</strong> <span class="math inline">\(\Delta E_s\)</span> 与 <span class="math inline">\(\Delta E_\tau\)</span>，代公式</p>
+</div>
+</div>
+<ul>
+<li>GITT（恒流间歇滴定法，Galvanostatic Intermittent Titration Technique）：一个脉冲 + 一段松弛算一个 <span class="math inline">\(D\)</span></li>
+<li><span class="math inline">\(D=(4/\pi\tau)(m_BV_M/(M_BA))^2(\Delta E_s/\Delta E_\tau)^2\)</span>：<span class="math inline">\(\tau\)</span> 脉冲时长、<span class="math inline">\(m_B\)</span> 质量、<span class="math inline">\(V_M\)</span> 摩尔体积、<span class="math inline">\(M_B\)</span> 摩尔质量、<span class="math inline">\(A\)</span> 面积</li>
+<li><span class="math inline">\(\Delta E_s\)</span>：前后两个稳态（OCV）之差；<span class="math inline">\(\Delta E_\tau\)</span>：脉冲期内的总电位变化（要扣 <span class="math inline">\(iR\)</span>）</li>
+<li>例：<span class="math inline">\(m=5.0\)</span> mg、<span class="math inline">\(M=97.9\)</span> g/mol、<span class="math inline">\(V_M=43.9\)</span> cm³/mol、<span class="math inline">\(A=1.13\)</span> cm²、<span class="math inline">\(\tau=300\)</span> s、<span class="math inline">\(\Delta E_s=5.0\)</span> mV、<span class="math inline">\(\Delta E_\tau=20\)</span> mV → <span class="math inline">\(D=1.04\times10^{-9}\)</span> cm²/s</li>
+<li>连 OCV → 准平衡 <span class="math inline">\(E\)</span>–<span class="math inline">\(x\)</span>；脉冲太短/太长、两相平台 <span class="math inline">\(\Delta E_s\approx0\)</span> 都会让公式失效</li>
+</ul>
+<aside class="notes">
+【承接】第三部分 GITT 只点到，本页给公式与三步操作。 【要点】D=(4/πτ)(mV_M/(M_BA))²(ΔE_s/ΔE_τ)²；尺寸 cm、τ 秒；ΔE_τ 扣 iR。 【算例】5.0 mg、A=1.13、τ=300 s、5/20 mV → 1.04×10⁻⁹ cm²/s。 【提问】“把 iR 算进 ΔE_τ 会怎样？”（D 偏小）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="pitt-与恒流充放电容量与扩散" class="slide level2">
+<h2>PITT 与恒流充放电：容量与扩散</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>PITT</strong> 电位阶跃，记 <span class="math inline">\(i\)</span>–<span class="math inline">\(t\)</span><br>
+短时 Cottrell；长时指数衰减</p>
+</div>
+<div class="txcard blue">
+<p><strong>恒流充放电</strong> 电流恒定，记 <span class="math inline">\(U\)</span>–<span class="math inline">\(t\)</span><br>
+平台/斜率 + 容量</p>
+</div>
+<div class="txcard red">
+<p><strong>拿到什么</strong> PITT → <span class="math inline">\(D\)</span>；充放电 → <span class="math inline">\(Q\)</span>、倍率、效率</p>
+</div>
+</div>
+<ul>
+<li>PITT（恒电位间歇滴定法，Potentiostatic Intermittent Titration Technique）：电位阶跃后 <span class="math inline">\(i\)</span> 随时间衰减</li>
+<li>薄层长时：<span class="math inline">\(i(t)\propto\exp[-\pi^2Dt/(4L^2)]\)</span>，<span class="math inline">\(\ln i\)</span>–<span class="math inline">\(t\)</span> 斜率 <span class="math inline">\(=-\pi^2D/(4L^2)\)</span>；短时仍按 <span class="math inline">\(t^{-1/2}\)</span></li>
+<li>例：<span class="math inline">\(L=10\)</span> µm，<span class="math inline">\(\ln i\)</span> 120 s 降半 → <span class="math inline">\(D=2.34\times10^{-9}\)</span> cm²/s</li>
+<li>恒流充放电：<span class="math inline">\(Q=It\)</span>；<span class="math inline">\(I=0.20\)</span> A、<span class="math inline">\(t=5.0\)</span> h → <span class="math inline">\(Q=1.0\)</span> A·h；活性物质 10 g → 100 mAh/g；平均 3.2 V → 3.2 W·h</li>
+<li>充放电曲线要标：倍率（C-rate，1C 表示 1 h 充/放完）、电压窗、温度；库仑效率 <span class="math inline">\(=Q_{\rm dis}/Q_{\rm chg}\)</span></li>
+</ul>
+<aside class="notes">
+【承接】GITT 是恒流脉冲，PITT 是恒电位阶跃；充放电是常用恒流测试。 【要点】长时 ln i–t 斜率=−π²D/(4L²)；Q=It；比容量按活性物质质量。 【算例】L=10 µm、120 s 降一半 → 2.34×10⁻⁹ cm²/s；0.20 A×5 h → 1.0 A·h。 【提问】“平台为何对应两相反应？”（测量上电位近乎不变；机理第 10 讲）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="电化学噪声-enecn-与局部腐蚀" class="slide level2">
+<h2>电化学噪声 EN/ECN 与局部腐蚀</h2>
+<ul>
+<li>EN（电化学噪声，Electrochemical Noise）：开路电位（OCP，Open Circuit Potential）下电位/电流的自发波动；对应 EPN（电化学电位噪声）与 ECN（电化学电流噪声）</li>
+<li>电流噪声用 ZRA（零阻安培计，Zero Resistance Ammeter）把两个同材质电极短接测电流；电位噪声用高阻电压表测</li>
+<li>测什么：<span class="math inline">\(\sigma_V\)</span>、<span class="math inline">\(\sigma_I\)</span>、噪声电阻 <span class="math inline">\(R_n\)</span>、局部化特征、频谱/小波；采样率与去趋势按标准与体系定</li>
+<li>信号形态：连续小幅波动 → 均匀腐蚀；突发尖峰/阶跃 → 局部腐蚀（点蚀萌生与再钝化）；低频漂移 → 先查温度/流动/氧</li>
+<li>标准与边界：GB/T 43666-2024（等同 ISO 17093:2015）；本页只讲测量与判读，腐蚀机理与防护见第 9 讲</li>
+</ul>
+<aside class="notes">
+【承接】第三部分只提到 EN 是监测手段，本页讲怎么测、看什么。 【要点】OCP 下电位/电流噪声；ECN 用 ZRA 两同材质电极；看 σ_V、σ_I、R_n、尖峰。 【标准】GB/T 43666-2024（等同 ISO 17093:2015）。 【提问】“EN 与 LPR 最大区别？”（EN 被动监听，LPR 主动小扰动）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="噪声电阻-r_n-与腐蚀速率只讲测量" class="slide level2">
+<h2>噪声电阻 <span class="math inline">\(R_n\)</span> 与腐蚀速率（只讲测量）</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">量</th>
+<th style="text-align: left;">定义/算法</th>
+<th style="text-align: left;">单位与注意</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">噪声电阻</td>
+<td style="text-align: left;"><span class="math inline">\(R_n=\sigma_V/\sigma_I\)</span></td>
+<td style="text-align: left;">Ω；<span class="math inline">\(\sigma\)</span> 用去趋势后的标准差</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">面积归一化</td>
+<td style="text-align: left;"><span class="math inline">\(R_n^{\rm area}=R_n A\)</span></td>
+<td style="text-align: left;">Ω·cm²；不归一化不能与 <span class="math inline">\(R_p\)</span> 比</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">腐蚀电流</td>
+<td style="text-align: left;"><span class="math inline">\(i_{\rm corr}=B/R_n^{\rm area}\)</span></td>
+<td style="text-align: left;">A/cm²；<span class="math inline">\(B\)</span> 常取 26 mV（需说明来源）</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>与 LPR 同构：LPR 用 <span class="math inline">\(i_{\rm corr}=B/R_p\)</span>，EN 用 <span class="math inline">\(i_{\rm corr}=B/R_n\)</span>；<span class="math inline">\(B=\beta_a\beta_c/[2.303(\beta_a+\beta_c)]\)</span></li>
+<li>例：<span class="math inline">\(\sigma_V=0.50\)</span> mV、<span class="math inline">\(\sigma_I=1.2\)</span> µA、<span class="math inline">\(A=10\)</span> cm² → <span class="math inline">\(R_n=417\)</span> Ω、<span class="math inline">\(R_nA=4167\)</span> Ω·cm²；<span class="math inline">\(B=26\)</span> mV → <span class="math inline">\(i_{\rm corr}=6.2\)</span> µA/cm²</li>
+<li>钢的换算：<span class="math inline">\(i_{\rm corr}=6.2\)</span> µA/cm² → 约 0.072 mm/年（按 <span class="math inline">\(M=55.85\)</span>、<span class="math inline">\(n=2\)</span>、<span class="math inline">\(\rho=7.87\)</span> g/cm³）</li>
+<li>边界：<span class="math inline">\(B\)</span> 不是常数（常见 17–30 mV）；先查体系是否稳定、是否除氧、是否恒温；EN 的 <span class="math inline">\(i_{\rm corr}\)</span> 不能替代 LPR/Tafel 的互证</li>
+</ul>
+<aside class="notes">
+【承接】上一页给 EN 测法，本页把 σ_V、σ_I 换算成腐蚀速率。 【要点】R_n=σ_V/σ_I；面积归一化 R_n A；i_corr=B/(R_n A)；B 常取 26 mV。 【算例】0.50 mV/1.2 µA=417 Ω；×10 cm²=4167 Ω·cm²；→ 6.2 µA/cm² ≈ 0.072 mm/年。 【提问】“为什么要乘面积？”（R_n 与面积成反比）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="微电极高时间分辨与低电导" class="slide level2">
+<h2>微电极：高时间分辨与低电导</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>半球扩散</strong> 半径 <span class="math inline">\(r\)</span> 的圆盘<br>
+<span class="math inline">\(i_{\rm ss}=4nFDCr\)</span></p>
+</div>
+<div class="txcard blue">
+<p><strong>小 RC</strong> <span class="math inline">\(R_u=\dfrac{1}{4\kappa r}\)</span>，<span class="math inline">\(C_{dl}\propto r^2\)</span><br>
+<span class="math inline">\(\tau\propto r/\kappa\)</span></p>
+</div>
+<div class="txcard red">
+<p><strong>两个好处</strong> 高扫速/快瞬态<br>
+低电导介质也能测</p>
+</div>
+</div>
+<ul>
+<li>超微电极（UME，Ultramicroelectrode）：<span class="math inline">\(r\)</span> 几 µm 到 25 µm；稳态半球扩散，<span class="math inline">\(i_{\rm ss}=4nF D C r\)</span>（圆盘）</li>
+<li>例：<span class="math inline">\(r=5\)</span> µm、<span class="math inline">\(n=1\)</span>、<span class="math inline">\(D=1.0\times10^{-5}\)</span> cm²/s、<span class="math inline">\(C=1.0\)</span> mmol/L → <span class="math inline">\(i_{\rm ss}=1.93\)</span> nA</li>
+<li>时间常数：<span class="math inline">\(\kappa=0.01\)</span> S/cm → <span class="math inline">\(R_u=5.0\times10^4\)</span> Ω；<span class="math inline">\(C_{dl}=20\)</span> µF/cm² × <span class="math inline">\(\pi r^2=1.57\times10^{-11}\)</span> F；<span class="math inline">\(\tau=R_uC_{dl}=0.79\)</span> µs</li>
+<li>对比常规电极：<span class="math inline">\(R_u\approx707\)</span> Ω、<span class="math inline">\(\tau\approx1.0\)</span> ms；微电极快约 1000 倍</li>
+<li>代价：nA 级电流需低噪声屏蔽；稳态等 <span class="math inline">\(r^2/D\)</span> 量级（约 25 ms）</li>
+</ul>
+<aside class="notes">
+【承接】前面 EIS/阶跃都在常规电极；微电极让“快”和“低电导”同时实现。 【要点】i_ss=4nFDCr；R_u=1/(4κr)、C_dl∝r²；τ 从 ms 降到 µs。 【算例】r=5 µm、C=1 mM → 1.93 nA；κ=0.01 S/cm → R_u=50 kΩ、τ=0.79 µs。 【提问】“为什么微电极能扫得很快？”（RC 小，充电电流不限制扫速）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="扫描电化学显微镜-secm局域反应" class="slide level2">
+<h2>扫描电化学显微镜 SECM：局域反应</h2>
+<div class="txflow">
+<div class="txstep">
+<p><strong>① 超微电极针尖</strong> <span class="math inline">\(r\approx\)</span> 几 µm，浸在含介体的溶液</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep">
+<p><strong>② 靠近基底扫描</strong> 距离 <span class="math inline">\(d\)</span>，归一化 <span class="math inline">\(L=d/a\)</span></p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep dest">
+<p><strong>③ 读反馈电流</strong> 正反馈/负反馈/发生-收集</p>
+</div>
+</div>
+<ul>
+<li>SECM（扫描电化学显微镜，Scanning Electrochemical Microscopy）：用超微电极（UME）做“针尖”，靠扩散反馈成像</li>
+<li>反馈模式：基底导电/可再生介体 → 正反馈（<span class="math inline">\(i_T\)</span> 升高）；绝缘/惰性 → 负反馈（<span class="math inline">\(i_T\)</span> 降低）；<span class="math inline">\(L=d/a\)</span> 越小越敏感</li>
+<li>体相稳态：<span class="math inline">\(i_{T,\infty}=4nFDCa\)</span>；例：<span class="math inline">\(a=10\)</span> µm、<span class="math inline">\(C=1.0\)</span> mmol/L → <span class="math inline">\(i_{T,\infty}=3.86\)</span> nA</li>
+<li>发生-收集模式：针尖产/基底收（或反过来），适合测局部反应速率与中间体</li>
+<li>用途（只讲测量）：局部腐蚀活性、涂层缺陷、电池电极界面、酶/细胞；空间分辨率由针尖半径与距离决定</li>
+</ul>
+<aside class="notes">
+【承接】微电极是“小电极”；SECM 是把微电极当探针在表面附近移动。 【要点】L=d/a；正反馈 i_T 升、负反馈 i_T 降；体相 i_T∞=4nFDCa。 【算例】a=10 µm、C=1 mM、D=1e−5 → 3.86 nA；L=1 最敏感。 【提问】“SECM 与 EIS 的空间分辨差别？”（EIS 面积平均，SECM µm 级局域）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="腐蚀电化学测量lpr-的-r_p-与-b" class="slide level2">
+<h2>腐蚀电化学测量：LPR 的 <span class="math inline">\(R_p\)</span> 与 <span class="math inline">\(B\)</span></h2>
+<ul>
+<li>流程：等 <span class="math inline">\(E_{\rm corr}\)</span> 稳定 → ±10 mV 慢扫（0.1–0.5 mV/s）→ 取 <span class="math inline">\(R_p\)</span> → <span class="math inline">\(i_{\rm corr}=B/R_p\)</span></li>
+<li>LPR（线性极化电阻，Linear Polarization Resistance）：只扰动 ±10 mV，近似线性，不破坏表面</li>
+<li><span class="math inline">\(B\)</span> 由两个 Tafel 斜率定：<span class="math inline">\(\beta_a=\beta_c=0.12\)</span> V/dec → <span class="math inline">\(B=26.0\)</span> mV；<span class="math inline">\(\beta_a=0.10\)</span>、<span class="math inline">\(\beta_c=0.12\)</span> → <span class="math inline">\(B=23.7\)</span> mV</li>
+<li>例：<span class="math inline">\(R_p=250\)</span> Ω·cm²、<span class="math inline">\(B=23.7\)</span> mV → <span class="math inline">\(i_{\rm corr}=9.5\times10^{-5}\)</span> A/cm² <span class="math inline">\(=0.095\)</span> mA/cm²；钢约 1.10 mm/年</li>
+<li><span class="math inline">\(R_p\)</span> 含阴阳极两支；EIS 的 <span class="math inline">\(R_{ct}\)</span> 只在特定等效电路下近似 <span class="math inline">\(R_p\)</span>，不能直接混用</li>
+<li>必须做：面积归一化、<span class="math inline">\(iR\)</span> 补偿/短极距、恒温恒流；涂层/钝化体系 LPR 会失真</li>
+</ul>
+<aside class="notes">
+【承接】第三部分给过 Tafel 外推；本页把 LPR 单列，讲清 Rp 与 B。 【要点】Rp=(dE/di)；i_corr=B/Rp；B=βaβc/[2.303(βa+βc)]；±10 mV。 【算例】Rp=250 Ω·cm²、B=23.7 mV → 0.095 mA/cm² ≈ 1.10 mm/年（钢）。 【提问】“Rp 和 Rct 一样吗？”（Rp 含两支；只在简单体系近似）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="腐蚀电化学测量tafel-外推与-tafel-斜率" class="slide level2">
+<h2>腐蚀电化学测量：Tafel 外推与 Tafel 斜率</h2>
+<ul>
+<li>流程：从 <span class="math inline">\(E_{\rm corr}\)</span> 正/负各扫 150–250 mV（0.1–1 mV/s）→ <span class="math inline">\(E\)</span>–<span class="math inline">\(\lg|i|\)</span> → 两条 Tafel 直线外推到 <span class="math inline">\(E_{\rm corr}\)</span> 得 <span class="math inline">\(i_{\rm corr}\)</span>；<span class="math inline">\(\beta=2.303RT/(\alpha nF)\)</span></li>
+<li>例：<span class="math inline">\(\beta_a=60\)</span> mV/dec、<span class="math inline">\(\beta_c=120\)</span> mV/dec；<span class="math inline">\(E_{\rm corr}+90\)</span> mV 时 <span class="math inline">\(i=0.50\)</span> mA/cm² → <span class="math inline">\(i_{\rm corr}=0.50/10^{1.5}=15.8\)</span> µA/cm²</li>
+<li>互证：<span class="math inline">\(B=\beta_a\beta_c/[2.303(\beta_a+\beta_c)]=17.4\)</span> mV；若 LPR 得 <span class="math inline">\(R_p=1100\)</span> Ω·cm²，则 <span class="math inline">\(B/R_p=15.8\)</span> µA/cm²，两法一致</li>
+<li>斜率随 <span class="math inline">\(\alpha\)</span> 变；氧还原平台、阳极钝化、<span class="math inline">\(iR\)</span> 未补、扫描太快 → 不能硬外推</li>
+<li>报告：扫描速率、扫描范围、参比、面积、是否 <span class="math inline">\(iR\)</span> 补偿、拟合区间与残差</li>
+</ul>
+<blockquote>
+<p>Tafel 外推适合活化控制体系；出现扩散平台或钝化区，应先换方法而不是硬外推。</p>
+</blockquote>
+<aside class="notes">
+【承接】LPR 是 ±10 mV；Tafel 外推扫 ±150–250 mV，两线交于 E_corr。 【要点】斜率 β=2.303RT/(αnF)；交点 i_corr；与 LPR 的 B/Rp 互证。 【算例】βa=60 mV/dec、η=90 mV、i=0.50 mA/cm² → 15.8 µA/cm²；B=17.4 mV、Rp=1100 Ω·cm²。 【提问】“Tafel 外推为何要小心？”（两支需活化控制；氧扩散/钝化/欧姆降会破坏直线）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="腐蚀电化学测量eis-与涂层局部腐蚀" class="slide level2">
+<h2>腐蚀电化学测量：EIS 与涂层/局部腐蚀</h2>
+<div class="t9">
+<table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">对象</th>
+<th style="text-align: left;">高频段</th>
+<th style="text-align: left;">中/低频段</th>
+<th style="text-align: left;">主要读出</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">裸金属</td>
+<td style="text-align: left;"><span class="math inline">\(R_s\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(R_{ct}\parallel C_{dl}\)</span> 单弧</td>
+<td style="text-align: left;"><span class="math inline">\(R_{ct}\)</span>（≈<span class="math inline">\(R_p\)</span>）、<span class="math inline">\(C_{dl}\)</span></td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">涂层</td>
+<td style="text-align: left;">涂层电容 <span class="math inline">\(C_c\parallel R_{po}\)</span></td>
+<td style="text-align: left;">界面 <span class="math inline">\(R_{ct}\parallel C_{dl}\)</span></td>
+<td style="text-align: left;">涂层完整性、破损/吸水</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">局部腐蚀</td>
+<td style="text-align: left;">面积平均</td>
+<td style="text-align: left;">局部时间常数被平均掉</td>
+<td style="text-align: left;">需 SECM/EN/局部探针补</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>涂层模型：两个时间常数，涂层孔电阻 <span class="math inline">\(R_{po}\)</span> 与涂层电容 <span class="math inline">\(C_c\)</span>，界面 <span class="math inline">\(R_{ct}\)</span> 与 <span class="math inline">\(C_{dl}\)</span>；转折频率 <span class="math inline">\(f_b=1/(2\pi R_{po}C_c)\)</span></li>
+<li>例：<span class="math inline">\(d=10\)</span> µm、<span class="math inline">\(\varepsilon_r=4\)</span> → <span class="math inline">\(C_c=\varepsilon_0\varepsilon_r/d=0.35\)</span> nF/cm²；<span class="math inline">\(R_{po}=1.0\times10^6\)</span> Ω·cm² → <span class="math inline">\(f_b\approx450\)</span> Hz</li>
+<li>吸水/老化：<span class="math inline">\(C_c\)</span> 升高、<span class="math inline">\(R_{po}\)</span> 降低、<span class="math inline">\(f_b\)</span> 向高频移；低频 <span class="math inline">\(|Z|\)</span> 下降提示界面暴露</li>
+<li>局部腐蚀：用 SECM、微电极、EN、扫描振动电极补局域信息</li>
+<li>边界：本页只讲测什么、怎么读；涂层失效与腐蚀机理、防护设计在第 9 讲</li>
+</ul>
+<aside class="notes">
+【承接】前两页是 LPR 与 Tafel，本页补 EIS：裸金属、涂层、局部三类。 【要点】涂层两时间常数：C_c∥R_po（高频）+ R_ct∥C_dl（低频）；f_b=1/(2πR_poC_c)。 【算例】d=10 µm、εr=4 → C_c=0.35 nF/cm²；R_po=1e6 Ω·cm² → f_b≈450 Hz。 【提问】“涂层吸水后 f_b 为何向高频移？”（C_c 升、R_po 降）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="电池-eisdcir-与内阻拆分" class="slide level2">
+<h2>电池 EIS/DCIR 与内阻拆分</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>EIS</strong> 高频截距 <span class="math inline">\(R_\Omega\)</span><br>
+中频弧（界面膜 / 电荷转移）；低频扩散</p>
+</div>
+<div class="txcard blue">
+<p><strong>DCIR</strong> 脉冲 <span class="math inline">\(\Delta U/\Delta I\)</span><br>
+欧姆 + 电荷转移 + 扩散（含时长）</p>
+</div>
+<div class="txcard red">
+<p><strong>不能混用</strong> EIS 高频 ≠ DCIR<br>
+报告写清脉冲、荷电状态、T、倍率</p>
+</div>
+</div>
+<ul>
+<li>DCIR（直流内阻，Direct Current Internal Resistance）：<span class="math inline">\(R_{\rm DC}=\Delta U/\Delta I\)</span>（常用 10 s/30 s 脉冲，满电/半电/低温分别测）</li>
+<li>EIS 拆分：<span class="math inline">\(R_\Omega\)</span>（高频截距）→ SEI（固体电解质界面膜，Solid Electrolyte Interphase）弧 → <span class="math inline">\(R_{ct}\)</span> 弧 → 低频扩散</li>
+<li>例：<span class="math inline">\(\Delta I=10\)</span> A、<span class="math inline">\(\Delta U=0.15\)</span> V → <span class="math inline">\(R_{\rm DC}=15\)</span> mΩ；EIS 得 8 mΩ（欧姆）+5 mΩ（界面）+2 mΩ（扩散）</li>
+<li>变量：荷电状态（SOC，State of Charge）、温度、老化、脉冲时长都会改变 <span class="math inline">\(R_{\rm DC}\)</span>；EIS 的弧也随 SOC 漂</li>
+</ul>
+<aside class="notes">
+【承接】前面腐蚀测量用 EIS，本页把 EIS 用到电池，并与 DCIR 对照。 【要点】DCIR=ΔU/ΔI 含全部极化；EIS 高频只给欧姆；例 15 mΩ=8+5+2。 【条件】脉冲时长、SOC、温度、倍率、电极体系必须写，否则不可比。 【提问】“为什么两电极 EIS 高频截距不是单极 R_Ω？”（含正负极与接触）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="快充边界与析锂检测只讲测量" class="slide level2">
+<h2>快充边界与析锂检测（只讲测量）</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">手段</th>
+<th style="text-align: left;">测什么</th>
+<th style="text-align: left;">析锂信号</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">三电极电位</td>
+<td style="text-align: left;">负极 vs Li/Li⁺</td>
+<td style="text-align: left;">充电末端负极电位跌到 0 V 以下</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">库仑效率 CE</td>
+<td style="text-align: left;"><span class="math inline">\(Q_{\rm dis}/Q_{\rm chg}\)</span></td>
+<td style="text-align: left;">每循环不可逆损失变大（1000 ppm 级）</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">电压弛豫</td>
+<td style="text-align: left;">充电后 <span class="math inline">\(U\)</span>–<span class="math inline">\(t\)</span></td>
+<td style="text-align: left;">出现平台/回滞，松弛时间变长</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">dV/dQ、EIS</td>
+<td style="text-align: left;">微分电压曲线、阻抗弧</td>
+<td style="text-align: left;">峰位移/新弧；低温/高 SOC 更明显</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>CE（库仑效率，Coulombic Efficiency）：0.999 → 每循环 1000 ppm，1000 循环损失约 63%；0.9995 → 每循环 500 ppm，约 39%（若全部为不可逆损失）</li>
+<li>快充边界随温度、SOC 起点、负极/电解液与策略变；测量须固定这些条件</li>
+<li>三电极析锂判据：负极电位 <span class="math inline">\(&lt;0\)</span> V vs Li/Li⁺ 就有析锂热力学倾向；但成核/生长有滞后，需结合 CE 与弛豫</li>
+<li>只讲测量；材料、电解液与策略设计见第 10 讲</li>
+</ul>
+<aside class="notes">
+【承接】电池 EIS/DCIR 讲内阻；快充边界常由析锂定，本页讲检测信号。 【要点】直接证据=负极电位 &lt;0 V vs Li/Li⁺；间接证据=CE↓、弛豫平台、dV/dQ 峰移。 【算例】CE=0.999 → 1000 循环损失 63%；0.9995 → 39%。 【提问】“库仑效率 99.9% 好不好？”（1000 循环损失 63%，快充要求更高）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="电化学传感器酶免疫气体" class="slide level2">
+<h2>电化学传感器：酶、免疫、气体</h2>
+<div class="txcards three">
+<div class="txcard blue">
+<p><strong>酶电极（电流型）</strong> 葡萄糖氧化酶 + 介体<br>
+<span class="math inline">\(i\propto\)</span> 葡萄糖浓度</p>
+</div>
+<div class="txcard blue">
+<p><strong>免疫（标记型）</strong> 抗体–抗原夹心<br>
+酶/纳米颗粒标记 → 电流/电位</p>
+</div>
+<div class="txcard red">
+<p><strong>气体（电流/电位型）</strong> CO/H₂S 扩散限制电流<br>
+O₂ 浓差电池（空燃比 λ 传感器）</p>
+</div>
+</div>
+<ul>
+<li>酶电极：葡萄糖氧化酶（GOx，Glucose Oxidase）催化葡萄糖氧化，介体或 H₂O₂ 在电极上氧化，读电流</li>
+<li>免疫：抗体抓抗原，再用酶标抗体放大；读出仍是电流/电位/阻抗，核心是“浓度 → 信号”的标定</li>
+<li>气体：扩散膜限流 → 极限电流 <span class="math inline">\(i_L\propto c\)</span>；O₂ 传感器用 ZrO₂ 浓差电池，<span class="math inline">\(E=(RT/4F)\ln(p_{\rm O_2,ref}/p_{\rm O_2})\)</span></li>
+<li>例：298 K 时 pH 电极斜率 59.2 mV/dec；λ 氧传感器 <span class="math inline">\(n=4\)</span>，10 倍氧分压差给 14.8 mV/dec</li>
+</ul>
+<aside class="notes">
+【承接】前面是腐蚀/电池测量，本页进入传感器：三类识别元件。 【要点】酶（GOx+介体/H₂O₂，电流型）；免疫（标记放大）；气体（扩散限流或浓差电池）。 【算例】pH 电极 59.2 mV/dec；λ 氧传感器 n=4 → 10 倍分压差 14.8 mV/dec。 【提问】“为什么葡萄糖传感器常用介体？”（降低工作电位，避开干扰）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="传感器指标检出限选择性响应时间" class="slide level2">
+<h2>传感器指标：检出限、选择性、响应时间</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">指标</th>
+<th style="text-align: left;">定义</th>
+<th style="text-align: left;">例（按本页条件）</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">灵敏度</td>
+<td style="text-align: left;">校准线斜率 <span class="math inline">\(S\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(S=2.0\)</span> nA/µM</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">检出限（LOD，Limit of Detection）</td>
+<td style="text-align: left;"><span class="math inline">\({\rm LOD}=3\sigma/S\)</span>（<span class="math inline">\(\sigma\)</span> 为空白标准差）</td>
+<td style="text-align: left;"><span class="math inline">\(\sigma=0.8\)</span> nA → LOD <span class="math inline">\(=1.2\)</span> µM</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">选择性</td>
+<td style="text-align: left;">干扰物响应/目标物响应</td>
+<td style="text-align: left;">0.1 mM 干扰给 0.2 nA；1 mM 目标给 200 nA → 0.01</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">响应时间</td>
+<td style="text-align: left;">到达 90% 稳态值的时间 <span class="math inline">\(t_{90}\)</span></td>
+<td style="text-align: left;">基线 10 nA、平台 110 nA → 90% 水平 100 nA</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>线性范围与定量限：LOD 只是“能看见”，LOQ（定量限，Limit of Quantification）常取 <span class="math inline">\(10\sigma/S\)</span></li>
+<li>选择性系数要写清测试条件；干扰物浓度不同要归一化，不能只报“干扰小”</li>
+<li>响应时间受扩散层与膜厚控制；搅拌、温度、pH 变了，<span class="math inline">\(t_{90}\)</span> 与斜率都变</li>
+<li>还要报：漂移（每小时变化）、迟滞、重复性、寿命/批间差、温度系数；同一条件才可比</li>
+</ul>
+<aside class="notes">
+【承接】上一页讲三类传感器，本页把“好不好”拆成四个指标。 【要点】S=斜率；LOD=3σ/S；选择性=干扰/目标响应（浓度归一）；t90。 【算例】σ=0.8 nA、S=2 nA/µM → LOD=1.2 µM；干扰 0.2 nA/0.1 mM 对 200 nA/1 mM → 0.01。 【提问】“LOD 变低一定更好吗？”（还要看选择性、响应时间与漂移）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="工作站实操与数据规范量程屏蔽接地滤波" class="slide level2">
+<h2>工作站实操与数据规范：量程、屏蔽、接地、滤波</h2>
+<div class="t3">
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">环节</th>
+<th style="text-align: left;">做法</th>
+<th style="text-align: left;">常见坑</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">量程</td>
+<td style="text-align: left;">信号占量程 10–90%；先粗后细</td>
+<td style="text-align: left;">全程固定大量程 → 分辨率不够；超量程削顶</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">屏蔽</td>
+<td style="text-align: left;">屏蔽线 + 法拉第笼；参比线单独屏蔽</td>
+<td style="text-align: left;">与功率线捆一起、屏蔽层两端接地</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">接地</td>
+<td style="text-align: left;">单点接地；信号地与功率地分开</td>
+<td style="text-align: left;">地环路、共模干扰</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">滤波</td>
+<td style="text-align: left;">模拟低通 + 软件平均；采样 ≥ 10× 带宽</td>
+<td style="text-align: left;">过度滤波削峰/改相位；混叠</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">记录</td>
+<td style="text-align: left;">原始数据 + 元数据（参比、面积、T、电解液、扫速、量程、滤波）</td>
+<td style="text-align: left;">缺项 → 不可比、不可复现</td>
+</tr>
+</tbody>
+</table>
+</div>
+<ul>
+<li>采样率 ≥ 信号最高频率 2 倍（失真小取 10 倍）；抗混叠滤波放在模数转换前</li>
+<li><span class="math inline">\(iR\)</span> 误差：<span class="math inline">\(R_u=10\)</span> Ω、<span class="math inline">\(i=1\)</span> mA → 10 mV；对 118 mV/dec 的 Tafel 斜率相当于 0.085 decade 的位移</li>
+<li>实验设计：先空白/基线，再标定，再样品；每个条件重复并记录顺序；EIS 前查 K–K</li>
+</ul>
+<aside class="notes">
+【承接】前面讲方法，本页把“测得准”落到仪器设置与记录。 【要点】量程 10–90%；单点接地、屏蔽、参比线单独走；采样 ≥10× 带宽；抗混叠在模数转换前。 【算例】R_u=10 Ω、i=1 mA → 10 mV，相当于 0.085 decade；要补偿或短极距。 【提问】“为什么滤波太大，CV 峰反而变矮？”（削峰/相移）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分总结电化学测量进阶与工程应用" class="slide level2">
+<h2>本部分总结：电化学测量进阶与工程应用</h2>
+<ol type="1">
+<li>EIS 进阶：高频 <span class="math inline">\(R_s\)</span> → 中频 <span class="math inline">\(R_{ct}/C_{dl}\)</span>（或 CPE）→ 低频 Warburg/有限扩散；<span class="math inline">\(\tau=RC\)</span>，<span class="math inline">\(f^*=1/(2\pi\tau)\)</span></li>
+<li>数据关：K–K 四前提；DRT 峰位/面积给 <span class="math inline">\(\tau/R\)</span>；拟合五陷阱</li>
+<li>阶跃与噪声：GITT/PITT 给 <span class="math inline">\(D\)</span>（例 <span class="math inline">\(1.04\times10^{-9}\)</span>、<span class="math inline">\(2.34\times10^{-9}\)</span> cm²/s）；<span class="math inline">\(R_n=\sigma_V/\sigma_I\)</span>，<span class="math inline">\(i_{\rm corr}=B/(R_nA)\)</span></li>
+<li>微电极/局域：<span class="math inline">\(i_{\rm ss}=4nFDCr\)</span>，<span class="math inline">\(\tau\)</span> 可降约 1000 倍；SECM 用 <span class="math inline">\(L=d/a\)</span> 的反馈电流做成像</li>
+<li>腐蚀/电池/传感器：LPR、Tafel、EIS、DCIR、LOD；量程/屏蔽/接地/滤波</li>
+</ol>
+<blockquote>
+<p>进阶测量：数据合格 → 按频率/时间/空间拆过程 → 给出带条件的工程数。</p>
+</blockquote>
+<aside class="notes">
+【本页 1 分钟】按五条收口：EIS、数据关、阶跃/噪声、微电极/局域、工程接口。 【要点】三个“拆”：频率拆时间常数、时间拆扩散/容量、空间拆局域；数据合格是前提。 【过渡】“进入本部分例题：Warburg、GITT、LPR/Tafel 互证、微电极四道题。”
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分例题电化学测量进阶与工程应用" class="slide level2">
+<h2>本部分例题：电化学测量进阶与工程应用</h2>
+<ul>
+<li><strong>例 1（Warburg）</strong>：<span class="math inline">\(\sigma=15\)</span> Ω·s<span class="math inline">\(^{-1/2}\)</span>，求 <span class="math inline">\(f=1\)</span> Hz 与 <span class="math inline">\(f=0.1\)</span> Hz 的 <span class="math inline">\(Z_W\)</span> 与 <span class="math inline">\(|Z_W|\)</span>。 答：<span class="math inline">\(f=1\)</span> Hz：<span class="math inline">\(\omega=6.283\)</span>，<span class="math inline">\(Z_W=5.98(1-j)\)</span> Ω，<span class="math inline">\(|Z_W|=8.46\)</span> Ω；<span class="math inline">\(f=0.1\)</span> Hz：<span class="math inline">\(Z_W=18.9(1-j)\)</span> Ω，<span class="math inline">\(|Z_W|=26.8\)</span> Ω。 检验：<span class="math inline">\(Z&#39;=-Z&#39;&#39;\)</span>（45°）；<span class="math inline">\(|Z|\)</span> 比 <span class="math inline">\(=26.8/8.46=3.16=\sqrt{10}\)</span>，符合 <span class="math inline">\(\omega^{-1/2}\)</span>。</li>
+<li><strong>例 2（GITT）</strong>：<span class="math inline">\(m=5.0\)</span> mg、<span class="math inline">\(M=97.9\)</span> g/mol、<span class="math inline">\(V_M=43.9\)</span> cm³/mol、<span class="math inline">\(A=1.13\)</span> cm²、<span class="math inline">\(\tau=300\)</span> s、<span class="math inline">\(\Delta E_s=5.0\)</span> mV、<span class="math inline">\(\Delta E_\tau=20\)</span> mV；求 <span class="math inline">\(D\)</span>。 答：<span class="math inline">\(mV_M/(M_BA)=1.98\times10^{-3}\)</span> cm；<span class="math inline">\(D=\dfrac{4}{\pi\times300}(1.98\times10^{-3})^2(5/20)^2=1.04\times10^{-9}\)</span> cm²/s。 检验：把 <span class="math inline">\(\Delta E_\tau\)</span> 误记为 25 mV（多算 <span class="math inline">\(iR\)</span>）→ <span class="math inline">\(D\)</span> 变为 <span class="math inline">\(6.7\times10^{-10}\)</span> cm²/s，偏小 36%。</li>
+</ul>
+<blockquote>
+<p>例 1 练 Warburg 的“45° 与 <span class="math inline">\(\omega^{-1/2}\)</span>”，例 2 练 GITT 的单位与 <span class="math inline">\(iR\)</span> 扣除。</p>
+</blockquote>
+<aside class="notes">
+【本页 4 分钟】两题各做 1 分钟；重点检查单位与 σ 的 1/√ω。 【要点】例 1 的 Z’=−Z’’ 与 √10 关系；例 2 的 ΔE_τ 必须扣 iR，20→25 mV 会偏小 36%。 【提示】σ 单位 Ω·s^−1/2；GITT 里 τ 用秒、长度用 cm，D 才是 cm²/s。
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分例题电化学测量进阶与工程应用续" class="slide level2">
+<h2>本部分例题：电化学测量进阶与工程应用（续）</h2>
+<ul>
+<li><strong>例 3（LPR 与 Tafel 互证）</strong>：<span class="math inline">\(\beta_a=60\)</span> mV/dec、<span class="math inline">\(\beta_c=120\)</span> mV/dec；Tafel 外推得 <span class="math inline">\(i_{\rm corr}=15.8\)</span> µA/cm²；若 LPR 得 <span class="math inline">\(R_p=1100\)</span> Ω·cm²，求 <span class="math inline">\(B\)</span> 与 <span class="math inline">\(B/R_p\)</span>。 答：<span class="math inline">\(B=\dfrac{0.060\times0.120}{2.303(0.060+0.120)}=17.4\)</span> mV；<span class="math inline">\(B/R_p=0.0174/1100=1.58\times10^{-5}\)</span> A/cm² <span class="math inline">\(=15.8\)</span> µA/cm²，与 Tafel 一致。 检验：钢的腐蚀速率 <span class="math inline">\(=0.58\times15.8/50=0.18\)</span> mm/年；两法差 &lt;1%。</li>
+<li><strong>例 4（微电极）</strong>：<span class="math inline">\(r=5\)</span> µm、<span class="math inline">\(n=1\)</span>、<span class="math inline">\(D=1.0\times10^{-5}\)</span> cm²/s、<span class="math inline">\(C=1.0\)</span> mmol/L、<span class="math inline">\(\kappa=0.01\)</span> S/cm；求 <span class="math inline">\(i_{\rm ss}\)</span>、<span class="math inline">\(R_u\)</span>、<span class="math inline">\(C_{dl}\)</span>、<span class="math inline">\(\tau\)</span>。 答：<span class="math inline">\(i_{\rm ss}=4nFDCr=1.93\)</span> nA；<span class="math inline">\(R_u=1/(4\kappa r)=5.0\times10^4\)</span> Ω；<span class="math inline">\(C_{dl}=20\)</span> µF/cm²×<span class="math inline">\(\pi r^2=1.57\times10^{-11}\)</span> F；<span class="math inline">\(\tau=R_uC_{dl}=0.79\)</span> µs。 检验：常规电极 <span class="math inline">\(r=0.15\)</span> cm、极距 0.5 cm → <span class="math inline">\(R_u=707\)</span> Ω、<span class="math inline">\(C_{dl}=1.41\)</span> µF、<span class="math inline">\(\tau=1.0\)</span> ms；相差约 1270 倍。</li>
+</ul>
+<blockquote>
+<p>例 3 练腐蚀两法互证，例 4 练微电极的“小电流 + 小时间常数”。</p>
+</blockquote>
+<aside class="notes">
+【本页 4 分钟】两题各做 1 分钟；例 3 注意 B 的因子 2.303；例 4 注意 r 换算成 cm。 【要点】B=17.4 mV、Rp=1100 Ω·cm² → 15.8 µA/cm²；微电极 i_ss=1.93 nA、τ=0.79 µs。 【提示】R_u=1/(4κr) 里 r 用 cm、κ 用 S/cm；C_dl 按几何面积 πr² 算。
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分例题电化学测量进阶与工程应用练习不给答案" class="slide level2">
+<h2>本部分例题：电化学测量进阶与工程应用（练习，不给答案）</h2>
+<ul>
+<li><strong>练习 1（EIS 多时间常数）</strong>：<span class="math inline">\(R_s=5\)</span> Ω、<span class="math inline">\(R_1=20\)</span> Ω、<span class="math inline">\(C_1=10\)</span> µF、<span class="math inline">\(R_2=80\)</span> Ω、<span class="math inline">\(C_2=1.0\)</span> mF；求两个弧的顶频 <span class="math inline">\(f_1\)</span>、<span class="math inline">\(f_2\)</span> 与比值；判断 100 kHz–10 mHz 的扫频能否分开两弧。</li>
+<li><strong>练习 2（GITT）</strong>：<span class="math inline">\(m=8.0\)</span> mg、<span class="math inline">\(M=97.9\)</span> g/mol、<span class="math inline">\(V_M=43.9\)</span> cm³/mol、<span class="math inline">\(A=1.13\)</span> cm²、<span class="math inline">\(\tau=600\)</span> s、<span class="math inline">\(\Delta E_s=4.0\)</span> mV、<span class="math inline">\(\Delta E_\tau=25\)</span> mV；求 <span class="math inline">\(D\)</span>。</li>
+<li><strong>练习 3（EN）</strong>：<span class="math inline">\(\sigma_V=0.30\)</span> mV、<span class="math inline">\(\sigma_I=0.80\)</span> µA、<span class="math inline">\(A=5.0\)</span> cm²、<span class="math inline">\(B=26\)</span> mV；求 <span class="math inline">\(R_n\)</span>、面积归一化值、<span class="math inline">\(i_{\rm corr}\)</span> 与钢的腐蚀速率（mm/年）。</li>
+<li><strong>练习 4（电池）</strong>：脉冲 <span class="math inline">\(\Delta I=20\)</span> A、<span class="math inline">\(\Delta U=0.24\)</span> V → DCIR；若 EIS 拆分得 <span class="math inline">\(R_\Omega=6\)</span> mΩ、<span class="math inline">\(R_{ct}=4\)</span> mΩ、<span class="math inline">\(R_{\rm diff}=2\)</span> mΩ，核对是否自洽；再算 CE <span class="math inline">\(=0.9992\)</span> 时 1000 循环的容量损失（假设全为不可逆损失）。</li>
+</ul>
+<blockquote>
+<p>四题对应四张图：Nyquist 两弧、GITT 脉冲、噪声时间序列、电池脉冲/EIS。</p>
+</blockquote>
+<aside class="notes">
+【本部分练习】只给题、不给答案，课后自做自查。 【怎么用】先按本部分例题的方法独立做，再对照公式与单位核对。 【提示】练习 2 的 ΔE_τ 是 25 mV；练习 4 的 DCIR 与 EIS 之和应相等；CE 损失用 1−CE^1000。
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
+</section>
+<section id="本部分-ai-讨论题电化学测量进阶与工程应用" class="slide level2">
+<h2>本部分 AI 讨论题：电化学测量进阶与工程应用</h2>
+<ul>
+<li><strong>题 1（EIS 拟合）</strong>：给一张含两个半圆 + 45° 尾巴的 Nyquist 数据，让 AI 选等效电路并拟合；核对它是否先做 K–K、是否报残差与参数误差、是否把 CPE 直接当 <span class="math inline">\(C_{dl}\)</span>。</li>
+<li><strong>题 2（GITT 公式）</strong>：让 AI 推导 GITT 的 <span class="math inline">\(D\)</span> 公式并核对单位；再算 <span class="math inline">\(\Delta E_\tau\)</span> 误记 25 mV 时 <span class="math inline">\(D\)</span> 的变化，检查它是否发现 <span class="math inline">\(iR\)</span> 扣除。</li>
+<li><strong>题 3（析锂检测）</strong>：问 AI “只有 CE 数据能不能判定析锂”，要求区分直接证据（三电极负极电位）与间接证据（CE、弛豫、dV/dQ、EIS），并核对 0.999 与 0.9995 的 1000 循环损失。</li>
+<li><strong>题 4（传感器指标）</strong>：给一组 LOD、选择性与 <span class="math inline">\(t_{90}\)</span> 数据，让 AI 判断哪个指标不达标；核对它是否用 <span class="math inline">\(3\sigma/S\)</span>、是否把干扰物浓度归一化、是否写明测试条件。</li>
+<li><strong>交法</strong>：写“我核对了什么、AI 哪步跳了”，附一条自己算过的 <span class="math inline">\(R_n\)</span>、<span class="math inline">\(D\)</span> 或 LOD。</li>
+</ul>
+<aside class="notes">
+【本部分 AI 题】四题覆盖 EIS 拟合、GITT 公式、析锂检测与传感器指标。 【要求】先三句判断，再问 AI；每个结论都要能复算，并写清测试条件。 【提问】“AI 说‘CE 高就没有析锂’，怎么纠正？”（CE 间接、有滞后；需要三电极/弛豫等直接证据）
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
