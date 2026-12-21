@@ -2728,8 +2728,8 @@ display:block!important;
 <p>外压 <span class="math inline">\(\Pi\)</span> 使溶剂化学势升高 <span class="math inline">\(V_A\Pi\)</span>，与稀释项 <span class="math inline">\(RT\ln x_A\)</span> 抵消： <span class="math display">\[\Pi=-\frac{RT}{V_A}\ln x_A\approx\frac{RT}{V_A}x_B\approx c_BRT\]</span></p>
 <ul>
 <li><span class="math inline">\(K_f=RT_f^{*2}M_A/\Delta H_{\rm fus}\)</span>、<span class="math inline">\(K_b=RT_b^{*2}M_A/\Delta H_{\rm vap}\)</span>；<span class="math inline">\(M_A=0.018015\)</span> kg/mol</li>
-<li>水 <span class="math inline">\(K_f\)</span>：<span class="math inline">\(8.314\times273.15^2\times0.018015/6008=1.86\)</span> K·kg/mol</li>
-<li>水 <span class="math inline">\(K_b\)</span>：<span class="math inline">\(8.314\times373.15^2\times0.018015/40650=0.512\)</span> K·kg/mol</li>
+<li>水 <span class="math inline">\(K_f\)</span>（<span class="math inline">\(T_f^*=273.15\)</span> K、<span class="math inline">\(\Delta H_{\rm fus}=6.008\)</span> kJ/mol）：<span class="math inline">\(8.314\times273.15^2\times0.018015/6008=1.86\)</span> K·kg/mol</li>
+<li>水 <span class="math inline">\(K_b\)</span>（<span class="math inline">\(T_b^*=373.15\)</span> K、<span class="math inline">\(\Delta H_{\rm vap}=40.65\)</span> kJ/mol）：<span class="math inline">\(8.314\times373.15^2\times0.018015/40650=0.512\)</span> K·kg/mol</li>
 <li><span class="math inline">\(K_f/K_b\)</span> 只由溶剂决定；半透膜只透溶剂，严格式用 <span class="math inline">\(a_A\)</span></li>
 </ul>
 <blockquote>
@@ -5487,19 +5487,20 @@ display:block!important;
 </div>
 </div>
 <div class="txtcol">
+<div class="txbox">
+<p><strong>H–H 方程（酸型）</strong> <span class="math display">\[\mathrm{pH}=\mathrm{p}K_a+\lg\frac{c(\mathrm{碱})}{c(\mathrm{酸})}\]</span> <strong>碱型</strong>：<span class="math inline">\(\mathrm{pOH}=\mathrm{p}K_b+\lg\frac{c(\mathrm{共轭酸})}{c(\mathrm{弱碱})}\)</span>，<span class="math inline">\(\mathrm{pH}=14-\mathrm{pOH}\)</span>（25 °C）</p>
+</div>
 <ul>
-<li>图中缓冲对 HF/F⁻：加少量酸或碱，<span class="math inline">\(c(\mathrm{F^-})/c(\mathrm{HF})\)</span> 的比例只略微变化，pH 基本不动</li>
-<li>比值 1:1 → <span class="math inline">\(\lg1=0\)</span> → pH 恰好等于 <span class="math inline">\(\mathrm{p}K_a\)</span>；比值 10:1 → pH=<span class="math inline">\(\mathrm{p}K_a\)</span>+1</li>
-<li>酸型用 <span class="math inline">\(\mathrm{pH}=\mathrm{p}K_a+\lg(c_{碱}/c_{酸})\)</span>；碱型先算 pOH 再换 pH，方向容易写反</li>
-<li>同体积混合时可直接用摩尔数之比：<span class="math inline">\(n(碱)/n(酸)\)</span>，体积约掉</li>
+<li>图中 HF/F⁻：加少量酸或碱，<span class="math inline">\(c(\mathrm{F^-})/c(\mathrm{HF})\)</span> 只略变，pH 基本不动</li>
+<li>比值 1:1 → 对数项为 0 → pH 恰好等于 <span class="math inline">\(\mathrm{p}K_a\)</span>；比值 10:1 → pH=<span class="math inline">\(\mathrm{p}K_a\)</span>+1</li>
 </ul>
 <blockquote>
-<p>H–H 方程只做一件事：把”配比”与”pH”互相翻译。</p>
+<p>H–H 方程只做一件事：把“配比”与“pH”互相翻译。</p>
 </blockquote>
 </div>
 </div>
 <aside class="notes">
-【承接】上页推出方程，这页把两种形式并列写清。 【要点】碱型容易写反方向，现场用一个例子核对（NH₃/NH₄⁺）。 【提问】“要 pH 比 pKa 高 1，配比该是多少？”（10:1 的碱/酸）
+【承接】上页推出方程，这页把两种形式并列写清。 【要点】碱型容易写反方向，现场用一个例子核对（NH₃/NH₄⁺）。 【提问】“要 pH 比 pKa 高 1，配比该是多少？”（10:1 的碱/酸） 【提示】同体积混合时可直接用摩尔数比 <span class="math inline">\(n(碱)/n(酸)\)</span>，体积约掉。
 <style type="text/css">
 span.MJX_Assistive_MathML {
 position:absolute!important;
