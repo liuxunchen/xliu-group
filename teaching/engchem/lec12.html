@@ -976,6 +976,7 @@ max-height: none !important;
 
 .reveal .figcols { display: flex; gap: 1.0em; align-items: flex-start; width: 100%; }
 .reveal .figcols .figcol { flex: 0 0 57%; min-width: 0; }
+.reveal .figcols.wide > .figcol { flex: 1 1 100%; }
 .reveal .figcols .txtcol { flex: 1 1 auto; min-width: 0; font-size: 0.94em; }
 .reveal .figcols .figcol p { margin: 0; }
 .reveal .figcols .figcol img { display: block; width: 100%; max-width: 100%; max-height: 470px; height: auto; object-fit: contain; margin: 0 auto; }
@@ -1168,6 +1169,12 @@ border-radius: 8px;
 
 .reveal .figcols.stack .figcol img { width: auto !important; max-width: 100% !important; max-height: 200px !important; height: auto !important; }
 .reveal .figcols.stack .figcol img[class*="imgh"] { max-height: 200px !important; }
+
+.reveal .figcols.wide > .figcol > img { max-height: 300px !important; }
+.reveal .figcols.wide.low > .figcol > img { max-height: 260px !important; }
+
+.reveal .txdense ul { font-size: 0.78em; line-height: 1.3; }
+.reveal .txdense li { margin: 0.1em 0 !important; }
 </style>
   <style type="text/css">
 
@@ -3760,6 +3767,15 @@ display:block!important;
 <li><strong>练习 2</strong>：某煤样 C 78%、H 5%、O 10%、S 1.5%、灰分 5.5%，求 1 kg 煤的理论空气量与 CO₂、SO₂ 产量。</li>
 <li><strong>练习 3（自选）</strong>：查热力型 NOₓ 生成的温度阈值与 Zeldovich 机理，说明预混稀薄燃烧为什么能压低 NOₓ。</li>
 <li><strong>练习 4</strong>：1 kg 煤（C 82%）若全部气化，按 <span class="math inline">\(\mathrm{C+H_2O\to CO+H_2}\)</span> 计，理论上可得多少 mol 合成气？需补多少热量？</li>
+<li><strong>练习 5</strong>：煤的干馏和石油的分馏在本质上有什么不同？</li>
+<li><strong>练习 6（变式）</strong>：煤的气化与石油的裂化在本质上有什么不同？</li>
+</ul>
+</section>
+<section id="本部分例题化石能源与燃烧练习续不给答案" class="slide level2">
+<h2>本部分例题：化石能源与燃烧（练习·续，不给答案）</h2>
+<ul>
+<li><strong>练习 7</strong>：21 世纪初，全球能源转型进程持续加快，常规能源与新型能源的优劣对比成为能源领域的核心议题。请结合你对常规能源与新能源的理解，谈一谈二者的优缺点，进而提出我国能源结构优化应重点解决的工程化学问题及建议。</li>
+<li><strong>练习 8（变式）</strong>：以氢能为例，论述其在规模化应用中面临的主要工程化学瓶颈，并据此提出我国能源结构优化的建议。</li>
 </ul>
 <blockquote>
 <p>先写出需氧量，再折空气、折体积；单位与标况别丢。</p>
@@ -3817,6 +3833,56 @@ display:block!important;
 <li><strong>光伏、储能与核能</strong>——带隙、配储、结合能曲线</li>
 <li><strong>能源转型与新能源汽车</strong>——纯电、混动、氢燃料三条路线</li>
 </ol>
+</section>
+<section id="能源化学一张内容地图" class="slide level2">
+<h2>能源化学：一张内容地图</h2>
+<div class="txflow">
+<div class="txstep">
+<p><strong>化学能 → 热能</strong><br>
+燃烧、热机、汽轮机（热工基础、本讲第一部分）</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep">
+<p><strong>化学能 ⇄ 电能</strong><br>
+电池、电解、燃料电池（第 9、10 讲）</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep">
+<p><strong>电 ⇄ 氢</strong><br>
+电解水、燃料电池</p>
+</div>
+<div class="txarr">
+<p>→</p>
+</div>
+<div class="txstep dest">
+<p><strong>储能与转型</strong><br>
+电池储能、氢储运、新能源</p>
+</div>
+</div>
+<ul>
+<li>能源化学的骨架：化学能、电能、热能的互相转化，每一步都靠氧化还原与能量守恒</li>
+<li>前面已讲：第 9 讲电解与腐蚀、第 10 讲电池与热管理；燃烧在热工基础与本讲第一部分——本部分只串联，不再重复</li>
+</ul>
+<blockquote>
+<p>一句话总结：能源化学 = 用化学手段搬能量——烧着搬、电着搬、氢着搬，效率与代价各不相同。</p>
+</blockquote>
+<aside class="notes">
+【承接】本讲第一部分把“烧”讲完了，第二部分进入“电池与氢能”——先给一张能源化学内容地图。 【本页 3 分钟】走一遍四站：燃烧→电池/电解→电氢互转→储能转型；每站指回对应讲次。 【要点】细节在前讲（第 9、10 讲、热工基础），这里只串联与算账；呼应《高等能源化学》讲义”能源转化与存储中的化学”的学科脉络。 【提问】“化学能直接变电能，为什么能绕过卡诺效率？”（无热机中间环节——下一页讲）
+<style type="text/css">
+span.MJX_Assistive_MathML {
+position:absolute!important;
+clip: rect(1px, 1px, 1px, 1px);
+padding: 1px 0 0 0!important;
+border: 0!important;
+height: 1px!important;
+width: 1px!important;
+overflow: hidden!important;
+display:block!important;
+}</style></aside>
 </section>
 <section id="从卡诺到实际热机rankine-与-otto" class="slide level2">
 <h2>从卡诺到实际热机：Rankine 与 Otto</h2>
@@ -5668,6 +5734,24 @@ display:block!important;
 <li><strong>练习 1</strong>：某雨水 pH＝4.50，求 <span class="math inline">\(c(\mathrm{H^+})\)</span>，并求它比 pH 5.60 的清洁雨水酸多少倍（按 <span class="math inline">\([\mathrm{H^+}]\)</span> 比值）。</li>
 <li><strong>练习 2</strong>：某燃煤烟气 SO₂ 浓度 500 mg/m³、烟气量 2.0×10⁵ m³/h、钙法脱硫率 95%，求每小时 CaCO₃ 与石膏产量。</li>
 <li><strong>练习 3（自选）</strong>：查证 CO₂ 的 GWP 定义与最新评估值（AR6），说明 CH₄ 的 20 年与 100 年 GWP 为什么不同。</li>
+<li><strong>练习 4</strong>：大气中的污染物可分为一次污染物和二次污染物。（判断正误）</li>
+</ul>
+</section>
+<section id="本部分例题环境化学与绿色化学练习续不给答案" class="slide level2">
+<h2>本部分例题：环境化学与绿色化学（练习·续，不给答案）</h2>
+<ul>
+<li><strong>练习 5（变式）</strong>：光化学烟雾中的臭氧是经光化学反应生成的二次污染物。（判断正误）</li>
+<li><strong>练习 6</strong>：请简述水污染的主要分类有哪些？有哪些污水处理方法？</li>
+<li><strong>练习 7（变式）</strong>：请简述大气污染的主要分类有哪些？有哪些常用的大气污染防治方法？</li>
+<li><strong>练习 8</strong>：水、大气、土壤是环境污染的主要作用介质。请结合本章所学内容，分别说明水污染、大气污染、土壤污染的常用防治方法，并阐述环境保护与可持续发展的关系。</li>
+</ul>
+</section>
+<section id="本部分例题环境化学与绿色化学练习再续不给答案" class="slide level2">
+<h2>本部分例题：环境化学与绿色化学（练习·再续，不给答案）</h2>
+<ul>
+<li><strong>练习 9（变式）</strong>：结合我国“双碳”目标，论述工程化学在减污降碳协同中的作用与主要措施。</li>
+<li><strong>练习 10</strong>：在 1990 年前后，美国科学家首次提出“绿色化学”的概念。请结合你对“绿色化学”的理解，谈一谈绿色化学原则（如原子经济性、无毒溶剂替代）如何贯穿在机电产品全生命周期中，可从设计、制造到回收展开分析。</li>
+<li><strong>练习 11（变式）</strong>：请结合你对“绿色化学”的理解，谈一谈绿色化学原则（如原子经济性、无毒溶剂替代）如何贯穿在电池产业的全生命周期中，可从材料设计、电极制造到退役回收展开分析。</li>
 </ul>
 <blockquote>
 <p>先把浓度、烟气量、脱硫率三个数对齐单位，再列化学计量。</p>
